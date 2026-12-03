@@ -1,0 +1,26 @@
+{
+  "name": "osintbook",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "El manual abierto de herramientas OSINT",
+  "license": "MIT",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "enlaces": "lychee --no-progress --root-dir \"$PWD/dist\" \"dist/**/*.html\""
+  },
+  "dependencies": {
+    "astro": "7.4.14"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/node": "26.6.11",
+    "typescript": "6.0.3"
+  }
+}

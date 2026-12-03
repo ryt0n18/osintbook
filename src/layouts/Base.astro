@@ -1,0 +1,29 @@
+---
+// Layout mínimo del esqueleto (issue #1). El diseño D y los componentes llegan con #8-#11 (Jose) y el
+// i18n con #2: aquí solo lo imprescindible para que todas las páginas compartan <head>.
+import "../styles/global.css";
+
+interface Props {
+  titulo: string;
+  descripcion: string;
+  idioma?: string;
+}
+
+const { titulo, descripcion, idioma = "es" } = Astro.props;
+---
+
+<!doctype html>
+<html lang={idioma}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Hasta la fase F4 (dominio propio) nada se indexa. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

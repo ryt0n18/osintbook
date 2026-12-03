@@ -212,15 +212,18 @@ Solo datos reservados o claramente ficticios:
 
 ## 12. Comandos
 
+Node.js: la versión de `.nvmrc` (26 LTS), instalada con `fnm` o `nvm` (`fnm use` / `nvm use` en la carpeta).
+
 ```bash
-npm install          # dependencias
-npm run dev          # servidor local
-npm run build        # build + validación de esquemas + índice Pagefind
-npm run check        # astro check (tipos y esquemas)
-npm run enlaces      # lychee en local
+npm ci               # dependencias exactas del package-lock.json (usa esto, no npm install, salvo al añadir una)
+npm run dev          # servidor local en http://localhost:4321
+npm run build        # build estático en dist/ (más adelante: validación de esquemas e índice Pagefind)
+npm run check        # astro check: tipos y esquemas
+npm run preview      # sirve dist/ en local
+npm run enlaces      # lychee sobre dist/ (necesita lychee instalado; la CI lo ejecuta siempre)
 ```
 
-(Se confirmarán al crear el esqueleto en la fase F1.)
+Las dependencias se fijan a versión exacta (`--save-exact`) y cada una nueva se justifica en el PR.
 
 ## 13. Comando `/ficha <herramienta>`
 

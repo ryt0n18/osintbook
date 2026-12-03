@@ -1,0 +1,3 @@
+# Hasta la fase F4 (dominio propio) no se indexa nada.
+User-agent: *
+Disallow: /

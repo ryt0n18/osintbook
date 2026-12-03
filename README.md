@@ -3,8 +3,17 @@
 El manual abierto de herramientas OSINT: fichas con instalación verificada por sistema, ejemplos prácticos,
 tutoriales en varios idiomas, guías por tipo de investigación, glosario y ética. Educativo y defensivo.
 
-> **Estado:** fase F0 terminada (investigación y plan). La web todavía no existe; el esqueleto llega en la
-> fase F1.
+> **Estado:** fase F1 (esqueleto y diseño). La web aún no tiene contenido.
+
+## Desarrollo
+
+Necesitas Node.js 26 LTS (versión en `.nvmrc`; recomendado instalarlo con [fnm](https://github.com/Schniz/fnm)).
+
+```bash
+npm ci
+npm run dev      # http://localhost:4321
+npm run build    # genera dist/
+```
 
 ## Documentos
 
