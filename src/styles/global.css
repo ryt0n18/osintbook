@@ -1,0 +1,33 @@
+/* Estilos globales mínimos del esqueleto. El sistema de diseño D (variables, temas, tipografías) es el
+   issue #8. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light dark;
+  --fondo: #000;
+  --tinta: #e8e8e8;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --fondo: #f2f2f0;
+    --tinta: #0a0a0a;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font: 16px/1.6 ui-monospace, monospace;
+}
+
+main {
+  max-width: 70ch;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
