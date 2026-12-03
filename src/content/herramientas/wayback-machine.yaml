@@ -1,0 +1,32 @@
+nombre: Wayback Machine
+web: https://web.archive.org
+categorias: [archivo-web]
+plataformas: [web, extension, android, ios]
+precio: gratis
+codigo_abierto: false
+licencia: propietaria
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-03
+instalacion: []
+tutoriales:
+  - titulo: "Using the Wayback Machine"
+    url: https://help.archive.org/help/using-the-wayback-machine/
+    idioma: en
+    tipo: texto
+    autor: Internet Archive
+  - titulo: "Using Archive.org for OSINT Investigations"
+    url: https://osintcurio.us/2021/03/03/using-archive-org-for-osint-investigations/
+    idioma: en
+    tipo: texto
+    autor: OSINT Curious
+  - titulo: "Ver páginas web antiguas con Wayback Machine y otras herramientas"
+    url: https://www.ionos.es/digitalguide/paginas-web/creacion-de-paginas-web/ver-paginas-web-antiguas/
+    idioma: es
+    tipo: texto
+    autor: IONOS Digital Guide
+relacionadas: []
+alternativas: []

@@ -1,0 +1,54 @@
+nombre: ExifTool
+web: https://exiftool.org
+repo: https://github.com/exiftool/exiftool
+categorias: [documentos-metadatos, imagenes-video]
+plataformas: [windows, macos, linux, cli]
+precio: gratis
+codigo_abierto: true
+licencia: Artistic-1.0-Perl OR GPL-1.0-or-later
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "13.64"
+comprobada: 2026-12-03
+instalacion:
+  - plataforma: linux
+    comandos:
+      - "tar -xzf Image-ExifTool-13.64.tar.gz"
+      - "cd Image-ExifTool-13.64"
+      - "perl Makefile.PL"
+      - "make test"
+      - "sudo make install"
+    fuente: https://exiftool.org/install.html#Unix
+  - plataforma: macos
+    comandos:
+      - "cd ~/Desktop"
+      - "tar -xzf Image-ExifTool-13.64.tar.gz"
+      - "cd Image-ExifTool-13.64"
+      - "sudo cp -r exiftool lib /usr/local/bin"
+    fuente: https://exiftool.org/install.html#OSX
+tutoriales:
+  - titulo: "ExifTool (OSINT Toolkit)"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/exiftool
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Image Digging"
+    url: https://exposingtheinvisible.org/en/guides/image-digging
+    idioma: en
+    tipo: texto
+    autor: Tactical Tech (Exposing the Invisible)
+  - titulo: "Work with Open-Source Intelligence (Part 1): Extracting information from online images"
+    url: https://resources.rsf.org/work-with-open-source-intelligence-part-1-extracting-information-from-online-images/
+    idioma: en
+    tipo: texto
+    autor: Reporters Without Borders (RSF)
+  - titulo: "Ver y editar metadatos de archivos con ExifTool en Linux y Windows"
+    url: https://www.solvetic.com/tutoriales/article/3885-ver-editar-metadatos-de-archivos-exiftool-linux-windows/
+    idioma: es
+    tipo: texto
+    autor: Solvetic
+relacionadas: []
+alternativas: []
