@@ -90,6 +90,8 @@ codigo_abierto: true
 licencia: MIT             # SPDX si es software libre; "propietaria" si no
 requiere: []              # cuenta | api | hardware | tor
 nivel: principiante       # principiante | intermedio | avanzado
+riesgo: medio             # bajo | medio | alto: peor uso realista (alto = aviso destacado en la ficha)
+ambito: global            # global | código de país ISO (MX, ES…) para fuentes oficiales de un país
 estado: activa            # activa | sin-mantener | desaparecida
 ultima_version: "0.15.0"  # o fecha del último commit si no hay releases
 comprobada: 2026-12-03    # última vez que ALGUIEN comprobó enlaces, instalación y estado
@@ -105,8 +107,11 @@ tutoriales:               # todos los idiomas; se filtran en la web
     autor: "…"
 relacionadas: [maigret, whatsmyname]   # slugs existentes (el build lo comprueba)
 alternativas: [maigret]
-excluir_motivo: null      # si no es apta, no se crea: este campo es solo para el registro de descartes
 ```
+
+El esquema real está en `src/content.config.ts` (Zod, objetos estrictos: un campo que no existe es un
+error) y las comprobaciones entre colecciones en `src/lib/validar-contenido.ts`. Las herramientas no aptas
+no se crean: van a `docs/descartes.md`.
 
 ### 5.2 `src/content/fichas/<idioma>/<slug>.md` (texto propio en cada idioma)
 

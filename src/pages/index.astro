@@ -1,5 +1,9 @@
 ---
 import Base from "../layouts/Base.astro";
+import { validarContenido } from "../lib/validar-contenido";
+
+// Valida todo el contenido en cada build (la portada siempre se genera).
+await validarContenido();
 ---
 
 <Base titulo="OsintBook" descripcion="El manual abierto de herramientas OSINT. En construcción.">
