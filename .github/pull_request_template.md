@@ -6,6 +6,8 @@ Closes #
 
 ## Comprobaciones
 
+<!-- No hace falta revisión del otro: fusiona tú con squash cuando la CI esté en verde. -->
+
 - [ ] La rama sale de `main` actualizado y se llama `alvaro/…` o `jose/…`
 - [ ] `npm run build` pasa sin errores (esquemas válidos)
 - [ ] Solo enlaces a webs oficiales y repositorios originales

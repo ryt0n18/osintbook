@@ -1,6 +1,6 @@
 # OsintBook — plan del proyecto
 
-> **Borrador v0 · 2026-12-03 · pendiente de aprobación de Álvaro.** Basado en la investigación de
+> **v1 · aprobado por Álvaro el 2026-12-03.** Basado en la investigación de
 > `docs/investigacion/` (informes por idioma/región, listas de referencia, SEO, verificaciones técnicas y `herramientas.csv` con 538 herramientas).
 > Los datos que no se pudieron comprobar están marcados `sin verificar` en esos informes.
 
@@ -245,7 +245,8 @@ fuentes OFL autoalojadas, móvil primero, objetivo Lighthouse ≥ 95.
   nos permite **reutilizar datos de awesome-osint** (misma licencia) citándolo.
 - **Licencias**: código MIT (`LICENSE`), contenido CC BY-SA 4.0 (`LICENSE-CONTENIDO`).
 - Jose como colaborador con escritura (lo invitas tú cuando apruebes).
-- `main` protegida: PR obligatorio, 1 aprobación de la otra persona, CI en verde, sin force-push.
+- `main` protegida: PR obligatorio, CI en verde, sin force-push. **Sin revisión obligatoria** (decisión del
+  2026-12-03): cada uno fusiona lo suyo; la revisión es opcional.
 - Ramas `alvaro/…` y `jose/…`; squash al fusionar.
 - **Issues + GitHub Projects** (tablero con columnas Pendiente / En curso / En revisión / Hecho). Una
   etiqueta por categoría (`cat:dominios-dns`…), una por fase (`F2`…) y `ficha`, `guia`, `infra`, `etica`.
@@ -300,8 +301,8 @@ Equilibrado para no pisarnos (se ajusta en el tablero):
 | Titular menor de edad | AdSense y aviso legal a nombre de un adulto |
 | Problemas legales (197 CP, RGPD) | Sin datos reales, sin binarios ni bases filtradas, ética visible, retirada en ≤ 7 días, revisión jurídica antes de F5 |
 | Enlaces rotos o herramientas muertas | lychee en cada PR + revisión semanal automática + fecha `comprobada` visible |
-| Copiar textos sin querer | Norma de redacción propia; revisión cruzada; reutilizar solo datos con licencia compatible (MIT, CC0, CC BY-SA) |
-| Contenido a escala de baja calidad (spam de Google) | Ritmo humano: cada ficha probada y revisada por el otro |
+| Copiar textos sin querer | Norma de redacción propia; revisión opcional del otro; reutilizar solo datos con licencia compatible (MIT, CC0, CC BY-SA) |
+| Contenido a escala de baja calidad (spam de Google) | Ritmo humano: cada ficha probada por quien la hace y leída por una persona antes de fusionar |
 | Pisarnos el trabajo | Categorías asignadas, issues y ramas por persona, PR obligatorio |
 | Divergencia entre los dos Claudes | `CLAUDE.md` único, `/ficha`, esquema Zod que rompe el build |
 | Límite de 20.000 archivos de Cloudflare | Medirlo en CI al añadir idiomas |

@@ -35,15 +35,15 @@ Para cada tarea:
 - Respeta los límites éticos de `CLAUDE.md`: si una herramienta puede servir para acosar, doxear o entrar
   sin permiso, no la publiques; márcala para revisar en el issue y avísame.
 - Commits pequeños en español y en imperativo («Añade ficha de Maigret»).
-- Al terminar, abre un pull request con la plantilla, enlazando el issue (`Closes #N`), y pide la revisión
-  a Álvaro (`gh pr create --reviewer ryt0n18`), y mueve el issue a «En revisión». No fusiones nada sin su
-  aprobación ni con la CI en rojo.
-- Cuando Álvaro me pida una revisión, revisa su PR con el mismo cuidado: esquema, fuentes, enlaces,
-  redacción propia y ética. Deja los comentarios en el PR.
+- Al terminar, abre un pull request con la plantilla, enlazando el issue (`Closes #N`), y mueve el issue a
+  «En revisión». No hace falta que Álvaro lo revise: cuando yo te lo diga y la CI esté en verde, fusiónalo
+  con squash y pasa el issue a «Hecho». Nunca fusiones con la CI en rojo ni PR de Álvaro.
+- Si Álvaro me pide opinión sobre un PR suyo, revísalo con cuidado (esquema, fuentes, enlaces, redacción
+  propia y ética) y deja los comentarios en el PR.
 - Si una norma de `CLAUDE.md` no encaja o falta algo, no la cambies por tu cuenta: propónla en un issue o en
   un PR aparte que solo toque normas.
 
-No hagas sin preguntarme: fusionar, desplegar, cambiar ajustes del repo o de Cloudflare, encender anuncios,
+No hagas sin preguntarme: fusionar, desplegar a mano, cambiar ajustes del repo o de Cloudflare, encender anuncios,
 dar de alta cuentas o servicios, ni borrar ramas que no sean mías.
 
 Si no sabes cómo seguir o algo choca con lo que está haciendo Álvaro, para y pregúntame.
