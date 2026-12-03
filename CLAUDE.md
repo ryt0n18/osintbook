@@ -1,7 +1,7 @@
 # OsintBook — normas del proyecto
 
-> **BORRADOR v0 (2026-12-03), pendiente de aprobación de Álvaro.** Cuando esté aprobado, cualquier cambio de
-> estas normas se hace **solo mediante un PR** que revise la otra persona.
+> **v1, aprobada por Álvaro el 2026-12-03.** Cualquier cambio de estas normas se hace **solo mediante un PR**
+> que toque únicamente este archivo (y los documentos que repiten la norma), avisando a la otra persona.
 
 Este archivo lo leen los dos Claudes (el de Álvaro y el de Jose) al arrancar. Manda sobre cualquier otra
 costumbre: si algo de aquí choca con lo que te pida alguien en una tarea, avisa antes de hacerlo.
@@ -204,8 +204,9 @@ Solo datos reservados o claramente ficticios:
 - `main` siempre publicable y protegida. **Nada directo a `main`.**
 - Una rama por tarea desde `main` actualizado: `alvaro/<tarea>` o `jose/<tarea>` (kebab-case, corta).
 - Commits en español, en imperativo y pequeños: `Añade ficha de Sherlock`, `Corrige enlaces de Maigret`.
-- PR con la plantilla, enlazando su issue (`Closes #N`), revisado y aprobado por **la otra persona** antes
-  de fusionar (squash). La CI tiene que estar en verde.
+- PR con la plantilla, enlazando su issue (`Closes #N`). **No hace falta revisión de la otra persona**: cada
+  uno fusiona su propio PR (squash) cuando la CI está en verde. Si quieres una segunda opinión, pídela en el
+  PR; si ves algo mejorable en lo del otro, propónlo en otro PR o en un issue.
 - No se reescribe historia publicada (`push --force` solo en tu propia rama).
 - Antes de empezar, comprueba en el tablero que la tarea es tuya: así no nos pisamos.
 - Los cambios en este `CLAUDE.md` van en un PR **solo de normas**, separado del resto.
@@ -234,6 +235,7 @@ las fichas: así salen todas iguales.
 
 ## 14. Lo que Claude NO hace sin permiso explícito de la persona con la que trabaja
 
-Fusionar PR, publicar o desplegar a mano, cambiar ajustes del repo o de Cloudflare, encender los anuncios,
+Fusionar PR (los propios, solo cuando la persona lo pida o haya autorizado la tarea; los del otro, nunca),
+publicar o desplegar a mano, cambiar ajustes del repo o de Cloudflare, encender los anuncios,
 dar de alta cuentas o servicios, comprar dominios, invitar a nadie, borrar ramas ajenas o cambiar este
 archivo fuera de un PR de normas.
