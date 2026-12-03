@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OsintBook · muestra del sistema de diseño</title>
+<!-- Muestra para revisar el issue #8 sin el esqueleto de Astro. Ábrela con un servidor local desde la raíz
+     del repo (el conmutador de tema es un módulo JS y no funciona abriendo el archivo con doble clic).
+     Cuando exista el esqueleto, esta página se sustituye por una ruta interna de Astro. -->
+<script>try{var t=localStorage.getItem("osintbook-tema");if(t==="claro"||t==="oscuro")document.documentElement.dataset.tema=t}catch(e){}</script>
+<link rel="stylesheet" href="../../src/styles/tema.css">
+<style>
+/* Solo para la muestra: en producción las fuentes se sirven desde /fuentes/ (carpeta public/). */
+@font-face{font-family:"Doto";src:url("../../public/fuentes/doto-variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Share Tech Mono";src:url("../../public/fuentes/share-tech-mono.ttf") format("truetype");font-display:swap}
+/* Estilos de la propia muestra (no forman parte del sistema). */
+.muestra-barra{display:flex;justify-content:space-between;align-items:center;gap:var(--e-4);padding-block:var(--e-4);border-bottom:var(--grosor) solid var(--borde)}
+.muestra-boton{font:inherit;color:var(--tinta);background:var(--fondo);border:var(--grosor) solid var(--borde);border-radius:var(--radio);padding:var(--e-1) var(--e-3);cursor:pointer}
+.muestra-boton[aria-pressed="true"],.muestra-boton:hover{background:var(--tinta);color:var(--fondo)}
+.muestra-color{padding:var(--e-4)}
+.muestra-color span{display:block;height:48px;margin-bottom:var(--e-2);border:var(--grosor) solid var(--borde)}
+.muestra-color code{display:block}
+.muestra-seccion{margin-block:var(--e-7)}
+.muestra-escala p{margin:0}
+.muestra-texto-suave{color:var(--suave)}
+</style>
+</head>
+<body>
+<header class="envoltorio muestra-barra">
+  <strong>Muestra del sistema de diseño D</strong>
+  <button type="button" class="muestra-boton" data-conmutador-tema aria-label="Modo oscuro">◐</button>
+</header>
+
+<main class="envoltorio">
+  <section class="muestra-seccion">
+    <h1><span class="glitch">El manual abierto</span> de herramientas OSINT<span class="cursor" aria-hidden="true"></span></h1>
+    <p class="sobre-lluvia muestra-texto-suave">Texto secundario sobre fondo semitransparente, como el de la portada encima de la lluvia.</p>
+  </section>
+
+  <section class="muestra-seccion">
+    <h2>Colores</h2>
+    <div class="rejilla">
+      <div class="marco muestra-color"><span style="background:var(--fondo)"></span><code>--fondo</code></div>
+      <div class="marco muestra-color"><span style="background:var(--panel)"></span><code>--panel</code></div>
+      <div class="marco muestra-color"><span style="background:var(--tinta)"></span><code>--tinta</code></div>
+      <div class="marco muestra-color"><span style="background:var(--suave)"></span><code>--suave</code></div>
+      <div class="marco muestra-color"><span style="background:var(--tenue)"></span><code>--tenue</code> (solo decoración)</div>
+      <div class="marco muestra-color"><span style="background:var(--borde)"></span><code>--borde</code></div>
+    </div>
+  </section>
+
+  <section class="muestra-seccion muestra-escala">
+    <h2>Tipografía</h2>
+    <h3>Título de ficha (h3)</h3>
+    <h4>Subapartado (h4, en mono)</h4>
+    <p>Texto base en Share Tech Mono, 15 px. Frases cortas, de tú. <a href="#">Un enlace</a> subrayado.</p>
+    <p class="muestra-texto-suave">Texto secundario en <code>--suave</code>.</p>
+    <p style="font-size:var(--t-pequeno)">Texto pequeño (13 px): insignias, chips, pie.</p>
+    <p style="font-size:var(--t-mini)">Texto mini (12 px): notas.</p>
+    <pre><code>pipx install sherlock-project
+sherlock usuario_de_ejemplo</code></pre>
+  </section>
+
+  <section class="muestra-seccion">
+    <h2>Rejilla y marcos</h2>
+    <div class="disposicion">
+      <article class="marco" style="padding:var(--e-5)">
+        <h3>Contenido</h3>
+        <p>Columna principal. Por debajo de 820 px el lateral pasa debajo.</p>
+      </article>
+      <aside class="marco" style="padding:var(--e-4)">
+        <strong>Lateral</strong>
+        <p class="muestra-texto-suave">300 px fijos.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<script type="module">
+  import { preparaConmutador } from "../../src/scripts/tema.js";
+  preparaConmutador();
+</script>
+</body>
+</html>
