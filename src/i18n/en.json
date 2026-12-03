@@ -25,6 +25,7 @@
     "sitio.descripcion": "OSINT tool guides with verified installation for each system, examples and tutorials. Educational and defensive.",
     "sitio.enConstruccion": "Under construction (phase F1).",
     "idioma.cambiar": "Language",
-    "idioma.elegir": "Choose a language"
+    "idioma.elegir": "Choose a language",
+    "tema.oscuro": "Dark mode"
   }
 }
