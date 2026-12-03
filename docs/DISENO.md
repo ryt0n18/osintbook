@@ -5,15 +5,14 @@ Las normas mandan sobre este documento; aquí está **cómo** se aplican.
 
 | Pieza | Archivo |
 |---|---|
-| Variables, fuentes, base, rejilla y bordes | `src/styles/tema.css` |
-| Modo claro/oscuro (preferencia del sistema + conmutador recordado) | `src/scripts/tema.js` |
+| Variables, fuentes, base, rejilla y bordes | `src/styles/global.css` (lo importa `src/layouts/Base.astro`) |
+| Modo claro/oscuro (preferencia del sistema + conmutador recordado) | `src/scripts/tema.ts` y el botón `src/components/ConmutadorTema.astro` |
 | Fuentes autoalojadas y sus licencias OFL | `public/fuentes/` |
-| Muestra para revisar sin el esqueleto | `docs/diseno/muestra.html` (con un servidor local desde la raíz) |
 
 ## Reglas de uso
 
 - **Solo variables.** Ningún color, fuente, tamaño de letra o radio escrito a mano en los componentes.
-  Si hace falta uno nuevo, se añade aquí y en `tema.css` en el mismo PR.
+  Si hace falta uno nuevo, se añade aquí y en `global.css` en el mismo PR.
 - `--tenue` es **solo decoración** (bordes punteados, separadores): nunca para texto ni para el único
   borde que identifica un control. El texto secundario va en `--suave`.
 - Lo activo o seleccionado se marca **invirtiendo** (`background: var(--tinta); color: var(--fondo)`),
@@ -62,7 +61,7 @@ en las filas oscurecidas por el barrido (ver abajo).
    `<html data-tema="…">`.
 3. Un script mínimo en línea en el `<head>` (`TEMA_INICIAL`) aplica la elección antes de pintar, para
    que no parpadee el tema contrario.
-4. El botón: `<button type="button" data-conmutador-tema aria-label="Modo oscuro">` (texto desde i18n);
+4. El botón (`ConmutadorTema.astro`): `<button type="button" data-conmutador-tema>` con la etiqueta fija `tema.oscuro` de i18n;
    el script pone `aria-pressed` según el modo activo.
 
 ## Contraste (WCAG 2.2 AA)
