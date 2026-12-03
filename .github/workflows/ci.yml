@@ -1,0 +1,56 @@
+# CI de OsintBook (issue #5): en cada PR y en cada fusión a main.
+# Si falla cualquier paso, el PR sale en rojo y no se puede fusionar (check obligatorio en «main protegida»).
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    name: Build y comprobaciones
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Dependencias
+        run: npm ci
+
+      - name: Tipos y esquemas (astro check)
+        run: npm run check
+
+      - name: Build (valida también el contenido)
+        run: npm run build
+
+      - name: Enlaces rotos (lychee)
+        uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          args: --no-progress --exclude-loopback --root-dir ${{ github.workspace }}/dist 'dist/**/*.html'
+          fail: true
+          jobSummary: true
+
+      - name: Lighthouse (≥ 95 en móvil)
+        run: npm run lighthouse
+
+      - name: Guardar informes de Lighthouse
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: lighthouse
+          path: .lighthouseci/
+          if-no-files-found: ignore
+          retention-days: 14
