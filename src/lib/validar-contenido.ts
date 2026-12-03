@@ -57,7 +57,7 @@ async function validar() {
 
   for (const f of fichas) {
     const [idioma, slug] = f.id.split("/");
-    if (!(IDIOMAS as readonly string[]).includes(idioma)) {
+    if (!IDIOMAS.includes(idioma)) {
       errores.push(`${f.filePath}: «${idioma}» no es un idioma publicado (${IDIOMAS.join(", ")}).`);
     }
     if (!slug || !SLUG.test(nombreArchivo(f.filePath))) {

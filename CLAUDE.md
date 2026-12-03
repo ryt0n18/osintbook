@@ -72,6 +72,19 @@ docs/                      PLAN, investigación, maquetas, PROMPT-JOSE
 .claude/commands/ficha.md  comando /ficha
 ```
 
+### Idiomas y rutas
+
+- Todo sale de `src/i18n/`: `idiomas.json` (idiomas publicados, por defecto y `x-default`) y un
+  `<idioma>.json` por idioma con `rutas` (segmentos traducidos: `herramientas` ↔ `tools`) y `ui` (textos de
+  interfaz). **Ningún texto visible se escribe a mano en un componente**: va a `ui` con la misma clave en
+  todos los idiomas (el build falla si falta una).
+- En código: `t(idioma, "clave")`, `url(idioma, "herramientas", slug)` y `alternativas("herramientas", slug)`
+  de `src/i18n/index.ts`. Nunca rutas escritas a mano.
+- Una sección con slug traducido es una sola plantilla en `src/pages/[idioma]/[<seccion>]/…` con
+  `getStaticPaths = () => rutasDeSeccion("<seccion>", "<seccion>")`. Los segmentos con barra (`legal/…`)
+  necesitan parámetro de resto (`[...legal]`).
+- Cada página pasa `alternativas` al layout `Base`: con eso salen el `hreflang` y el selector de idioma.
+
 ## 5. Esquema de una herramienta
 
 Dos piezas por herramienta, con el **mismo slug** (minúsculas, guiones, sin tildes: `sherlock`,
