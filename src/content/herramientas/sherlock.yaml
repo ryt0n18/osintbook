@@ -1,0 +1,48 @@
+nombre: Sherlock
+web: https://sherlockproject.xyz
+repo: https://github.com/sherlock-project/sherlock
+categorias: [personas-usuarios, redes-sociales]
+plataformas: [linux, macos, windows, cli, docker]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "0.16.2"
+comprobada: 2026-12-03
+instalacion:
+  - plataforma: linux
+    comandos: ["pipx install sherlock-project"]
+    fuente: https://sherlockproject.xyz/installation
+  - plataforma: macos
+    comandos: ["pipx install sherlock-project"]
+    fuente: https://sherlockproject.xyz/installation
+  - plataforma: windows
+    comandos: ["pipx install sherlock-project"]
+    fuente: https://sherlockproject.xyz/installation
+  - plataforma: docker
+    comandos:
+      - "docker pull sherlock/sherlock"
+      - "docker run --rm -t sherlock/sherlock osintbook_demo"
+    fuente: https://sherlockproject.xyz/installation
+tutoriales:
+  - titulo: "Sherlock (OSINT Toolkit)"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/sherlock
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Find Usernames Across Social Networks with Sherlock"
+    url: https://www.hongkiat.com/blog/sherlock-username-search-tool-guide/
+    idioma: en
+    tipo: texto
+    autor: Hongkiat
+  - titulo: "5 herramientas OSINT gratuitas para redes sociales"
+    url: https://www.welivesecurity.com/la-es/2023/02/28/5-herramientas-osint-gratuitas-redes-sociales/
+    idioma: es
+    tipo: texto
+    autor: ESET (WeLiveSecurity)
+relacionadas: []
+alternativas: []

@@ -1,0 +1,12 @@
+// Despliegue en Cloudflare Workers con static assets (issue #6). Lo usa Workers Builds: al fusionar en main
+// publica la web, y en cada rama/PR sube una versión de previsualización. Solo sirve los archivos de dist/.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "osintbook",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  },
+  // Previsualizaciones por rama/PR (`wrangler preview`): el bloque puede ir vacío.
+  "previews": {}
+}

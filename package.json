@@ -13,7 +13,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "enlaces": "lychee --no-progress --root-dir \"$PWD/dist\" \"dist/**/*.html\""
+    "enlaces": "lychee --no-progress --exclude-loopback --root-dir \"$PWD/dist\" \"dist/**/*.html\"",
+    "lighthouse": "npx --yes @lhci/cli@0.16.1 autorun"
   },
   "dependencies": {
     "astro": "7.4.14"
@@ -21,6 +22,7 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@types/node": "26.6.11",
-    "typescript": "6.0.3"
+    "typescript": "6.0.3",
+    "wrangler": "4.165.0"
   }
 }
