@@ -1,0 +1,23 @@
+name: Retirada de contenido
+description: Pedir que se retire o corrija algo publicado en OsintBook
+title: "Retirada: <página>"
+labels: [retirada]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Los issues son públicos.** No escribas aquí datos personales tuyos ni de nadie: basta con la URL
+        y el motivo. Respondemos en un máximo de 7 días y, mientras lo revisamos, retiramos el contenido.
+  - type: input
+    id: url
+    attributes: {label: URL de la página}
+    validations: {required: true}
+  - type: dropdown
+    id: motivo
+    attributes:
+      label: Motivo
+      options: [Facilita acoso o doxing, Datos personales, Derechos de autor, Información incorrecta, Otro]
+    validations: {required: true}
+  - type: textarea
+    id: detalle
+    attributes: {label: Explicación (sin datos personales)}

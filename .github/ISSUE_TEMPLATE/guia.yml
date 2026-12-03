@@ -1,0 +1,15 @@
+name: Guía
+description: Proponer o encargar una guía por tipo de investigación
+title: "Guía: <cómo hacer X>"
+labels: [guia]
+body:
+  - type: input
+    id: titulo
+    attributes: {label: Título provisional, placeholder: Cómo verificar una foto}
+    validations: {required: true}
+  - type: textarea
+    id: alcance
+    attributes: {label: Qué debe cubrir y qué herramientas usa}
+  - type: textarea
+    id: etica
+    attributes: {label: Riesgos de uso indebido y cómo los tratamos}

@@ -1,0 +1,32 @@
+# Cómo contribuir
+
+Las normas completas están en [`CLAUDE.md`](CLAUDE.md) y mandan sobre este archivo. Aquí va el resumen
+práctico.
+
+## Flujo
+
+1. Coge un issue que esté asignado a ti en el tablero y muévelo a «En curso».
+2. Rama desde `main` actualizado: `git switch main && git pull && git switch -c <tu-nombre>/<tarea>`
+   (`alvaro/…` o `jose/…`).
+3. Commits pequeños, en español y en imperativo: `Añade ficha de Sherlock`.
+4. Antes del PR: `npm run build` sin errores (cuando exista el esqueleto, desde F1).
+5. Abre el PR con la plantilla, enlaza el issue (`Closes #N`) y pide revisión a la otra persona.
+6. Se fusiona con *squash* cuando la otra persona lo aprueba y la CI está en verde. Nada directo a `main`.
+
+## Fichas de herramientas
+
+- Usa el comando `/ficha <herramienta>` de Claude Code: sigue el esquema de `CLAUDE.md` §5.
+- Antes de hacerla, comprueba que es apta (`CLAUDE.md` §2) y que no está en
+  [`docs/descartes.md`](docs/descartes.md).
+- Solo web oficial y repositorio original. Redacción propia, sin copiar. Ejemplos con datos ficticios.
+- Instálala y pruébala de verdad en al menos una plataforma y dilo en la ficha.
+
+## Normas
+
+¿Una norma no encaja? Abre un issue o un PR que **solo** toque `CLAUDE.md`. No se cambian normas dentro de
+un PR de contenido.
+
+## Etiquetas
+
+`ficha`, `guia`, `infra`, `diseño`, `etica`, `retirada`, `normas`, una por fase (`F1`…`F6`) y una por
+categoría (`cat:<slug>`).

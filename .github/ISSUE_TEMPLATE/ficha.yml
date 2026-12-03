@@ -1,0 +1,26 @@
+name: Ficha de herramienta
+description: Proponer o encargar la ficha de una herramienta
+title: "Ficha: <herramienta>"
+labels: [ficha]
+body:
+  - type: input
+    id: nombre
+    attributes: {label: Herramienta, placeholder: Sherlock}
+    validations: {required: true}
+  - type: input
+    id: enlace
+    attributes: {label: Web oficial o repositorio ORIGINAL, placeholder: https://github.com/autor/proyecto}
+    validations: {required: true}
+  - type: input
+    id: categorias
+    attributes: {label: Categorías (slugs de CLAUDE.md §5.3), placeholder: personas-usuarios, redes-sociales}
+  - type: checkboxes
+    id: etica
+    attributes:
+      label: Ética
+      options:
+        - label: He comprobado que no está en docs/descartes.md y que cumple CLAUDE.md §2
+          required: true
+  - type: textarea
+    id: notas
+    attributes: {label: Notas (por qué es útil, dudas, riesgo de uso indebido)}
