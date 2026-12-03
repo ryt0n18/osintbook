@@ -6,5 +6,7 @@
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist"
-  }
+  },
+  // Previsualizaciones por rama/PR (`wrangler preview`): el bloque puede ir vacío.
+  "previews": {}
 }

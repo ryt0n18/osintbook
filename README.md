@@ -15,6 +15,15 @@ npm run dev      # http://localhost:4321
 npm run build    # genera dist/
 ```
 
+## Publicación
+
+No se publica a mano. Cloudflare Workers construye y publica la web sola:
+
+- Al fusionar un PR en `main`, se actualiza la web.
+- Cada PR tiene su propia previsualización: Cloudflare deja el enlace en el PR.
+
+Hasta la fase F4 la web lleva `noindex` y no aparece en buscadores.
+
 ## Documentos
 
 - [`docs/PLAN.md`](docs/PLAN.md) — plan, taxonomía, arquitectura, fases y reparto.
