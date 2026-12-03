@@ -1,14 +1,26 @@
 ---
+// Raíz «/»: elige idioma según el navegador y, sin JavaScript, enseña los enlaces. Además valida todo el
+// contenido en cada build (esta página siempre se genera).
 import Base from "../layouts/Base.astro";
+import { IDIOMAS, IDIOMA_POR_DEFECTO, nombreIdioma, t, url } from "../i18n";
 import { validarContenido } from "../lib/validar-contenido";
 
-// Valida todo el contenido en cada build (la portada siempre se genera).
 await validarContenido();
+
+const destinos = Object.fromEntries(IDIOMAS.map((idioma) => [idioma, url(idioma)]));
 ---
 
-<Base titulo="OsintBook" descripcion="El manual abierto de herramientas OSINT. En construcción.">
+<Base titulo="OsintBook" descripcion={t(IDIOMA_POR_DEFECTO, "sitio.descripcion")} idioma={IDIOMA_POR_DEFECTO}>
+  <script is:inline define:vars={{ destinos, porDefecto: IDIOMA_POR_DEFECTO }}>
+    const preferido = (navigator.languages || [navigator.language])
+      .map((l) => String(l).toLowerCase().split("-")[0])
+      .find((l) => l in destinos);
+    location.replace(destinos[preferido || porDefecto]);
+  </script>
   <main>
     <h1>OsintBook</h1>
-    <p>El manual abierto de herramientas OSINT. En construcción (fase F1).</p>
+    <ul>
+      {IDIOMAS.map((idioma) => <li><a href={url(idioma)} hreflang={idioma} lang={idioma}>{nombreIdioma(idioma)}</a></li>)}
+    </ul>
   </main>
 </Base>

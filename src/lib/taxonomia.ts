@@ -1,5 +1,6 @@
 // Taxonomía de OsintBook: slugs fijos (CLAUDE.md §5.3). Se amplía solo con un PR de normas que cambie
 // también CLAUDE.md. Los nombres visibles de cada slug van en src/i18n/<idioma>.json.
+import idiomas from "../i18n/idiomas.json";
 
 export const CATEGORIAS = [
   "personas-usuarios",
@@ -51,9 +52,8 @@ export const ESTADOS = ["activa", "sin-mantener", "desaparecida"] as const;
 export const RIESGOS = ["bajo", "medio", "alto"] as const;
 export const TIPOS_TUTORIAL = ["video", "texto", "curso"] as const;
 
-/** Idiomas publicados. Añadir uno aquí obliga a que todas las herramientas tengan su ficha en ese idioma. */
-export const IDIOMAS = ["es", "en"] as const;
-export type Idioma = (typeof IDIOMAS)[number];
+/** Idiomas publicados (src/i18n/idiomas.json). Cada herramienta necesita su ficha en todos ellos. */
+export const IDIOMAS: readonly string[] = idiomas.idiomas;
 
 /**
  * Dominios que nunca se enlazan (CLAUDE.md §8): webs de descargas de terceros, acortadores y similares.

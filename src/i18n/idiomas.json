@@ -1,0 +1,6 @@
+{
+  "$comentario": "Idiomas publicados. Para añadir uno: créalo aquí, añade src/i18n/<código>.json con las mismas claves que es.json y escribe sus fichas. No hace falta tocar código.",
+  "idiomas": ["es", "en"],
+  "porDefecto": "es",
+  "xDefault": "en"
+}

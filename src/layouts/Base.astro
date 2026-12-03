@@ -1,15 +1,20 @@
 ---
-// Layout mínimo del esqueleto (issue #1). El diseño D y los componentes llegan con #8-#11 (Jose) y el
-// i18n con #2: aquí solo lo imprescindible para que todas las páginas compartan <head>.
+// Layout base: <head> común, idioma y hreflang. El diseño D y los componentes visuales llegan con #8-#11.
 import "../styles/global.css";
+import SelectorIdioma from "../components/SelectorIdioma.astro";
+import { IDIOMA_X_DEFAULT, type Idioma } from "../i18n";
 
 interface Props {
   titulo: string;
   descripcion: string;
-  idioma?: string;
+  idioma: Idioma;
+  /** URL de esta misma página en cada idioma en que existe. Vacío = página sin equivalentes (p. ej. «/»). */
+  alternativas?: Record<Idioma, string>;
 }
 
-const { titulo, descripcion, idioma = "es" } = Astro.props;
+const { titulo, descripcion, idioma, alternativas = {} } = Astro.props;
+const absoluta = (ruta: string) => new URL(ruta, Astro.site).href;
+const xDefault = alternativas[IDIOMA_X_DEFAULT];
 ---
 
 <!doctype html>
@@ -21,9 +26,12 @@ const { titulo, descripcion, idioma = "es" } = Astro.props;
     <meta name="robots" content="noindex, nofollow" />
     <title>{titulo}</title>
     <meta name="description" content={descripcion} />
-    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="canonical" href={absoluta(Astro.url.pathname)} />
+    {Object.entries(alternativas).map(([hreflang, ruta]) => <link rel="alternate" hreflang={hreflang} href={absoluta(ruta)} />)}
+    {xDefault && <link rel="alternate" hreflang="x-default" href={absoluta(xDefault)} />}
   </head>
   <body>
+    {Object.keys(alternativas).length > 1 && <SelectorIdioma idioma={idioma} alternativas={alternativas} />}
     <slot />
   </body>
 </html>

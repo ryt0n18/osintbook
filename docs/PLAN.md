@@ -210,7 +210,8 @@ fuentes OFL autoalojadas, móvil primero, objetivo Lighthouse ≥ 95.
 - Datos estructurados: **BreadcrumbList** sí; **TechArticle/Article** con autor y fecha en guías;
   **SoftwareApplication** como metadato (sin valoración no da resultado enriquecido y no vamos a inventarla).
   **HowTo y FAQ no**: Google los retiró (HowTo en 2023; FAQ dejó de mostrarse el 7-may-2026).
-- `hreflang` por sitemap, recíproco, con `x-default` → `/en/`. Sitemap por idioma. URLs limpias.
+- `hreflang` con `<link rel="alternate">` en el `<head>` de cada página (no por sitemap: con slugs traducidos
+  el sitemap no sabe emparejar las páginas), recíproco y con `x-default` → `/en/`. Sitemap por idioma. URLs limpias.
 - E-E-A-T: autores reales en «Sobre nosotros», «probado en <SO> con la versión <X> el <fecha>» en cada
   ficha, y revisión humana de todo lo que redacte Claude (las políticas de Google castigan el contenido a
   escala sin revisión: es la razón por la que no generamos cientos de fichas de golpe).

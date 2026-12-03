@@ -1,0 +1,30 @@
+{
+  "nombre": "Español",
+  "rutas": {
+    "inicio": "",
+    "herramientas": "herramientas",
+    "categorias": "categorias",
+    "plataformas": "plataformas",
+    "paises": "paises",
+    "guias": "guias",
+    "comparar": "comparar",
+    "glosario": "glosario",
+    "etica": "etica",
+    "metodologia": "metodologia",
+    "novedades": "novedades",
+    "sobre": "sobre-nosotros",
+    "retirada": "retirada",
+    "buscar": "buscar",
+    "legal": "legal",
+    "aviso-legal": "legal/aviso-legal",
+    "privacidad": "legal/privacidad",
+    "cookies": "legal/cookies"
+  },
+  "ui": {
+    "sitio.lema": "El manual abierto de herramientas OSINT",
+    "sitio.descripcion": "Fichas de herramientas OSINT con instalación verificada por sistema, ejemplos y tutoriales. Educativo y defensivo.",
+    "sitio.enConstruccion": "En construcción (fase F1).",
+    "idioma.cambiar": "Idioma",
+    "idioma.elegir": "Elige idioma"
+  }
+}

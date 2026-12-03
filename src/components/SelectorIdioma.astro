@@ -1,0 +1,25 @@
+---
+// Enlaces a esta misma página en los demás idiomas. Sin estilos: el diseño es del issue #9.
+import { nombreIdioma, t, type Idioma } from "../i18n";
+
+interface Props {
+  idioma: Idioma;
+  alternativas: Record<Idioma, string>;
+}
+
+const { idioma, alternativas } = Astro.props;
+---
+
+<nav class="selector-idioma" aria-label={t(idioma, "idioma.cambiar")}>
+  <ul>
+    {
+      Object.entries(alternativas).map(([codigo, ruta]) => (
+        <li>
+          <a href={ruta} hreflang={codigo} lang={codigo} aria-current={codigo === idioma ? "page" : undefined}>
+            {nombreIdioma(codigo)}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
