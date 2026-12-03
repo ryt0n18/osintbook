@@ -25,6 +25,7 @@
     "sitio.descripcion": "Fichas de herramientas OSINT con instalación verificada por sistema, ejemplos y tutoriales. Educativo y defensivo.",
     "sitio.enConstruccion": "En construcción (fase F1).",
     "idioma.cambiar": "Idioma",
-    "idioma.elegir": "Elige idioma"
+    "idioma.elegir": "Elige idioma",
+    "tema.oscuro": "Modo oscuro"
   }
 }

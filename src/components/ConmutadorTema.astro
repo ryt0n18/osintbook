@@ -1,0 +1,38 @@
+---
+// Botón de modo claro/oscuro (issue #8). La cabecera (issue #9) decide dónde va; la lógica está en
+// src/scripts/tema.ts y el script inicial, en línea en el <head> de Base.astro.
+import { t, type Idioma } from "../i18n";
+
+interface Props {
+  idioma: Idioma;
+}
+
+const { idioma } = Astro.props;
+---
+
+<button type="button" class="conmutador-tema" data-conmutador-tema aria-label={t(idioma, "tema.oscuro")}>
+  <span aria-hidden="true">◐</span>
+</button>
+
+<script>
+  import { preparaConmutador } from "../scripts/tema";
+  preparaConmutador();
+</script>
+
+<style>
+  .conmutador-tema {
+    font: inherit;
+    padding: var(--e-1) var(--e-3);
+    color: var(--tinta);
+    background: var(--fondo);
+    border: var(--grosor) solid var(--borde);
+    border-radius: var(--radio);
+    cursor: pointer;
+  }
+
+  .conmutador-tema:hover,
+  .conmutador-tema[aria-pressed="true"] {
+    color: var(--fondo);
+    background: var(--tinta);
+  }
+</style>

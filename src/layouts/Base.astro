@@ -1,8 +1,10 @@
 ---
-// Layout base: <head> común, idioma y hreflang. El diseño D y los componentes visuales llegan con #8-#11.
+// Layout base: <head> común, idioma, hreflang y modo claro/oscuro. Componentes visuales: #9-#11.
 import "../styles/global.css";
+import ConmutadorTema from "../components/ConmutadorTema.astro";
 import SelectorIdioma from "../components/SelectorIdioma.astro";
 import { IDIOMA_X_DEFAULT, type Idioma } from "../i18n";
+import { TEMA_INICIAL } from "../scripts/tema";
 
 interface Props {
   titulo: string;
@@ -22,6 +24,10 @@ const xDefault = alternativas[IDIOMA_X_DEFAULT];
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Aplica el tema guardado antes de pintar (sin parpadeo). -->
+    <script is:inline set:html={TEMA_INICIAL} />
+    <!-- Doto va en el titular de cada página: se pide pronto para no saltar al cargar. -->
+    <link rel="preload" href="/fuentes/doto-variable.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Hasta la fase F4 (dominio propio) nada se indexa. -->
     <meta name="robots" content="noindex, nofollow" />
     <title>{titulo}</title>
@@ -31,6 +37,7 @@ const xDefault = alternativas[IDIOMA_X_DEFAULT];
     {xDefault && <link rel="alternate" hreflang="x-default" href={absoluta(xDefault)} />}
   </head>
   <body>
+    <ConmutadorTema idioma={idioma} />
     {Object.keys(alternativas).length > 1 && <SelectorIdioma idioma={idioma} alternativas={alternativas} />}
     <slot />
   </body>
