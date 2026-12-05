@@ -1,5 +1,5 @@
 ---
-titulo: ExifTool
+titulo: "ExifTool"
 descripcion: "Read, edit and strip metadata from photos, videos, PDFs and documents: date, camera, software and GPS coordinates. Free and open source."
 actualizada: 2026-12-03
 ---
@@ -81,14 +81,6 @@ the result.
 - **`_original` files everywhere** → those are backups. Add `-overwrite_original` if you don't want them, but
   only when you're working on copies.
 - **No GPS data at all** → the photo never had it, or a platform removed it. That's not an ExifTool bug.
-
-## Legal and responsible use
-
-Reading the metadata of a file you were sent, or that is public, is legal, but **using the coordinates to
-locate a person** without a legitimate reason can amount to stalking or a privacy breach (the GDPR in the
-EU). Editing metadata to pass one image off as another can be forgery. Use it to verify content, protect your
-own files, and in investigations with consent or a clear public interest. More in our
-[ethics guide](/en/ethics/).
 
 ## Alternatives
 

@@ -1,5 +1,5 @@
 ---
-titulo: ExifTool
+titulo: "ExifTool"
 descripcion: "Lee, edita y borra los metadatos de fotos, vídeos, PDF y documentos: fecha, cámara, programa y coordenadas GPS. Gratis y de código abierto."
 actualizada: 2026-12-03
 ---
@@ -82,14 +82,6 @@ resultado.
 - **Aparecen archivos `_original` por todas partes** → es la copia de seguridad. Añade `-overwrite_original`
   si no la quieres, pero solo cuando trabajes sobre copias.
 - **No sale ningún dato GPS** → la foto no lo tenía o una plataforma lo eliminó. No es un fallo de ExifTool.
-
-## Uso legal y responsable
-
-Leer los metadatos de un archivo que te han enviado o que es público es legal, pero **usar las coordenadas
-para localizar a una persona** sin un motivo legítimo puede ser acoso o vulnerar su privacidad (en la UE, el
-RGPD). Editar metadatos para hacer pasar una imagen por otra puede ser falsificación. Úsalo para verificar
-contenido, proteger tus propios archivos y en investigaciones con permiso o interés público. Más en nuestra
-[guía de ética](/es/etica/).
 
 ## Alternativas
 

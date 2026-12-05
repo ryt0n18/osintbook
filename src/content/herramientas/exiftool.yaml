@@ -29,6 +29,11 @@ instalacion:
       - "cd Image-ExifTool-13.64"
       - "sudo cp -r exiftool lib /usr/local/bin"
     fuente: https://exiftool.org/install.html#OSX
+descargas:
+  - plataforma: windows
+    url: https://exiftool.org/install.html#Windows
+  - plataforma: macos
+    url: https://exiftool.org/install.html#MacOS
 tutoriales:
   - titulo: "ExifTool (OSINT Toolkit)"
     url: https://bellingcat.gitbook.io/toolkit/more/all-tools/exiftool
