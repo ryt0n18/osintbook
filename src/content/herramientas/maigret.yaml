@@ -1,0 +1,50 @@
+nombre: Maigret
+repo: https://github.com/soxoj/maigret
+categorias: [personas-usuarios, redes-sociales]
+plataformas: [linux, macos, windows, cli, docker]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: intermedio
+riesgo: alto
+ambito: global
+estado: activa
+ultima_version: "0.6.7"
+comprobada: 2026-12-05
+instalacion:
+  - plataforma: linux
+    comandos: ["pip3 install maigret"]
+    fuente: https://github.com/soxoj/maigret#local-installation-pip
+  - plataforma: macos
+    comandos: ["pip3 install maigret"]
+    fuente: https://github.com/soxoj/maigret#local-installation-pip
+  - plataforma: windows
+    comandos: ["pip3 install maigret"]
+    fuente: https://github.com/soxoj/maigret#local-installation-pip
+  - plataforma: docker
+    comandos:
+      - "docker pull soxoj/maigret"
+      - "docker run -v /mydir:/app/reports soxoj/maigret:latest osintbook_demo --html"
+    fuente: https://github.com/soxoj/maigret#docker
+descargas:
+  - plataforma: windows
+    url: https://github.com/soxoj/maigret/releases
+tutoriales:
+  - titulo: "Maigret documentation"
+    url: https://maigret.readthedocs.io/en/latest/
+    idioma: en
+    tipo: texto
+    autor: Proyecto Maigret
+  - titulo: "How To Become an Online Detective Using Maigret"
+    url: https://www.youtube.com/watch?v=qIgwTZOmMmM
+    idioma: en
+    tipo: video
+    autor: The Git Guild
+  - titulo: "Maigret"
+    url: https://eforensicsmag.com/maigret/
+    idioma: en
+    tipo: texto
+    autor: eForensics Magazine
+relacionadas: [sherlock]
+alternativas: [sherlock]
