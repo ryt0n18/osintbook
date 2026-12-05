@@ -1,0 +1,46 @@
+nombre: TinEye
+web: https://tineye.com
+categorias: [imagenes-video, noticias-desinformacion]
+plataformas: [web, extension]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-05
+instalacion: []
+descargas:
+  - plataforma: extension
+    url: https://chromewebstore.google.com/detail/tineye-reverse-image-sear/haebnnbpedcbhciplfhjjkbafijpncjl
+  - plataforma: extension
+    url: https://addons.mozilla.org/en-US/firefox/addon/8922
+  - plataforma: extension
+    url: https://microsoftedge.microsoft.com/addons/detail/tineye-reverse-image-sear/immelfdfeiibcohphgicgbpcpebmogji
+  - plataforma: extension
+    url: https://addons.opera.com/en/extensions/details/tineye-reverse-image-search-context-menu/
+tutoriales:
+  - titulo: "TinEye Tutorial"
+    url: https://help.tineye.com/article/265-tineye-tutorial
+    idioma: en
+    tipo: texto
+    autor: TinEye
+  - titulo: "Cómo hacer una búsqueda inversa de imágenes y que no te la cuelen con una foto"
+    url: https://maldita.es/malditaeduca/20230403/busqueda-inversa-imagenes/
+    idioma: es
+    tipo: texto
+    autor: Maldita.es
+  - titulo: "Manual Reverse Image Search With Google and TinEye"
+    url: https://www.bellingcat.com/resources/how-tos/2015/05/08/manual-reverse-image-search-with-google-and-tineye/
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Verify a Photo's Origins"
+    url: https://datadetoxkit.org/en/misinformation/reversesearch/
+    idioma: en
+    tipo: texto
+    autor: Tactical Tech (Data Detox Kit)
+relacionadas: [exiftool, suncalc, wayback-machine]
+alternativas: []
