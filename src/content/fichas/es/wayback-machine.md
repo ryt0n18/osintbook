@@ -1,5 +1,5 @@
 ---
-titulo: Wayback Machine
+titulo: "Wayback Machine"
 descripcion: "Consulta cómo era una web en el pasado y guarda copias de páginas como prueba. El archivo de internet gratuito del Internet Archive."
 actualizada: 2026-12-03
 ---
@@ -20,13 +20,9 @@ En OSINT se usa sobre todo para tres cosas:
 ## Instalación
 
 No hay que instalar nada: funciona desde el navegador en [web.archive.org](https://web.archive.org). Si vas
-a usarla a menudo, el Internet Archive tiene extensiones oficiales para
-[Chrome](https://chrome.google.com/webstore/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak),
-[Firefox](https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/) y
-[Edge](https://microsoftedge.microsoft.com/addons/detail/wayback-machine/kjmickeoogghaimmomagaghnogelpcpn),
-y apps para [Android](https://play.google.com/store/apps/details?id=com.internetarchive.waybackmachine) e
-[iOS](https://apps.apple.com/us/app/wayback-machine/id1201888313). Todas las publica el propio Internet
-Archive (lo comprobamos en cada tienda). La extensión guarda la página que estás viendo con un clic y te avisa
+a usarla a menudo, el Internet Archive publica extensiones oficiales para Chrome, Firefox y Edge, y apps para
+Android e iOS (enlaces de descarga en esta ficha). Comprobamos en cada tienda que el desarrollador es el propio
+Internet Archive. La extensión guarda la página que estás viendo con un clic y te avisa
 si una página da error pero hay copia archivada.
 
 ## Ejemplo práctico
@@ -78,14 +74,6 @@ contenido. Si dos capturas tienen la misma huella, la página no cambió.
   Now*.
 - **El calendario está vacío pero sabes que la web existía** → prueba con y sin `www`, con `http` y `https`,
   o busca una subpágina concreta.
-
-## Uso legal y responsable
-
-Consultar capturas públicas es legal y es una práctica habitual en periodismo e investigación. Lo que
-encuentres sigue teniendo **derechos de autor y datos personales**: cita la captura con su fecha y su enlace,
-y no republiques datos de particulares solo porque estén archivados. Si una página tuya aparece y quieres que
-se retire, el Internet Archive atiende solicitudes en `info@archive.org`. Más en nuestra
-[guía de ética](/es/etica/).
 
 ## Alternativas
 
