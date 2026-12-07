@@ -1,0 +1,196 @@
+---
+// Ficha de una herramienta: /es/herramientas/<slug>/, /en/tools/<slug>/… (issue #11).
+// Datos del YAML (src/content/herramientas/) y texto propio de cada idioma (src/content/fichas/<idioma>/).
+// El listado de esta misma carpeta (index.astro) es del #4; mientras no exista, nada enlaza a él.
+import { render } from "astro:content";
+import Base from "../../../layouts/Base.astro";
+import AdSlot from "../../../components/AdSlot.astro";
+import InsigniasHerramienta from "../../../components/InsigniasHerramienta.astro";
+import MigasDePan, { type Miga } from "../../../components/MigasDePan.astro";
+import PestanasInstalacion from "../../../components/PestanasInstalacion.astro";
+import TarjetaHerramienta from "../../../components/TarjetaHerramienta.astro";
+import Tutoriales from "../../../components/Tutoriales.astro";
+import { IDIOMAS, alternativas, segmento, t, url, type Idioma } from "../../../i18n";
+import { etiqueta } from "../../../lib/etiquetas";
+import { herramientasConFicha, type HerramientaConFicha } from "../../../lib/herramientas";
+import { seccionPublicada } from "../../../lib/secciones";
+
+export async function getStaticPaths() {
+  const porIdioma = await Promise.all(IDIOMAS.map(async (idioma) => ({ idioma, lista: await herramientasConFicha(idioma) })));
+  return porIdioma.flatMap(({ idioma, lista }) =>
+    lista.map((herramienta) => ({
+      params: { idioma, herramientas: segmento(idioma, "herramientas"), slug: herramienta.slug },
+      props: { idioma, herramienta, todas: lista },
+    })),
+  );
+}
+
+interface Props {
+  idioma: Idioma;
+  herramienta: HerramientaConFicha;
+  todas: HerramientaConFicha[];
+}
+
+const { idioma, herramienta, todas } = Astro.props;
+const { slug, datos: h, ficha } = herramienta;
+const { Content } = await render(ficha);
+
+const buscar = (refs: { id: string }[]) =>
+  refs.flatMap((ref) => todas.filter((otra) => otra.slug === ref.id));
+const alternativasHerramienta = buscar(h.alternativas);
+const relacionadas = buscar(h.relacionadas).filter((r) => !alternativasHerramienta.includes(r));
+
+// «Herramientas» solo sale en las migas cuando existe el listado (#4).
+const migas: Miga[] = [
+  ...(seccionPublicada("herramientas") ? [{ texto: etiqueta(idioma, "seccion", "herramientas"), href: url(idioma, "herramientas") }] : []),
+  { texto: h.nombre },
+];
+const dominio = (enlace: string) => new URL(enlace).hostname.replace(/^www\./, "");
+---
+
+<Base titulo={`${ficha.data.titulo} · OsintBook`} descripcion={ficha.data.descripcion} idioma={idioma} alternativas={alternativas("herramientas", slug)}>
+  <main id="contenido" class="ficha envoltorio">
+    <MigasDePan idioma={idioma} migas={migas} />
+    <div class="disposicion">
+      <article>
+        <header class="cabecera-ficha marco">
+          <h1>{ficha.data.titulo}</h1>
+          <p class="entradilla">{ficha.data.descripcion}</p>
+          <InsigniasHerramienta idioma={idioma} herramienta={h} />
+          <dl class="datos">
+            <dt>{t(idioma, "ficha.enlaces")}</dt>
+            <dd>
+              <ul>
+                {h.web && <li><a href={h.web} rel="noopener">{t(idioma, "ficha.web")}: {dominio(h.web)}</a></li>}
+                {h.repo && <li><a href={h.repo} rel="noopener">{t(idioma, "ficha.repo")}: {dominio(h.repo)}</a></li>}
+              </ul>
+            </dd>
+            {
+              h.ultima_version && (
+                <>
+                  <dt>{t(idioma, "ficha.version")}</dt>
+                  <dd>{h.ultima_version}</dd>
+                </>
+              )
+            }
+          </dl>
+          {
+            (h.instalacion.length > 0 || h.descargas.length > 0) && (
+              <section aria-labelledby="titulo-instalacion">
+                <h2 id="titulo-instalacion">{t(idioma, "ficha.instalacion")}</h2>
+                <PestanasInstalacion idioma={idioma} instalacion={h.instalacion} descargas={h.descargas} />
+              </section>
+            )
+          }
+        </header>
+
+        <div class="texto">
+          <Content />
+        </div>
+
+        <Tutoriales idioma={idioma} tutoriales={h.tutoriales} />
+        <AdSlot idioma={idioma} tamano="banda" />
+      </article>
+
+      <aside class="lateral">
+        <AdSlot idioma={idioma} tamano="rectangulo" />
+        {
+          alternativasHerramienta.length > 0 && (
+            <section aria-labelledby="titulo-alternativas">
+              <h2 id="titulo-alternativas">{t(idioma, "ficha.alternativas")}</h2>
+              <div class="lista">
+                {alternativasHerramienta.map((otra) => <TarjetaHerramienta idioma={idioma} herramienta={otra} compacta />)}
+              </div>
+            </section>
+          )
+        }
+        {
+          relacionadas.length > 0 && (
+            <section aria-labelledby="titulo-relacionadas">
+              <h2 id="titulo-relacionadas">{t(idioma, "ficha.relacionadas")}</h2>
+              <div class="lista">
+                {relacionadas.map((otra) => <TarjetaHerramienta idioma={idioma} herramienta={otra} compacta />)}
+              </div>
+            </section>
+          )
+        }
+      </aside>
+    </div>
+  </main>
+</Base>
+
+<style>
+  /* La ficha usa todo el ancho de la rejilla (el <main> provisional de global.css se queda en 70ch). */
+  .ficha {
+    max-width: var(--ancho-max);
+    padding-block: var(--e-5) 0;
+  }
+
+  .cabecera-ficha {
+    padding: var(--e-5) var(--e-4);
+    margin-bottom: var(--e-6);
+  }
+
+  .entradilla {
+    color: var(--suave);
+  }
+
+  .datos {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: var(--e-1) var(--e-4);
+    margin: 0 0 var(--e-4);
+    font-size: var(--t-pequeno);
+  }
+
+  .datos dt {
+    color: var(--suave);
+  }
+
+  .datos dd {
+    margin: 0;
+  }
+
+  .datos ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--e-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .texto {
+    max-width: 70ch;
+  }
+
+  /* Bloques de código del texto: que no desborden en pantallas estrechas. */
+  .texto :global(pre) {
+    max-width: 100%;
+  }
+
+  .lateral section {
+    margin-top: var(--e-6);
+  }
+
+  .lateral {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .lateral section:first-of-type {
+    margin-top: var(--e-5);
+  }
+
+  .lista {
+    display: flex;
+    flex-direction: column;
+    gap: var(--e-3);
+  }
+
+  @media (max-width: 480px) {
+    .datos {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

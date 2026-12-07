@@ -1,7 +1,7 @@
 // Lighthouse CI (issue #5, CLAUDE.md §9): mínimo 95 en móvil en las cuatro categorías.
-// Se ejecuta con `npm run lighthouse` después de `npm run build`. Cuando existan el listado y la ficha (#11),
-// se añaden sus URL aquí.
-const urls = ["/es/", "/en/"];
+// Se ejecuta con `npm run lighthouse` después de `npm run build`. Portada y ficha (#11) en los dos idiomas;
+// cuando exista el listado (#4), se añade su URL aquí.
+const urls = ["/es/", "/en/", "/es/herramientas/sherlock/", "/en/tools/sherlock/"];
 
 module.exports = {
   ci: {

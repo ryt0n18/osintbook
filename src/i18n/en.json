@@ -112,6 +112,23 @@
     "requiere.cuenta": "Account required",
     "requiere.api": "API key required",
     "requiere.hardware": "Hardware required",
-    "requiere.tor": "Tor required"
+    "requiere.tor": "Tor required",
+    "portada.fichas": "Latest tool guides",
+    "portada.categorias": "By type of investigation",
+    "cantidad.herramientas.uno": "1 tool",
+    "cantidad.herramientas.varios": "{n} tools",
+    "ficha.instalacion": "Quick install",
+    "ficha.enlaces": "Official links",
+    "ficha.web": "Official website",
+    "ficha.repo": "Repository",
+    "ficha.version": "Latest version",
+    "ficha.tutoriales": "Tutorials",
+    "ficha.tutorialesIdioma": "Tutorial language",
+    "ficha.todos": "All",
+    "ficha.alternativas": "Alternatives",
+    "ficha.relacionadas": "Related tools",
+    "tutorial.video": "Video",
+    "tutorial.texto": "Article",
+    "tutorial.curso": "Course"
   }
 }

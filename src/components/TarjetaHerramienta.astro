@@ -1,0 +1,112 @@
+---
+// Tarjeta de herramienta (issue #11): icono de su primera categoría, nombre enlazado a la ficha, descripción
+// e insignias básicas. La usan la portada y las alternativas de la ficha, y el listado con filtros (#4).
+//
+// Para filtrar sin recargar, la tarjeta lleva los datos en atributos data-* (valores separados por espacios):
+// data-categorias, data-plataformas, data-precio, data-codigo-abierto, data-requiere, data-nivel, data-estado.
+import IconoPixel from "./IconoPixel.astro";
+import Insignia from "./Insignia.astro";
+import { url, type Idioma } from "../i18n";
+import { etiqueta } from "../lib/etiquetas";
+import type { HerramientaConFicha } from "../lib/herramientas";
+
+interface Props {
+  idioma: Idioma;
+  herramienta: HerramientaConFicha;
+  /** Sin descripción ni insignias: para listas cortas como las alternativas. */
+  compacta?: boolean;
+}
+
+const { idioma, herramienta, compacta = false } = Astro.props;
+const { slug, datos: h, ficha } = herramienta;
+---
+
+<article
+  class:list={["tarjeta", "marco", { compacta }]}
+  data-categorias={h.categorias.join(" ")}
+  data-plataformas={h.plataformas.join(" ")}
+  data-precio={h.precio}
+  data-codigo-abierto={String(h.codigo_abierto)}
+  data-requiere={h.requiere.join(" ")}
+  data-nivel={h.nivel}
+  data-estado={h.estado}
+>
+  <div class="cabeza">
+    <IconoPixel nombre={h.categorias[0]} tamano={compacta ? 16 : 24} />
+    <h3><a href={url(idioma, "herramientas", slug)}>{h.nombre}</a></h3>
+  </div>
+  {
+    !compacta && (
+      <>
+        <p>{ficha.data.descripcion}</p>
+        <div class="insignias">
+          <Insignia>{etiqueta(idioma, "categoria", h.categorias[0])}</Insignia>
+          <Insignia>{etiqueta(idioma, "precio", h.precio)}</Insignia>
+          <Insignia destacada={h.estado === "activa"}>{etiqueta(idioma, "estado", h.estado)}</Insignia>
+        </div>
+      </>
+    )
+  }
+</article>
+
+<style>
+  .tarjeta {
+    display: flex;
+    flex-direction: column;
+    gap: var(--e-3);
+    padding: var(--e-4);
+  }
+
+  .compacta {
+    padding: var(--e-3);
+  }
+
+  .cabeza {
+    display: flex;
+    align-items: center;
+    gap: var(--e-3);
+  }
+
+  h3 {
+    margin: 0;
+    font-size: var(--t-h2);
+    text-shadow: none;
+  }
+
+  .compacta h3 {
+    font-size: var(--t-base);
+  }
+
+  /* Toda la tarjeta es clicable (el enlace del título la cubre), pero solo el título es el enlace. */
+  h3 a {
+    text-decoration: none;
+  }
+
+  h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  .tarjeta:hover,
+  .tarjeta:focus-within {
+    outline: var(--grosor) solid var(--tinta);
+  }
+
+  .tarjeta:hover h3 a {
+    text-decoration: underline;
+  }
+
+  p {
+    margin: 0;
+    font-size: var(--t-pequeno);
+    color: var(--suave);
+  }
+
+  .insignias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-1);
+    margin-top: auto;
+  }
+</style>

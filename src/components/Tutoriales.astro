@@ -1,0 +1,127 @@
+---
+// Tutoriales de una herramienta (issue #11), en todos los idiomas, con los del idioma de la página primero.
+// Sin JavaScript se ven todos; con JavaScript aparecen botones para filtrar por idioma. Los enlaces son de
+// terceros: rel="noopener nofollow" (CLAUDE.md §8).
+import type { CollectionEntry } from "astro:content";
+import { t, type Idioma } from "../i18n";
+
+interface Props {
+  idioma: Idioma;
+  tutoriales: CollectionEntry<"herramientas">["data"]["tutoriales"];
+}
+
+const { idioma, tutoriales } = Astro.props;
+
+const base = (codigo: string) => codigo.split("-")[0];
+const ordenados = [...tutoriales].sort((a, b) => Number(base(b.idioma) === idioma) - Number(base(a.idioma) === idioma));
+const nombres = new Intl.DisplayNames([idioma], { type: "language" });
+const nombreIdioma = (codigo: string) => {
+  const nombre = nombres.of(codigo) ?? codigo;
+  return nombre.charAt(0).toLocaleUpperCase(idioma) + nombre.slice(1);
+};
+const idiomas = [...new Set(ordenados.map((tut) => tut.idioma))];
+---
+
+{
+  ordenados.length > 0 && (
+    <section class="tutoriales" aria-labelledby="titulo-tutoriales" data-tutoriales>
+      <h2 id="titulo-tutoriales">{t(idioma, "ficha.tutoriales")}</h2>
+      {idiomas.length > 1 && (
+        <div class="filtro" role="group" aria-label={t(idioma, "ficha.tutorialesIdioma")} hidden>
+          <button type="button" aria-pressed="true" data-filtro="">
+            {t(idioma, "ficha.todos")}
+          </button>
+          {idiomas.map((codigo) => (
+            <button type="button" aria-pressed="false" data-filtro={codigo} lang={codigo}>
+              {nombreIdioma(codigo)}
+            </button>
+          ))}
+        </div>
+      )}
+      <ul>
+        {ordenados.map((tut) => (
+          <li data-idioma={tut.idioma}>
+            <a href={tut.url} rel="noopener nofollow" hreflang={tut.idioma} lang={tut.idioma}>{tut.titulo}</a>
+            <span class="detalle">
+              {tut.autor} · {t(idioma, `tutorial.${tut.tipo}`)} · {nombreIdioma(tut.idioma)}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-tutoriales]").forEach((seccion) => {
+    const filtro = seccion.querySelector<HTMLElement>(".filtro");
+    if (!filtro) return;
+    const botones = [...filtro.querySelectorAll<HTMLButtonElement>("button")];
+    const elementos = [...seccion.querySelectorAll<HTMLElement>("li[data-idioma]")];
+    filtro.hidden = false;
+    botones.forEach((boton) =>
+      boton.addEventListener("click", () => {
+        const elegido = boton.dataset.filtro ?? "";
+        botones.forEach((b) => b.setAttribute("aria-pressed", String(b === boton)));
+        elementos.forEach((li) => (li.hidden = elegido !== "" && li.dataset.idioma !== elegido));
+      }),
+    );
+  });
+</script>
+
+<style>
+  .tutoriales {
+    margin: var(--e-6) 0;
+  }
+
+  .filtro {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-1);
+    margin-bottom: var(--e-3);
+  }
+
+  .filtro[hidden] {
+    display: none;
+  }
+
+  .filtro button {
+    font: inherit;
+    font-size: var(--t-pequeno);
+    padding: var(--e-1) var(--e-3);
+    color: var(--suave);
+    background: var(--fondo);
+    border: var(--grosor) solid var(--suave);
+    border-radius: var(--radio);
+    cursor: pointer;
+  }
+
+  .filtro button:hover {
+    color: var(--tinta);
+    border-color: var(--tinta);
+  }
+
+  .filtro button[aria-pressed="true"] {
+    color: var(--fondo);
+    background: var(--tinta);
+    border-color: var(--tinta);
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    flex-direction: column;
+    padding: var(--e-2) 0;
+    border-bottom: var(--grosor) dashed var(--tenue);
+  }
+
+  .detalle {
+    font-size: var(--t-pequeno);
+    color: var(--suave);
+  }
+</style>
