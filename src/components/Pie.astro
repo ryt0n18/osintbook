@@ -1,0 +1,76 @@
+---
+// Pie común (issue #9). Lleva el aviso de responsabilidad único de toda la web (CLAUDE.md §2): las fichas y
+// las guías no llevan avisos propios. Los enlaces solo salen si la página ya existe (src/lib/secciones.ts).
+import { t, url, type ClaveRuta, type Idioma } from "../i18n";
+import { etiqueta } from "../lib/etiquetas";
+import { publicadas } from "../lib/secciones";
+
+interface Props {
+  idioma: Idioma;
+}
+
+const { idioma } = Astro.props;
+
+const ENLACES: ClaveRuta[] = ["sobre", "etica", "metodologia", "retirada", "aviso-legal", "privacidad", "cookies"];
+const enlaces = publicadas(ENLACES).map((clave) => ({ href: url(idioma, clave), texto: etiqueta(idioma, "seccion", clave) }));
+const REPO = "https://github.com/ryt0n18/osintbook";
+---
+
+<footer class="pie">
+  <div class="envoltorio">
+    <p class="aviso">{t(idioma, "pie.aviso")}</p>
+    {
+      enlaces.length > 0 && (
+        <nav aria-label={t(idioma, "pie.enlaces")}>
+          <ul>
+            {enlaces.map((e) => (
+              <li>
+                <a href={e.href}>{e.texto}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+    <p class="licencia">
+      {t(idioma, "pie.licencia")}{" "}
+      <a href={REPO} rel="noopener">{t(idioma, "pie.repositorio")}</a>
+    </p>
+  </div>
+</footer>
+
+<style>
+  .pie {
+    margin-top: var(--e-7);
+    padding-block: var(--e-5);
+    font-size: var(--t-pequeno);
+    color: var(--suave);
+    background: var(--fondo);
+    border-top: var(--grosor) solid var(--borde);
+  }
+
+  .aviso {
+    max-width: 70ch;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-1) var(--e-4);
+    margin: 0 0 var(--e-4);
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    color: var(--suave);
+  }
+
+  a:hover {
+    color: var(--tinta);
+  }
+
+  .licencia {
+    margin: 0;
+  }
+</style>

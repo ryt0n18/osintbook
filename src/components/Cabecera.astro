@@ -1,0 +1,130 @@
+---
+// Cabecera común (issue #9): marca, menú principal, selector de idioma y modo claro/oscuro.
+// El menú solo enlaza secciones que ya existen (src/lib/secciones.ts).
+import ConmutadorTema from "./ConmutadorTema.astro";
+import IconoPixel from "./IconoPixel.astro";
+import SelectorIdioma from "./SelectorIdioma.astro";
+import { t, url, type ClaveRuta, type Idioma } from "../i18n";
+import { etiqueta } from "../lib/etiquetas";
+import { publicadas } from "../lib/secciones";
+
+interface Props {
+  idioma: Idioma;
+  alternativas: Record<Idioma, string>;
+}
+
+const { idioma, alternativas } = Astro.props;
+
+const MENU: ClaveRuta[] = ["herramientas", "guias", "glosario", "etica", "novedades"];
+const actual = Astro.url.pathname;
+const enlaces = publicadas(MENU).map((clave) => ({ href: url(idioma, clave), texto: etiqueta(idioma, "seccion", clave) }));
+---
+
+<a class="saltar" href="#contenido">{t(idioma, "saltar.contenido")}</a>
+<header class="cabecera">
+  <div class="envoltorio">
+    <a class="marca" href={url(idioma)} aria-label={t(idioma, "marca.inicio")}>
+      <IconoPixel nombre="marca" tamano={24} />
+      <span aria-hidden="true">OSINT<span class="guion">_</span>BOOK</span>
+    </a>
+    {
+      enlaces.length > 0 && (
+        <nav class="menu" aria-label={t(idioma, "nav.principal")}>
+          <ul>
+            {enlaces.map((e) => (
+              <li>
+                <a href={e.href} aria-current={actual.startsWith(e.href) ? "page" : undefined}>{e.texto}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+    <div class="controles">
+      {Object.keys(alternativas).length > 1 && <SelectorIdioma idioma={idioma} alternativas={alternativas} />}
+      <ConmutadorTema idioma={idioma} />
+    </div>
+  </div>
+</header>
+
+<style>
+  .saltar {
+    position: absolute;
+    top: var(--e-2);
+    left: var(--e-2);
+    z-index: 60;
+    padding: var(--e-2) var(--e-3);
+    color: var(--fondo);
+    background: var(--tinta);
+    transform: translateY(-200%);
+  }
+
+  .saltar:focus {
+    transform: none;
+  }
+
+  .cabecera {
+    border-bottom: var(--grosor) solid var(--borde);
+    background: color-mix(in srgb, var(--fondo) 85%, transparent);
+  }
+
+  .envoltorio {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--e-3) var(--e-4);
+    padding-block: var(--e-3);
+  }
+
+  .marca {
+    display: flex;
+    align-items: center;
+    gap: var(--e-2);
+    font-family: var(--fuente-titulo);
+    font-size: var(--t-h2);
+    font-weight: 900;
+    letter-spacing: var(--espaciado-titulo);
+    text-decoration: none;
+  }
+
+  .guion {
+    color: var(--suave);
+  }
+
+  .menu {
+    margin-left: auto;
+  }
+
+  .menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-1) var(--e-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: var(--t-pequeno);
+  }
+
+  .menu a {
+    color: var(--suave);
+    text-decoration: none;
+  }
+
+  .menu a:hover,
+  .menu a[aria-current="page"] {
+    color: var(--tinta);
+    text-decoration: underline;
+  }
+
+  .controles {
+    display: flex;
+    align-items: center;
+    gap: var(--e-2);
+    margin-left: auto;
+  }
+
+  /* Con menú, los controles van justo detrás; sin él, a la derecha. */
+  .menu + .controles {
+    margin-left: 0;
+  }
+</style>

@@ -1,5 +1,6 @@
 ---
-// Enlaces a esta misma página en los demás idiomas. Sin estilos: el diseño es del issue #9.
+// Enlaces a esta misma página en los demás idiomas. Se ven como botones con el código (ES, EN); el nombre
+// completo del idioma va para lectores de pantalla. Diseño: issue #9.
 import { nombreIdioma, t, type Idioma } from "../i18n";
 
 interface Props {
@@ -16,10 +17,36 @@ const { idioma, alternativas } = Astro.props;
       Object.entries(alternativas).map(([codigo, ruta]) => (
         <li>
           <a href={ruta} hreflang={codigo} lang={codigo} aria-current={codigo === idioma ? "page" : undefined}>
-            {nombreIdioma(codigo)}
+            <span aria-hidden="true">{codigo.toUpperCase()}</span>
+            <span class="visualmente-oculto">{nombreIdioma(codigo)}</span>
           </a>
         </li>
       ))
     }
   </ul>
 </nav>
+
+<style>
+  ul {
+    display: flex;
+    gap: var(--e-1);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    display: block;
+    padding: var(--e-1) var(--e-3);
+    color: var(--tinta);
+    background: var(--fondo);
+    border: var(--grosor) solid var(--borde);
+    text-decoration: none;
+  }
+
+  a:hover,
+  a[aria-current="page"] {
+    color: var(--fondo);
+    background: var(--tinta);
+  }
+</style>
