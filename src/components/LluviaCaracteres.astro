@@ -1,0 +1,138 @@
+---
+// Lluvia de caracteres de la portada (CLAUDE.md §9, issue #10): katakana de media anchura, dígitos y
+// algunos signos cayendo en gris, detrás del contenido. Solo se usa en la portada.
+//
+// Cuidados para que no moleste ni penalice:
+//   - es un <canvas> fijo detrás de todo (z-index -1), decorativo (aria-hidden) y sin capturar clics;
+//   - empieza cuando la página ya ha cargado y el navegador está libre, para no retrasar el primer pintado;
+//   - pinta unos 18 fotogramas por segundo a resolución 1×, con colores leídos de las variables CSS una vez
+//     (y otra vez solo si cambia el tema);
+//   - se para con la pestaña oculta;
+//   - con `prefers-reduced-motion: reduce` pinta una imagen fija y no se mueve.
+// El texto que quede encima necesita fondo: clase `.sobre-lluvia` de global.css.
+---
+
+<canvas class="lluvia" data-lluvia aria-hidden="true"></canvas>
+
+<script>
+  const GLIFOS = "ｱｲｳｴｵｶｷｸｹｺｻｼｽｾｿﾀﾁﾂﾃﾄﾅﾆﾇﾈﾉﾊﾋﾌﾍﾎﾏﾐﾑﾒﾓﾔﾕﾖﾗﾘﾙﾚﾛﾜﾝ0123456789OSINT:./<>";
+  const TAMANO = 16; // px por celda
+  const INTERVALO = 55; // ms entre fotogramas (~18 por segundo)
+  const FOTOGRAMAS_ESTATICOS = 60; // imagen fija con movimiento reducido
+
+  const lienzo = document.querySelector<HTMLCanvasElement>("[data-lluvia]");
+  const ctx = lienzo?.getContext("2d");
+
+  if (lienzo && ctx) {
+    const movimientoReducido = matchMedia("(prefers-reduced-motion: reduce)");
+    let columnas: number[] = [];
+    let ancho = 0;
+    let alto = 0;
+    let colores = { fondo: "#000", fuerte: "rgba(255,255,255,.5)", suave: "rgba(255,255,255,.2)" };
+    let ultimo = 0;
+    let animacion = 0;
+
+    const glifo = (i: number) => GLIFOS[i % GLIFOS.length];
+    const glifoAlAzar = () => GLIFOS[(Math.random() * GLIFOS.length) | 0];
+
+    function leeColores(): void {
+      const estilo = getComputedStyle(document.documentElement);
+      const rgb = estilo.getPropertyValue("--lluvia").trim() || "255, 255, 255";
+      const alfa = parseFloat(estilo.getPropertyValue("--alfa-lluvia")) || 0.2;
+      colores = {
+        fondo: estilo.getPropertyValue("--fondo").trim() || "#000",
+        fuerte: `rgba(${rgb}, ${Math.min(alfa * 2.2, 1)})`,
+        suave: `rgba(${rgb}, ${alfa})`,
+      };
+    }
+
+    function ajusta(): void {
+      ancho = lienzo!.width = innerWidth;
+      alto = lienzo!.height = innerHeight;
+      columnas = Array.from({ length: Math.ceil(ancho / TAMANO) }, () => (Math.random() * -alto) / TAMANO);
+      ctx!.fillStyle = colores.fondo;
+      ctx!.fillRect(0, 0, ancho, alto);
+    }
+
+    function fotograma(): void {
+      // Velo del color de fondo: lo pintado antes se va apagando y deja la estela.
+      ctx!.globalAlpha = 0.12;
+      ctx!.fillStyle = colores.fondo;
+      ctx!.fillRect(0, 0, ancho, alto);
+      ctx!.globalAlpha = 1;
+      ctx!.font = `${TAMANO}px monospace`;
+      columnas.forEach((y, i) => {
+        ctx!.fillStyle = colores.fuerte;
+        ctx!.fillText(glifoAlAzar(), i * TAMANO, y * TAMANO);
+        ctx!.fillStyle = colores.suave;
+        ctx!.fillText(glifo(i + (y | 0)), i * TAMANO, (y - 1) * TAMANO);
+        columnas[i] = y * TAMANO > alto && Math.random() > 0.975 ? 0 : y + 1;
+      });
+    }
+
+    function bucle(ahora: number): void {
+      animacion = requestAnimationFrame(bucle);
+      if (ahora - ultimo < INTERVALO) return;
+      ultimo = ahora;
+      fotograma();
+    }
+
+    function para(): void {
+      cancelAnimationFrame(animacion);
+      animacion = 0;
+    }
+
+    function arranca(): void {
+      if (animacion || document.hidden) return;
+      if (movimientoReducido.matches) {
+        ajusta();
+        for (let i = 0; i < FOTOGRAMAS_ESTATICOS; i++) fotograma();
+        return;
+      }
+      animacion = requestAnimationFrame(bucle);
+    }
+
+    function reinicia(): void {
+      para();
+      leeColores();
+      ajusta();
+      arranca();
+    }
+
+    function empieza(): void {
+      leeColores();
+      ajusta();
+      arranca();
+
+      document.addEventListener("visibilitychange", () => (document.hidden ? para() : arranca()));
+      movimientoReducido.addEventListener("change", reinicia);
+
+      // Cambio de tema (conmutador o sistema): nuevos colores y lienzo limpio.
+      new MutationObserver(reinicia).observe(document.documentElement, { attributes: true, attributeFilter: ["data-tema"] });
+      matchMedia("(prefers-color-scheme: dark)").addEventListener("change", reinicia);
+
+      let espera = 0;
+      addEventListener("resize", () => {
+        clearTimeout(espera);
+        espera = window.setTimeout(reinicia, 150);
+      });
+    }
+
+    // No compite con la carga de la página: empieza con el navegador ya libre.
+    const cuandoLibre = (fn: () => void) =>
+      "requestIdleCallback" in window ? requestIdleCallback(fn, { timeout: 2000 }) : setTimeout(fn, 200);
+    if (document.readyState === "complete") cuandoLibre(empieza);
+    else addEventListener("load", () => cuandoLibre(empieza), { once: true });
+  }
+</script>
+
+<style>
+  .lluvia {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+  }
+</style>
