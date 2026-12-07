@@ -33,7 +33,8 @@ Crea o actualiza la ficha de la herramienta **$ARGUMENTS** siguiendo `CLAUDE.md`
 8. **Tutoriales**: busca 2-6 tutoriales de calidad (vídeo o texto, en varios idiomas), de autores
    reconocibles y recientes; añádelos al YAML con su idioma. Comprueba cada enlace con
    `curl -sL -o /dev/null -w '%{http_code}'`: descarta los que no den 200 (algunas webs bloquean a los robots
-   con 403 y lychee las daría por rotas).
+   con 403 y lychee las daría por rotas). Si es la **web oficial** la que da 403 a los robots pero abre en el
+   navegador, no la quites: añádela a `.lycheeignore` con su motivo (ver el propio archivo).
 9. **Relacionadas y alternativas**: solo slugs que existan o que estén en un issue abierto.
 10. **Valida**: `npm run build`. Corrige hasta que pase.
 11. **Resumen** para la persona: qué has hecho, qué has probado, qué no has podido comprobar, y propuesta de

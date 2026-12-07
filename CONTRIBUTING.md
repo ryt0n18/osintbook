@@ -21,6 +21,8 @@ práctico.
   [`docs/descartes.md`](docs/descartes.md).
 - Solo web oficial y repositorio original. Redacción propia, sin copiar. Ejemplos con datos ficticios.
 - Instálala y pruébala de verdad en al menos una plataforma y dilo en la ficha.
+- Si un enlace oficial funciona en el navegador pero la CI lo da por roto (la web bloquea a los robots), no lo
+  quites: añádelo a [`.lycheeignore`](.lycheeignore) con su motivo y la fecha. Solo esa dirección exacta.
 
 ## Normas
 

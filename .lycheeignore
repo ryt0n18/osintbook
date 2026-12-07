@@ -1,0 +1,16 @@
+# Enlaces que lychee no comprueba (issue #40).
+#
+# Solo entran enlaces OFICIALES que funcionan en un navegador pero que la web rechaza a los programas
+# automáticos (403) o que fallan casi siempre desde la CI. Cada línea es una expresión regular y lleva
+# encima el motivo y la fecha en que se comprobó a mano.
+#
+# Antes de añadir uno:
+#   - ábrelo en el navegador y comprueba que funciona;
+#   - acota la expresión a esa dirección exacta (^…$), nunca a un dominio entero sin motivo.
+# Si una de estas webs muere de verdad, lychee no se entera: lo detecta la revisión de `comprobada`.
+
+# tineye.com: responde 403 a cualquier cliente automático. Funciona en el navegador (2026-12-07).
+^https://tineye\.com/?$
+
+# crt.sh: servicio gratuito muy saturado; desde la CI da 502 a menudo aunque funcione (2026-12-07).
+^https://crt\.sh/?$
