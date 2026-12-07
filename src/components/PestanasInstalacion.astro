@@ -1,0 +1,218 @@
+---
+// Pestañas de instalación por sistema operativo (issue #9). Datos del YAML de la herramienta:
+// `instalacion` (comandos + fuente oficial) y `descargas` (enlaces oficiales sin comando).
+//
+// Sin JavaScript se ve todo seguido, cada plataforma con su título. Con JavaScript se convierte en
+// pestañas accesibles (patrón «tabs» de WAI-ARIA: flechas, Inicio y Fin) y recuerda la última plataforma
+// elegida en localStorage, para abrir la misma en la siguiente ficha.
+import type { CollectionEntry } from "astro:content";
+import { t, type Idioma } from "../i18n";
+import { etiqueta } from "../lib/etiquetas";
+import { PLATAFORMAS } from "../lib/taxonomia";
+
+type Herramienta = CollectionEntry<"herramientas">["data"];
+
+interface Props {
+  idioma: Idioma;
+  instalacion: Herramienta["instalacion"];
+  descargas: Herramienta["descargas"];
+  /** Prefijo de los id, por si hay más de un bloque en la página. */
+  id?: string;
+}
+
+const { idioma, instalacion, descargas, id = "instalacion" } = Astro.props;
+
+// Una pestaña por plataforma con instrucciones o descargas, en el orden de la taxonomía.
+const grupos = PLATAFORMAS.map((plataforma) => ({
+  plataforma,
+  nombre: etiqueta(idioma, "plataforma", plataforma),
+  pasos: instalacion.filter((i) => i.plataforma === plataforma),
+  enlaces: descargas.filter((d) => d.plataforma === plataforma),
+})).filter((g) => g.pasos.length || g.enlaces.length);
+---
+
+{
+  grupos.length > 0 && (
+    <div class="pestanas" data-pestanas>
+      <div class="lista" role="tablist" aria-label={t(idioma, "instalacion.plataformas")} hidden>
+        {grupos.map((g, i) => (
+          <button
+            type="button"
+            role="tab"
+            id={`${id}-pestana-${g.plataforma}`}
+            aria-controls={`${id}-panel-${g.plataforma}`}
+            aria-selected={i === 0 ? "true" : "false"}
+            tabindex={i === 0 ? 0 : -1}
+            data-plataforma={g.plataforma}
+          >
+            {g.nombre}
+          </button>
+        ))}
+      </div>
+      {grupos.map((g) => (
+        <section class="panel" id={`${id}-panel-${g.plataforma}`} aria-labelledby={`${id}-titulo-${g.plataforma}`} data-panel>
+          <h4 class="titulo-panel" id={`${id}-titulo-${g.plataforma}`}>{g.nombre}</h4>
+          {g.pasos.map((paso) => (
+            <>
+              <pre><code>{paso.comandos.join("\n")}</code></pre>
+              <p class="fuente">
+                <a href={paso.fuente} rel="noopener" target="_blank">{t(idioma, "instalacion.fuente")}</a>
+              </p>
+            </>
+          ))}
+          {g.enlaces.length > 0 && (
+            <ul class="descargas">
+              {g.enlaces.map((d) => (
+                <li>
+                  <a href={d.url} rel="noopener" target="_blank">{t(idioma, "instalacion.descarga")}: {new URL(d.url).hostname.replace(/^www\./, "")}</a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))}
+    </div>
+  )
+}
+
+<script>
+  const CLAVE = "osintbook-plataforma";
+
+  function leePreferida(): string | null {
+    try {
+      return localStorage.getItem(CLAVE);
+    } catch {
+      return null;
+    }
+  }
+
+  function guardaPreferida(plataforma: string): void {
+    try {
+      localStorage.setItem(CLAVE, plataforma);
+    } catch {
+      // Almacenamiento bloqueado: la elección vale solo para esta página.
+    }
+  }
+
+  document.querySelectorAll<HTMLElement>("[data-pestanas]").forEach((bloque) => {
+    const lista = bloque.querySelector<HTMLElement>('[role="tablist"]');
+    const pestanas = [...bloque.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const paneles = [...bloque.querySelectorAll<HTMLElement>("[data-panel]")];
+    if (!lista || pestanas.length !== paneles.length) return;
+
+    // De bloque seguido a pestañas: los paneles pasan a estar etiquetados por su pestaña.
+    lista.hidden = false;
+    bloque.classList.add("con-pestanas");
+    paneles.forEach((panel, i) => {
+      panel.setAttribute("role", "tabpanel");
+      panel.setAttribute("aria-labelledby", pestanas[i].id);
+      panel.tabIndex = 0;
+    });
+
+    function activa(indice: number, foco = false): void {
+      pestanas.forEach((pestana, i) => {
+        const elegida = i === indice;
+        pestana.setAttribute("aria-selected", String(elegida));
+        pestana.tabIndex = elegida ? 0 : -1;
+        paneles[i].hidden = !elegida;
+      });
+      if (foco) pestanas[indice].focus();
+    }
+
+    const preferida = pestanas.findIndex((p) => p.dataset.plataforma === leePreferida());
+    activa(preferida >= 0 ? preferida : 0);
+
+    pestanas.forEach((pestana, i) => {
+      pestana.addEventListener("click", () => {
+        activa(i);
+        guardaPreferida(pestana.dataset.plataforma ?? "");
+      });
+      pestana.addEventListener("keydown", (evento) => {
+        const ultima = pestanas.length - 1;
+        const destinos: Record<string, number> = {
+          ArrowRight: i === ultima ? 0 : i + 1,
+          ArrowLeft: i === 0 ? ultima : i - 1,
+          Home: 0,
+          End: ultima,
+        };
+        const destino = destinos[evento.key];
+        if (destino === undefined) return;
+        evento.preventDefault();
+        activa(destino, true);
+        guardaPreferida(pestanas[destino].dataset.plataforma ?? "");
+      });
+    });
+  });
+</script>
+
+<style>
+  .pestanas {
+    margin: var(--e-4) 0;
+  }
+
+  .lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-1);
+  }
+
+  .lista[hidden] {
+    display: none;
+  }
+
+  [role="tab"] {
+    font: inherit;
+    font-size: var(--t-pequeno);
+    padding: var(--e-1) var(--e-3);
+    color: var(--suave);
+    background: var(--fondo);
+    border: var(--grosor) solid var(--suave);
+    border-radius: var(--radio);
+    cursor: pointer;
+  }
+
+  [role="tab"]:hover {
+    color: var(--tinta);
+    border-color: var(--tinta);
+  }
+
+  [role="tab"][aria-selected="true"] {
+    color: var(--fondo);
+    background: var(--tinta);
+    border-color: var(--tinta);
+  }
+
+  .panel + .panel {
+    margin-top: var(--e-5);
+  }
+
+  .con-pestanas .panel + .panel {
+    margin-top: 0;
+  }
+
+  .con-pestanas .titulo-panel {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  pre code::before {
+    content: "$ ";
+    color: var(--suave);
+  }
+
+  .fuente,
+  .descargas {
+    font-size: var(--t-pequeno);
+    color: var(--suave);
+  }
+
+  .descargas {
+    margin: var(--e-3) 0;
+    padding-left: var(--e-4);
+  }
+</style>
