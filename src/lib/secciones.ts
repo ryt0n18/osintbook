@@ -2,8 +2,10 @@
 // (si no, lychee falla en la CI por enlaces rotos). Issue #9.
 //
 // Se deduce de src/pages siguiendo la convención de CLAUDE.md §4: una sección con slug traducido vive en
-// src/pages/[idioma]/[<seccion>]/… (o [...<seccion>] si su ruta lleva barra, como legal/…). Al crear la
-// página de una sección, su enlace aparece solo; no hay que tocar ninguna lista.
+// src/pages/[idioma]/[<seccion>]/… (o [...<seccion>] si su ruta lleva barra, como legal/…). Cuenta como
+// publicada cuando existe su página principal: [<seccion>]/index.astro, [<seccion>].astro o
+// [...<seccion>].astro. Las páginas de dentro (p. ej. [herramientas]/[slug].astro, las fichas) no bastan:
+// sin el listado, /es/herramientas/ no existe. Al crear la página principal, su enlace aparece solo.
 import { readdirSync } from "node:fs";
 import { join } from "node:path";
 import { IDIOMA_POR_DEFECTO, segmento, type ClaveRuta } from "../i18n";
@@ -27,9 +29,8 @@ export function seccionPublicada(clave: ClaveRuta): boolean {
   // «aviso-legal» → «legal/aviso-legal»: la sirve la plantilla de su primera parte, [...legal].
   const primera = segmento(IDIOMA_POR_DEFECTO, clave).split("/")[0];
   const padre = CLAVES.find((k) => segmento(IDIOMA_POR_DEFECTO, k) === primera) ?? clave;
-  return rutasPaginas.some((ruta) =>
-    [clave, padre].some((k) => ruta.includes(`/[${k}]`) || ruta.includes(`/[...${k}]`)),
-  );
+  const principales = [clave, padre].flatMap((k) => [`/[${k}]/index.astro`, `/[${k}].astro`, `/[...${k}].astro`]);
+  return rutasPaginas.some((ruta) => principales.some((fin) => ruta.endsWith(fin)));
 }
 
 /** Solo las secciones de la lista que ya existen, en el mismo orden. */
