@@ -239,6 +239,15 @@ pre {
   border: var(--grosor) solid var(--tenue);
 }
 
+/* Bloques de código del Markdown: Astro los colorea con Shiki y estilos en línea. El diseño es monocromo
+   (CLAUDE.md §9), así que se anulan esos colores. (Lo limpio sería `markdown.syntaxHighlight: false` en
+   astro.config.mjs.) */
+pre.astro-code,
+pre.astro-code span {
+  background-color: var(--fondo) !important;
+  color: var(--tinta) !important;
+}
+
 hr {
   border: 0;
   border-top: var(--grosor) solid var(--tenue);
