@@ -4,6 +4,7 @@
 // existan, las categorías se muestran sin enlace (src/lib/secciones.ts).
 import Base from "../../layouts/Base.astro";
 import IconoPixel from "../../components/IconoPixel.astro";
+import LluviaCaracteres from "../../components/LluviaCaracteres.astro";
 import TarjetaHerramienta from "../../components/TarjetaHerramienta.astro";
 import { IDIOMAS, alternativas, t, url, type Idioma } from "../../i18n";
 import { etiqueta } from "../../lib/etiquetas";
@@ -37,6 +38,7 @@ const categorias = CATEGORIAS.map((slug) => ({
 ---
 
 <Base titulo={`OsintBook · ${t(idioma, "sitio.lema")}`} descripcion={t(idioma, "sitio.descripcion")} idioma={idioma} alternativas={alternativas()}>
+  <LluviaCaracteres />
   <main id="contenido" class="portada envoltorio">
     <section class="titular">
       <h1><span class="glitch">{t(idioma, "sitio.lema")}</span><span class="cursor" aria-hidden="true"></span></h1>
