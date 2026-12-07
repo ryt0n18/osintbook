@@ -1,5 +1,5 @@
 ---
-titulo: Sherlock
+titulo: "Sherlock"
 descripcion: "Busca un nombre de usuario en más de 400 webs y redes sociales desde la terminal. Gratis, de código abierto y fácil de instalar."
 actualizada: 2026-12-03
 ---
@@ -74,14 +74,6 @@ Salida resumida:
 - **La búsqueda se queda colgada en algunos sitios** → baja el tiempo de espera con `--timeout 10`.
 - **El paquete de tu distribución da errores** → el proyecto avisa de que algunos paquetes de terceros
   (Ubuntu 24.04, ParrotOS) están rotos. Usa pipx o Docker.
-
-## Uso legal y responsable
-
-Buscar un alias en webs públicas es legal en la mayoría de países, pero **juntar perfiles para vigilar,
-acosar o exponer a alguien no lo es**. En la UE, recopilar datos de una persona identificable entra en el
-RGPD aunque los datos sean públicos. Úsalo para auditar tus propias cuentas, en investigaciones con un
-propósito legítimo o con permiso de la persona. Lee nuestra [guía de ética](/es/etica/) antes de investigar a
-alguien.
 
 ## Alternativas
 

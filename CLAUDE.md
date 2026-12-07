@@ -1,6 +1,7 @@
 # OsintBook — normas del proyecto
 
-> **v1, aprobada por Álvaro el 2026-12-03.** Cualquier cambio de estas normas se hace **solo mediante un PR**
+> **v1.1, aprobada por Álvaro el 2026-12-05** (v1: 2026-12-03; v1.1: un único aviso de responsabilidad en vez de
+> avisos de ética en cada ficha, y campo `descargas`). Cualquier cambio de estas normas se hace **solo mediante un PR**
 > que toque únicamente este archivo (y los documentos que repiten la norma), avisando a la otra persona.
 
 Este archivo lo leen los dos Claudes (el de Álvaro y el de Jose) al arrancar. Manda sobre cualquier otra
@@ -30,7 +31,9 @@ OsintBook es **educativa y defensiva**. **No** se publica ficha, guía ni enlace
 
 Y siempre:
 
-- Cada ficha y cada guía llevan la sección **«Uso legal y responsable»** (ver §6) adaptada a esa herramienta.
+- La web lleva **un único aviso de responsabilidad**, en el pie de todas las páginas y en el aviso legal: la
+  información es educativa y cada usuario responde del uso que haga de las herramientas. Las fichas y las
+  guías **no** llevan avisos ni apartados de ética propios.
 - Los ejemplos usan **datos ficticios o reservados**, nunca de personas reales (§7).
 - Si dudas de si una herramienta entra, **no la publiques**: márcala `revisar` en el issue y pregunta.
 - Las peticiones de retirada (página `/es/retirada/`) se atienden en menos de 7 días; mientras se revisa,
@@ -100,10 +103,10 @@ categorias: [personas-usuarios, redes-sociales]      # 1-3, slugs de §5.3
 plataformas: [linux, macos, windows, cli, docker]    # slugs de §5.3
 precio: gratis            # gratis | freemium | pago
 codigo_abierto: true
-licencia: MIT             # SPDX si es software libre; "propietaria" si no
+licencia: MIT             # SPDX si es software libre; "propietaria" si no; "servicio" si es un servicio web
 requiere: []              # cuenta | api | hardware | tor
 nivel: principiante       # principiante | intermedio | avanzado
-riesgo: medio             # bajo | medio | alto: peor uso realista (alto = aviso destacado en la ficha)
+riesgo: medio             # bajo | medio | alto: peor uso realista (dato interno para decidir si entra; sin aviso)
 ambito: global            # global | código de país ISO (MX, ES…) para fuentes oficiales de un país
 estado: activa            # activa | sin-mantener | desaparecida
 ultima_version: "0.15.0"  # o fecha del último commit si no hay releases
@@ -112,6 +115,9 @@ instalacion:              # por plataforma; comandos copiados de la documentaci�
   - plataforma: linux
     comandos: ["pipx install sherlock-project"]
     fuente: https://github.com/sherlock-project/sherlock#installation
+descargas:                # enlaces oficiales SIN comando: tienda de extensiones o apps, instalador, página de descarga
+  - plataforma: windows
+    url: https://…        # solo web oficial, repo original o tienda oficial (§8)
 tutoriales:               # todos los idiomas; se filtran en la web
   - titulo: "…"
     url: https://…
@@ -136,8 +142,9 @@ Cuerpo con estos apartados, en este orden y con estos títulos (traducidos en ca
 3. **Ejemplo práctico** (caso realista con datos ficticios, salida resumida).
 4. **Requisitos y limitaciones**.
 5. **Errores frecuentes** (problema → solución).
-6. **Uso legal y responsable** (específico de la herramienta).
-7. **Alternativas** (el componente las pinta desde el YAML; aquí solo el criterio para elegir).
+6. **Alternativas** (el componente las pinta desde el YAML; aquí solo el criterio para elegir).
+
+Nada de apartado de ética ni avisos legales en la ficha: el aviso de responsabilidad es único y global (§2).
 
 Una ficha no se publica en un idioma hasta que tiene su `.md` completo en ese idioma. Para el lanzamiento,
 toda herramienta tiene `es` y `en`.
@@ -167,8 +174,6 @@ toda herramienta tiene `es` y `en`.
   pensando en su lector, no es una traducción literal.
 - **Fuente obligatoria** para cada dato verificable (versión, licencia, precio, comandos): enlace a la
   documentación oficial.
-- «Uso legal y responsable»: 2-4 frases concretas (qué está permitido, qué no, qué ley o término de
-  servicio aplica si se sabe) + enlace a `/<idioma>/etica/`.
 - Lo no comprobado no se publica como hecho.
 
 ## 7. Datos de ejemplo

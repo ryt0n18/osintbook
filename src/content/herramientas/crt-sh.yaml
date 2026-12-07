@@ -1,0 +1,29 @@
+nombre: crt.sh
+web: https://crt.sh
+repo: https://github.com/crtsh/certwatch_db
+categorias: [dominios-dns]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-05
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Using Certificate Transparency as an Attack / Defense Tool"
+    url: https://isc.sans.edu/diary/24114
+    idioma: en
+    tipo: texto
+    autor: SANS Internet Storm Center
+  - titulo: "How CT works"
+    url: https://certificate.transparency.dev/howctworks/
+    idioma: en
+    tipo: texto
+    autor: Certificate Transparency (Google)
+relacionadas: []
+alternativas: []

@@ -1,0 +1,49 @@
+nombre: yt-dlp
+repo: https://github.com/yt-dlp/yt-dlp
+categorias: [imagenes-video, archivo-web]
+plataformas: [linux, macos, windows, cli]
+precio: gratis
+codigo_abierto: true
+licencia: Unlicense
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "2026.11.23"
+comprobada: 2026-12-05
+instalacion:
+  - plataforma: linux
+    comandos: ['python3 -m pip install -U "yt-dlp[default]"']
+    fuente: https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip
+  - plataforma: macos
+    comandos: ["brew install yt-dlp"]
+    fuente: https://github.com/yt-dlp/yt-dlp/wiki/Installation#homebrew
+  - plataforma: windows
+    comandos: ["winget install --source winget --id yt-dlp.yt-dlp"]
+    fuente: https://github.com/yt-dlp/yt-dlp/wiki/Installation#winget
+descargas:
+  - plataforma: windows
+    url: https://github.com/yt-dlp/yt-dlp/releases/latest
+  - plataforma: macos
+    url: https://github.com/yt-dlp/yt-dlp/releases/latest
+  - plataforma: linux
+    url: https://github.com/yt-dlp/yt-dlp/releases/latest
+tutoriales:
+  - titulo: "yt-dlp FAQ"
+    url: https://github.com/yt-dlp/yt-dlp/wiki/FAQ
+    idioma: en
+    tipo: texto
+    autor: Proyecto yt-dlp
+  - titulo: "yt-dlp (Español)"
+    url: https://wiki.archlinux.org/title/Yt-dlp_(Espa%C3%B1ol)
+    idioma: es
+    tipo: texto
+    autor: ArchWiki
+  - titulo: "yt-dlp"
+    url: https://wiki.archlinux.org/title/Yt-dlp
+    idioma: en
+    tipo: texto
+    autor: ArchWiki
+relacionadas: [wayback-machine, exiftool]
+alternativas: []

@@ -1,0 +1,38 @@
+nombre: Have I Been Pwned
+web: https://haveibeenpwned.com
+categorias: [correos, filtraciones-brechas]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-05
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "¿Cuentas comprometidas? ¡Compruébalo!"
+    url: https://www.incibe.es/ciudadania/blog/cuentas-comprometidas-compruebalo
+    idioma: es
+    tipo: texto
+    autor: INCIBE
+  - titulo: "Cómo saber si tus contraseñas se han filtrado en Internet"
+    url: https://www.xataka.com/basics/como-saber-si-tus-contrasenas-se-han-filtrado-en-internet
+    idioma: es
+    tipo: texto
+    autor: Xataka
+  - titulo: "I've Just Launched Pwned Passwords Version 2"
+    url: https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/
+    idioma: en
+    tipo: texto
+    autor: Troy Hunt
+  - titulo: "Validating Leaked Passwords with k-Anonymity"
+    url: https://blog.cloudflare.com/validating-leaked-passwords-with-k-anonymity/
+    idioma: en
+    tipo: texto
+    autor: Cloudflare
+relacionadas: []
+alternativas: []

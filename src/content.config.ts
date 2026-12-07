@@ -57,6 +57,15 @@ const herramientas = defineCollection({
           }),
         )
         .default([]),
+      /** Enlaces oficiales sin comando: tienda de extensiones o apps, instalador, página de descarga (§8). */
+      descargas: z
+        .array(
+          z.strictObject({
+            plataforma: z.enum(PLATAFORMAS),
+            url: enlace,
+          }),
+        )
+        .default([]),
       tutoriales: z
         .array(
           z.strictObject({
@@ -75,6 +84,10 @@ const herramientas = defineCollection({
     .refine((h) => h.instalacion.every((i) => h.plataformas.includes(i.plataforma)), {
       error: "Hay instrucciones de instalación para una plataforma que no está en `plataformas`",
       path: ["instalacion"],
+    })
+    .refine((h) => h.descargas.every((d) => h.plataformas.includes(d.plataforma)), {
+      error: "Hay una descarga para una plataforma que no está en `plataformas`",
+      path: ["descargas"],
     }),
 });
 
