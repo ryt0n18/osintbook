@@ -1,0 +1,35 @@
+---
+// Insignia: etiqueta pequeña con borde pixel (precio, licencia, plataforma, estado…). Issue #9.
+// `destacada` invierte el borde a tinta para el dato que más importa (p. ej. «Activa · comprobada»):
+// lo importante se marca con contraste, no con color (docs/DISENO.md).
+interface Props {
+  destacada?: boolean;
+  /** Explicación extra para el lector de pantalla y al pasar el ratón. */
+  titulo?: string;
+}
+
+const { destacada = false, titulo } = Astro.props;
+---
+
+<span class:list={["insignia", { destacada }]} title={titulo}><slot /></span>
+
+<style>
+  .insignia {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--e-1);
+    padding: calc(var(--e-1) / 2) var(--e-2);
+    font-size: var(--t-mini);
+    line-height: var(--interlineado);
+    color: var(--suave);
+    background: var(--fondo);
+    border: var(--grosor) solid var(--suave);
+    border-radius: var(--radio);
+    white-space: nowrap;
+  }
+
+  .destacada {
+    color: var(--tinta);
+    border-color: var(--tinta);
+  }
+</style>

@@ -82,6 +82,29 @@ Medido con la fórmula de luminancia relativa de WCAG. Mínimos: 4,5:1 texto, 3:
 
 Todo cumple AA. Cuando exista la CI, Lighthouse lo comprobará en cada PR.
 
+## Componentes base (issue #9)
+
+Todos en `src/components/`, con estilos propios que solo usan las variables de arriba. Ningún texto visible
+está escrito en el componente: sale de `src/i18n/<idioma>.json` (`ui`).
+
+| Componente | Qué hace | Notas |
+|---|---|---|
+| `Cabecera` | Marca, menú principal, selector de idioma y conmutador de tema; enlace «Saltar al contenido» | Va en `Base.astro`. Cada página pone `<main id="contenido">` |
+| `Pie` | Aviso de responsabilidad único de la web (`CLAUDE.md` §2), enlaces legales y licencias | Va en `Base.astro` |
+| `MigasDePan` | «Inicio / Sección / Página» y datos estructurados `BreadcrumbList` | `migas={[{ texto, href }, { texto }]}`; «Inicio» se añade solo |
+| `Insignia` | Etiqueta con borde pixel; `destacada` invierte el borde a tinta | Contenido por `<slot />` |
+| `InsigniasHerramienta` | Insignias de una herramienta desde su YAML: categorías, precio, licencia, nivel, requisitos y estado con fecha de comprobación | No enseña `riesgo` (dato interno) |
+| `PestanasInstalacion` | Pestañas por plataforma con `instalacion` y `descargas` del YAML | Sin JS se ve todo seguido; con JS, pestañas WAI-ARIA (flechas, Inicio, Fin) que recuerdan la plataforma elegida (`osintbook-plataforma` en `localStorage`) |
+| `AdSlot` | Hueco de anuncio: `tamano="rectangulo"` (300×250) o `"banda"` (100 px en móvil, 90 px desde 768 px) | Con `config/anuncios.ts` apagado no carga nada; en producción el hueco está vacío y en `npm run dev` se dibuja punteado. La prop va sin «ñ» porque `astro check` no admite atributos con caracteres no ASCII |
+| `IconoPixel` | Icono 8×8 de cada una de las 26 categorías y de la marca, dibujado en el build como SVG `crispEdges` | Mapas de bits en `src/lib/iconos-pixel.ts`; mejor tamaños múltiplos de 8 |
+
+Ayudas en `src/lib/`:
+
+- `etiquetas.ts`: `etiqueta(idioma, "categoria", slug)` da el nombre visible de un slug (también
+  `plataforma`, `precio`, `nivel`, `estado`, `requiere` y `seccion`). Si falta la clave, el build falla.
+- `secciones.ts`: la cabecera y el pie solo enlazan secciones cuya página ya existe en `src/pages`
+  (convención `[<seccion>]` de `CLAUDE.md` §4). Así lychee no falla por enlaces a páginas que aún no están.
+
 ## Fuentes
 
 - **Doto** (The Doto Project Authors · Óliver Lalan), OFL 1.1. `doto-variable.woff2` es

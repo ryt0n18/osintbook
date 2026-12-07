@@ -1,0 +1,57 @@
+---
+// Insignias de una herramienta a partir de su YAML (issue #9): categorías, precio, código abierto o
+// licencia, nivel, requisitos y estado con la fecha de la última comprobación.
+// No muestra `riesgo`: es un dato interno para decidir si la herramienta entra (CLAUDE.md §2 y §5.1).
+import type { CollectionEntry } from "astro:content";
+import Insignia from "./Insignia.astro";
+import { t, type Idioma } from "../i18n";
+import { etiqueta, etiquetaLicencia } from "../lib/etiquetas";
+
+interface Props {
+  idioma: Idioma;
+  herramienta: CollectionEntry<"herramientas">["data"];
+}
+
+const { idioma, herramienta: h } = Astro.props;
+
+const SIMBOLO_ESTADO = { activa: "●", "sin-mantener": "○", desaparecida: "×" } as const;
+// Año y mes en formato ISO (2026-12): igual en todos los idiomas y suficiente para saber si está al día.
+const comprobada = h.comprobada.toISOString().slice(0, 7);
+const licencia = etiquetaLicencia(idioma, h.licencia);
+---
+
+<ul class="insignias" aria-label={t(idioma, "insignia.lista")}>
+  {h.categorias.map((categoria) => <li><Insignia>{etiqueta(idioma, "categoria", categoria)}</Insignia></li>)}
+  <li><Insignia>{etiqueta(idioma, "precio", h.precio)}</Insignia></li>
+  {
+    h.codigo_abierto ? (
+      <li>
+        <Insignia titulo={`${t(idioma, "licencia.etiqueta")}: ${licencia}`}>
+          {t(idioma, "insignia.codigoAbierto")} · {licencia}
+        </Insignia>
+      </li>
+    ) : (
+      <li><Insignia>{licencia}</Insignia></li>
+    )
+  }
+  <li><Insignia>{etiqueta(idioma, "nivel", h.nivel)}</Insignia></li>
+  {h.requiere.map((requisito) => <li><Insignia>{etiqueta(idioma, "requiere", requisito)}</Insignia></li>)}
+  <li>
+    <Insignia destacada={h.estado === "activa"}>
+      <span aria-hidden="true">{SIMBOLO_ESTADO[h.estado]}</span>
+      {etiqueta(idioma, "estado", h.estado)} · {t(idioma, "insignia.comprobada")}
+      <time datetime={h.comprobada.toISOString().slice(0, 10)}>{comprobada}</time>
+    </Insignia>
+  </li>
+</ul>
+
+<style>
+  .insignias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-2);
+    margin: var(--e-3) 0 var(--e-4);
+    padding: 0;
+    list-style: none;
+  }
+</style>
