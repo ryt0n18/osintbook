@@ -87,6 +87,21 @@ Todo cumple AA. Cuando exista la CI, Lighthouse lo comprobará en cada PR.
 Todos en `src/components/`, con estilos propios que solo usan las variables de arriba. Ningún texto visible
 está escrito en el componente: sale de `src/i18n/<idioma>.json` (`ui`).
 
+### Textos de interfaz (issue #12)
+
+- Cada texto va en `ui` de **todos** los `src/i18n/<idioma>.json`, con la misma clave, y se pinta con
+  `t(idioma, "clave")`. Los nombres de categorías, plataformas, precios, etc. van con
+  `etiqueta(idioma, "categoria", slug)` (claves `<grupo>.<slug>`).
+- El build falla si:
+  - a un idioma le falta una clave de `es.json` (`src/i18n/index.ts`);
+  - una plantilla `.astro` lleva texto con letras escrito a mano, entre etiquetas o en `aria-label`,
+    `title`, `alt`, `placeholder`… (`src/lib/textos-interfaz.ts`).
+  - Solo se admite la marca (`OsintBook`, `OSINT_BOOK`).
+  - Avisa con el archivo y la línea.
+- La comprobación no ve cadenas dentro del código (`{cond ? "Sí" : "No"}`) ni lo que escribe un `<script>`:
+  ahí, `t()` en el frontmatter y pasar el texto ya traducido (por ejemplo, en un atributo `data-*`).
+- Las claves que dejan de usarse se borran de todos los idiomas en el mismo PR.
+
 | Componente | Qué hace | Notas |
 |---|---|---|
 | `Cabecera` | Marca, menú principal, selector de idioma y conmutador de tema; enlace «Saltar al contenido» | Va en `Base.astro`. Cada página pone `<main id="contenido">` |
