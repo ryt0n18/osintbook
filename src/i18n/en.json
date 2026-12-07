@@ -23,9 +23,7 @@
   "ui": {
     "sitio.lema": "The open handbook of OSINT tools",
     "sitio.descripcion": "OSINT tool guides with verified installation for each system, examples and tutorials. Educational and defensive.",
-    "sitio.enConstruccion": "Under construction (phase F1).",
     "idioma.cambiar": "Language",
-    "idioma.elegir": "Choose a language",
     "tema.oscuro": "Dark mode",
     "saltar.contenido": "Skip to content",
     "marca.inicio": "OsintBook, go to the home page",
