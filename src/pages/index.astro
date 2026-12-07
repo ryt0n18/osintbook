@@ -1,11 +1,16 @@
 ---
-// Raíz «/»: elige idioma según el navegador y, sin JavaScript, enseña los enlaces. Además valida todo el
-// contenido en cada build (esta página siempre se genera).
+// Raíz «/»: elige idioma según el navegador y, sin JavaScript, enseña los enlaces. Además valida en cada
+// build (esta página siempre se genera) todo el contenido y que no haya textos de interfaz escritos a mano.
 import Base from "../layouts/Base.astro";
 import { IDIOMAS, IDIOMA_POR_DEFECTO, nombreIdioma, t, url } from "../i18n";
+import { comprobarTextosInterfaz } from "../lib/textos-interfaz";
 import { validarContenido } from "../lib/validar-contenido";
 
 await validarContenido();
+const textosAMano = comprobarTextosInterfaz();
+if (textosAMano.length) {
+  throw new Error(`Hay textos de interfaz escritos a mano (${textosAMano.length}):\n- ${textosAMano.join("\n- ")}`);
+}
 
 const destinos = Object.fromEntries(IDIOMAS.map((idioma) => [idioma, url(idioma)]));
 ---
