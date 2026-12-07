@@ -1,0 +1,7 @@
+# Configuración de lychee (enlaces rotos). La usan la CI y `npm run enlaces`. Issue #40.
+# Las direcciones que no se comprueban están en .lycheeignore, cada una con su motivo.
+
+# Errores pasajeros (5xx, tiempos de espera, 429): reintenta antes de dar el enlace por roto.
+max_retries = 4
+retry_wait_time = 5
+timeout = 30
