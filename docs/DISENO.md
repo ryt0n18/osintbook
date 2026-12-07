@@ -37,7 +37,7 @@ Las normas mandan sobre este documento; aquí está **cómo** se aplican.
 | `--suave` | `#949494` | `#5c5c5c` | Texto secundario |
 | `--tenue` | `#2a2a2a` | `#bdbdbd` | Solo decoración |
 | `--borde` | `#d9d9d9` | `#0a0a0a` | Contorno de tarjetas, campos y botones |
-| `--lluvia` / `--alfa-lluvia` | blanco / 0,22 | negro / 0,10 | Lluvia de la portada (issue #10) |
+| `--lluvia` / `--alfa-lluvia` | blanco / 0,22 | negro / 0,10 | Lluvia de la portada (`src/components/LluviaCaracteres.astro`, solo en la portada) |
 | `--brillo` | halo blanco 6 px | ninguno | Títulos h1 y h3 |
 | `--barrido` | negro 18 % | negro 6 % | Líneas de barrido |
 
