@@ -112,6 +112,23 @@
     "requiere.cuenta": "Requiere cuenta",
     "requiere.api": "Requiere clave de API",
     "requiere.hardware": "Requiere hardware",
-    "requiere.tor": "Requiere Tor"
+    "requiere.tor": "Requiere Tor",
+    "portada.fichas": "Fichas recientes",
+    "portada.categorias": "Por tipo de investigación",
+    "cantidad.herramientas.uno": "1 herramienta",
+    "cantidad.herramientas.varios": "{n} herramientas",
+    "ficha.instalacion": "Instalación rápida",
+    "ficha.enlaces": "Enlaces oficiales",
+    "ficha.web": "Web oficial",
+    "ficha.repo": "Repositorio",
+    "ficha.version": "Última versión",
+    "ficha.tutoriales": "Tutoriales",
+    "ficha.tutorialesIdioma": "Idioma de los tutoriales",
+    "ficha.todos": "Todos",
+    "ficha.alternativas": "Alternativas",
+    "ficha.relacionadas": "Relacionadas",
+    "tutorial.video": "Vídeo",
+    "tutorial.texto": "Artículo",
+    "tutorial.curso": "Curso"
   }
 }
