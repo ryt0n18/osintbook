@@ -1,0 +1,38 @@
+nombre: SunCalc
+web: https://www.suncalc.org
+categorias: [geolocalizacion, imagenes-video]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-05
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Using the Sun and the Shadows for Geolocation"
+    url: https://www.bellingcat.com/resources/2020/12/03/using-the-sun-and-the-shadows-for-geolocation/
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Unsure When a Video or Photo was Taken? How to Tell by Measuring the Length of Shadows"
+    url: https://www.bellingcat.com/resources/2021/05/18/unsure-when-a-video-or-photo-was-taken-how-to-tell-by-measuring-the-length-of-shadows/
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "SunCalc (Bellingcat's Online Investigation Toolkit)"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/suncalc
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "La posición del sol y las sombras son suficientes para geolocalizar dónde se ha hecho una foto"
+    url: https://www.xataka.com/fotografia-y-video/posicion-sol-sombras-suficientes-para-geolocalizar-donde-se-ha-hecho-foto
+    idioma: es
+    tipo: texto
+    autor: Xataka
+relacionadas: [exiftool, tineye]
+alternativas: []

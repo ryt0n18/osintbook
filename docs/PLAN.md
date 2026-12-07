@@ -40,7 +40,8 @@
    alternativas. Nadie lo hace a escala.
 2. **Estado de mantenimiento comprobado** con fecha: muchas herramientas clásicas están muertas (Twint
    archivado en 2023, WhatsMyName archivado, Holehe sin commits desde 2024…) y las listas no lo dicen.
-3. **Uso responsable por herramienta** (nivel de riesgo + aviso legal concreto). Ningún directorio lo marca.
+3. **Fichas limpias y prácticas**: solo lo técnico, sin avisos en cada ficha. Un único aviso de responsabilidad
+   global (pie y aviso legal): cada usuario responde del uso que haga de las herramientas.
 4. **Español nativo** primero (las listas en español son traducciones corporativas), y después idiomas sin
    directorio propio (pt-BR, fr, de; árabe y ruso más adelante y con cuidado).
 5. **Fuentes oficiales por país** (registros mercantiles, catastro, boletines oficiales…), empezando por los
@@ -95,7 +96,7 @@ Detalle completo en `CLAUDE.md` §5. Resumen y decisiones:
   instalación por plataforma (comandos + fuente oficial), tutoriales (con idioma y tipo), relacionadas,
   alternativas.
 - **`fichas/<idioma>/<slug>.md`** (texto propio): qué es, instalación explicada, ejemplo práctico, requisitos
-  y limitaciones, errores frecuentes, uso legal y responsable, criterio para elegir alternativa.
+  y limitaciones, errores frecuentes, criterio para elegir alternativa.
 - **Por qué dos piezas**: los datos (versión, enlaces, estado) se actualizan una vez y valen para todos los
   idiomas; añadir un idioma es solo añadir textos. El build valida con Zod que:
   - los slugs de `relacionadas`/`alternativas` existen;
@@ -138,7 +139,7 @@ Rutas con el idioma delante y slugs traducidos (`/es/herramientas/` ↔ `/en/too
 |---|---|---|---|
 | Portada | `/es/` | `/en/` | Buscador + categorías + novedades + guías destacadas |
 | Listado con filtros | `/es/herramientas/` | `/en/tools/` | Filtros combinables (tipo × plataforma × extra), sin recarga |
-| Ficha | `/es/herramientas/<slug>/` | `/en/tools/<slug>/` | Cabecera con insignias, pestañas por SO, ejemplo, ética, alternativas |
+| Ficha | `/es/herramientas/<slug>/` | `/en/tools/<slug>/` | Cabecera con insignias, pestañas por SO, ejemplo, alternativas |
 | Categoría | `/es/categorias/<slug>/` | `/en/categories/<slug>/` | Texto propio de introducción + herramientas + guías de esa categoría |
 | Plataforma | `/es/plataformas/<slug>/` | `/en/platforms/<slug>/` | Igual, por plataforma (incluye distros y hardware) |
 | Fuentes por país | `/es/paises/<iso>/` | `/en/countries/<iso>/` | Fuentes oficiales con enlaces vivos |
@@ -183,7 +184,9 @@ fuentes OFL autoalojadas, móvil primero, objetivo Lighthouse ≥ 95.
   PeekYou, FastPeopleSearch, ThatsThem…), Rutify, Insecam, datos filtrados
   (DeHashed y similares), reconocimiento facial de personas (PimEyes). Casos a **revisar** uno a uno:
   OSINT Industries, Epieos, GHunt, h8mail, ENScan_GO, InformNapalm, ffff.
-- Campo `riesgo` en cada ficha: `alto` muestra un aviso destacado arriba; `medio`, el aviso normal.
+- Campo `riesgo` en cada ficha: dato interno para decidir si una herramienta entra; no se muestra aviso.
+- Aviso de responsabilidad único en el pie de todas las páginas y en el aviso legal (decisión de Álvaro,
+  2026-12-05): las fichas y guías no llevan apartado de ética.
 - Página de ética y metodología, página de retirada y respuesta en ≤ 7 días.
 - Búsquedas de riesgo («buscar dónde vive alguien», «espiar WhatsApp»): no se atienden; se responde con
   guías defensivas.
@@ -300,7 +303,7 @@ Equilibrado para no pisarnos (se ajusta en el tablero):
 | AdSense rechaza por poco contenido | Umbral de §8; nada de fichas plantilla vacías; contenido probado y original |
 | AdSense rechaza por «hacking» | Exclusiones de §7, enfoque verificación/defensa, sin «cómo entrar en…» |
 | Titular menor de edad | AdSense y aviso legal a nombre de un adulto |
-| Problemas legales (197 CP, RGPD) | Sin datos reales, sin binarios ni bases filtradas, ética visible, retirada en ≤ 7 días, revisión jurídica antes de F5 |
+| Problemas legales (197 CP, RGPD) | Sin datos reales, sin binarios ni bases filtradas, aviso de responsabilidad global, retirada en ≤ 7 días, revisión jurídica antes de F5 |
 | Enlaces rotos o herramientas muertas | lychee en cada PR + revisión semanal automática + fecha `comprobada` visible |
 | Copiar textos sin querer | Norma de redacción propia; revisión opcional del otro; reutilizar solo datos con licencia compatible (MIT, CC0, CC BY-SA) |
 | Contenido a escala de baja calidad (spam de Google) | Ritmo humano: cada ficha probada por quien la hace y leída por una persona antes de fusionar |

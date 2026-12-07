@@ -1,5 +1,5 @@
 ---
-titulo: Sherlock
+titulo: "Sherlock"
 descripcion: "Check a username across 400+ websites and social networks from the terminal. Free, open source and quick to install."
 actualizada: 2026-12-03
 ---
@@ -72,14 +72,6 @@ Trimmed output:
 - **The search hangs on some sites** → lower the wait time with `--timeout 10`.
 - **Your distro's package throws errors** → the project warns that some third-party packages (Ubuntu 24.04,
   ParrotOS) are broken. Use pipx or Docker instead.
-
-## Legal and responsible use
-
-Looking up a handle on public websites is legal in most countries, but **piecing profiles together to
-monitor, harass or expose someone is not**. In the EU, collecting data about an identifiable person falls
-under the GDPR even when that data is public. Use it to audit your own accounts, for investigations with a
-legitimate purpose, or with the person's consent. Read our [ethics guide](/en/ethics/) before you look into
-anyone.
 
 ## Alternatives
 

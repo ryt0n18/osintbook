@@ -4,7 +4,7 @@ categorias: [archivo-web]
 plataformas: [web, extension, android, ios]
 precio: gratis
 codigo_abierto: false
-licencia: propietaria
+licencia: servicio
 requiere: []
 nivel: principiante
 riesgo: bajo
@@ -12,6 +12,17 @@ ambito: global
 estado: activa
 comprobada: 2026-12-03
 instalacion: []
+descargas:
+  - plataforma: extension
+    url: https://chrome.google.com/webstore/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak
+  - plataforma: extension
+    url: https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/
+  - plataforma: extension
+    url: https://microsoftedge.microsoft.com/addons/detail/wayback-machine/kjmickeoogghaimmomagaghnogelpcpn
+  - plataforma: android
+    url: https://play.google.com/store/apps/details?id=com.internetarchive.waybackmachine
+  - plataforma: ios
+    url: https://apps.apple.com/us/app/wayback-machine/id1201888313
 tutoriales:
   - titulo: "Using the Wayback Machine"
     url: https://help.archive.org/help/using-the-wayback-machine/

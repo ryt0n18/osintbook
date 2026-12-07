@@ -1,5 +1,5 @@
 ---
-titulo: Wayback Machine
+titulo: "Wayback Machine"
 descripcion: "See what a website looked like in the past and save dated copies of pages as evidence. The Internet Archive's free web archive."
 actualizada: 2026-12-03
 ---
@@ -20,13 +20,9 @@ In OSINT it's used mainly for three things:
 ## Installation
 
 There's nothing to install: it runs in the browser at [web.archive.org](https://web.archive.org). If you use
-it a lot, the Internet Archive publishes official extensions for
-[Chrome](https://chrome.google.com/webstore/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak),
-[Firefox](https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/) and
-[Edge](https://microsoftedge.microsoft.com/addons/detail/wayback-machine/kjmickeoogghaimmomagaghnogelpcpn),
-plus apps for [Android](https://play.google.com/store/apps/details?id=com.internetarchive.waybackmachine) and
-[iOS](https://apps.apple.com/us/app/wayback-machine/id1201888313). All of them are published by the Internet
-Archive itself (we checked the developer in each store). The extension saves the page you're on in one click
+it a lot, the Internet Archive publishes official extensions for Chrome, Firefox and Edge, plus apps for Android
+and iOS (download links on this page). We checked in each store that the developer is the Internet Archive
+itself. The extension saves the page you're on in one click
 and tells you when a broken page has an archived copy.
 
 ## Practical example
@@ -77,13 +73,6 @@ fingerprint. If two captures share the same fingerprint, the page didn't change.
 - **You saved a page and can't find it** → wait a few hours. Meanwhile, use the link *Save Page Now* gave you.
 - **The calendar is empty but you know the site existed** → try with and without `www`, with `http` and
   `https`, or look up a specific subpage.
-
-## Legal and responsible use
-
-Viewing public captures is legal and standard practice in journalism and research. What you find is still
-covered by **copyright and data protection**: cite the capture with its date and link, and don't republish
-private individuals' data just because it's archived. If a page of yours shows up and you want it removed,
-the Internet Archive handles requests at `info@archive.org`. More in our [ethics guide](/en/ethics/).
 
 ## Alternatives
 
