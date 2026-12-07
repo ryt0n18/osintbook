@@ -1,0 +1,81 @@
+---
+// Migas de pan (docs/PLAN.md §5 y §8, issue #9): «Inicio / Herramientas / Sherlock». La portada del idioma
+// se añade sola al principio; la última miga es la página actual y va sin enlace.
+// Incluye los datos estructurados BreadcrumbList (JSON-LD) con URLs absolutas.
+import { t, url, type Idioma } from "../i18n";
+
+export interface Miga {
+  texto: string;
+  /** URL interna (con url() de src/i18n). La última miga no lo necesita. */
+  href?: string;
+}
+
+interface Props {
+  idioma: Idioma;
+  /** Migas después de «Inicio», en orden. La última es la página actual. */
+  migas: Miga[];
+}
+
+const { idioma, migas } = Astro.props;
+const todas: Miga[] = [{ texto: t(idioma, "seccion.inicio"), href: url(idioma) }, ...migas];
+const ultima = todas.length - 1;
+
+const datos = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: todas.map((miga, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: miga.texto,
+    item: new URL(miga.href ?? Astro.url.pathname, Astro.site).href,
+  })),
+};
+---
+
+<nav class="migas" aria-label={t(idioma, "migas.etiqueta")}>
+  <ol>
+    {
+      todas.map((miga, i) =>
+        i === ultima || !miga.href ? (
+          <li aria-current={i === ultima ? "page" : undefined}>{miga.texto}</li>
+        ) : (
+          <li>
+            <a href={miga.href}>{miga.texto}</a>
+          </li>
+        ),
+      )
+    }
+  </ol>
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify(datos)} />
+
+<style>
+  .migas ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-1) var(--e-2);
+    margin: 0 0 var(--e-4);
+    padding: 0;
+    list-style: none;
+    font-size: var(--t-pequeno);
+    color: var(--suave);
+  }
+
+  .migas li + li::before {
+    content: "/";
+    margin-right: var(--e-2);
+    color: var(--suave);
+  }
+
+  .migas a {
+    color: var(--suave);
+  }
+
+  .migas a:hover {
+    color: var(--tinta);
+  }
+
+  .migas [aria-current="page"] {
+    color: var(--tinta);
+  }
+</style>
