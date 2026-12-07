@@ -17,7 +17,7 @@ const destinos = Object.fromEntries(IDIOMAS.map((idioma) => [idioma, url(idioma)
       .find((l) => l in destinos);
     location.replace(destinos[preferido || porDefecto]);
   </script>
-  <main>
+  <main id="contenido">
     <h1>OsintBook</h1>
     <ul>
       {IDIOMAS.map((idioma) => <li><a href={url(idioma)} hreflang={idioma} lang={idioma}>{nombreIdioma(idioma)}</a></li>)}

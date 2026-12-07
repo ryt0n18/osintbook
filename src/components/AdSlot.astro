@@ -1,0 +1,66 @@
+---
+// Hueco de anuncio (CLAUDE.md §10, issue #9). Siempre reserva su tamaño, para que la página no salte el
+// día que se enciendan los anuncios (CLS). Mientras estén apagados (config/anuncios.ts):
+//   - no carga ningún script ni hace peticiones a terceros;
+//   - en producción el hueco queda vacío y oculto a lectores de pantalla;
+//   - en `npm run dev` se dibuja con borde punteado y una nota, para ver la maquetación.
+// Dónde se puede poner: lateral, entre secciones largas y al final de la ficha. Nunca dentro de bloques de
+// código, antes del primer párrafo ni en las páginas de ética, retirada o legales.
+import { ANUNCIOS_ACTIVOS } from "../../config/anuncios";
+import { t, type Idioma } from "../i18n";
+
+interface Props {
+  idioma: Idioma;
+  /**
+   * rectangulo: 300×250 (lateral). banda: todo el ancho, 100 px de alto en móvil y 90 px desde 768 px.
+   * Se llama `tamano` sin «ñ» porque `astro check` no admite caracteres no ASCII en nombres de atributo.
+   */
+  tamano: "rectangulo" | "banda";
+}
+
+const { idioma, tamano } = Astro.props;
+
+if (ANUNCIOS_ACTIVOS) {
+  throw new Error(
+    "config/anuncios.ts: ANUNCIOS_ACTIVOS está a true, pero AdSlot todavía no tiene proveedor de anuncios ni CMP (fase F4 de docs/PLAN.md).",
+  );
+}
+
+const desarrollo = import.meta.env.DEV;
+---
+
+<div class:list={["hueco-anuncio", tamano, { desarrollo }]} aria-hidden="true" data-anuncio={tamano}>
+  {desarrollo && <span>{t(idioma, "anuncio.hueco")}</span>}
+</div>
+
+<style>
+  .hueco-anuncio {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .rectangulo {
+    max-width: 300px;
+    height: 250px;
+  }
+
+  .banda {
+    height: 100px;
+  }
+
+  @media (min-width: 768px) {
+    .banda {
+      height: 90px;
+    }
+  }
+
+  .desarrollo {
+    padding: var(--e-3);
+    font-size: var(--t-mini);
+    color: var(--suave);
+    background: var(--fondo);
+    border: var(--grosor) dashed var(--tenue);
+  }
+</style>

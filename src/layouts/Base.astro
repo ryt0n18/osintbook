@@ -1,8 +1,9 @@
 ---
-// Layout base: <head> común, idioma, hreflang y modo claro/oscuro. Componentes visuales: #9-#11.
+// Layout base: <head> común, idioma, hreflang, modo claro/oscuro, cabecera y pie (#9). Plantillas: #11.
+// Cada página pone su propio <main id="contenido"> (el enlace «Saltar al contenido» de la cabecera va ahí).
 import "../styles/global.css";
-import ConmutadorTema from "../components/ConmutadorTema.astro";
-import SelectorIdioma from "../components/SelectorIdioma.astro";
+import Cabecera from "../components/Cabecera.astro";
+import Pie from "../components/Pie.astro";
 import { IDIOMA_X_DEFAULT, type Idioma } from "../i18n";
 import { TEMA_INICIAL } from "../scripts/tema";
 
@@ -38,8 +39,8 @@ const xDefault = alternativas[IDIOMA_X_DEFAULT];
     {xDefault && <link rel="alternate" hreflang="x-default" href={absoluta(xDefault)} />}
   </head>
   <body>
-    <ConmutadorTema idioma={idioma} />
-    {Object.keys(alternativas).length > 1 && <SelectorIdioma idioma={idioma} alternativas={alternativas} />}
+    <Cabecera idioma={idioma} alternativas={alternativas} />
     <slot />
+    <Pie idioma={idioma} />
   </body>
 </html>

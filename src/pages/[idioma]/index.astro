@@ -11,7 +11,7 @@ const idioma = Astro.params.idioma as Idioma;
 ---
 
 <Base titulo={`OsintBook · ${t(idioma, "sitio.lema")}`} descripcion={t(idioma, "sitio.descripcion")} idioma={idioma} alternativas={alternativas()}>
-  <main>
+  <main id="contenido">
     <h1>OsintBook</h1>
     <p>{t(idioma, "sitio.lema")}. {t(idioma, "sitio.enConstruccion")}</p>
   </main>

@@ -1,0 +1,39 @@
+---
+// Icono pixel 8×8 (CLAUDE.md §9): uno por categoría y el de la marca. Se dibuja en el build como SVG con
+// `shape-rendering: crispEdges` y toma el color del texto (currentColor).
+// Decorativo por defecto (aria-hidden); si el icono va solo, sin texto al lado, pásale `etiqueta`.
+import { trazadoIcono, type NombreIcono } from "../lib/iconos-pixel";
+
+interface Props {
+  nombre: NombreIcono;
+  /** Lado en píxeles CSS. Mejor múltiplos de 8 (16, 24, 32) para que cada píxel quede nítido. */
+  tamano?: number;
+  /** Texto alternativo. Sin él, el icono es decorativo. */
+  etiqueta?: string;
+  class?: string;
+}
+
+const { nombre, tamano = 32, etiqueta, class: clase } = Astro.props;
+---
+
+<svg
+  class:list={["icono-pixel", clase]}
+  viewBox="0 0 8 8"
+  width={tamano}
+  height={tamano}
+  fill="currentColor"
+  shape-rendering="crispEdges"
+  role={etiqueta ? "img" : undefined}
+  aria-label={etiqueta}
+  aria-hidden={etiqueta ? undefined : "true"}
+  focusable="false"
+>
+  <path d={trazadoIcono(nombre)} />
+</svg>
+
+<style>
+  .icono-pixel {
+    flex: none;
+    color: inherit;
+  }
+</style>
