@@ -1,0 +1,96 @@
+# Sistema de diseño D · «Monocromo · señal perdida»
+
+Referencia práctica del diseño elegido (`CLAUDE.md` §9, maqueta `docs/maquetas/d-monocromo.html`).
+Las normas mandan sobre este documento; aquí está **cómo** se aplican.
+
+| Pieza | Archivo |
+|---|---|
+| Variables, fuentes, base, rejilla y bordes | `src/styles/global.css` (lo importa `src/layouts/Base.astro`) |
+| Modo claro/oscuro (preferencia del sistema + conmutador recordado) | `src/scripts/tema.ts` y el botón `src/components/ConmutadorTema.astro` |
+| Fuentes autoalojadas y sus licencias OFL | `public/fuentes/` |
+
+## Reglas de uso
+
+- **Solo variables.** Ningún color, fuente, tamaño de letra o radio escrito a mano en los componentes.
+  Si hace falta uno nuevo, se añade aquí y en `global.css` en el mismo PR.
+- `--tenue` es **solo decoración** (bordes punteados, separadores): nunca para texto ni para el único
+  borde que identifica un control. El texto secundario va en `--suave`.
+- Lo activo o seleccionado se marca **invirtiendo** (`background: var(--tinta); color: var(--fondo)`),
+  no con color.
+- Nada de color salvo, si llega a hacer falta, **un único acento para estados** (activa / sin mantener),
+  que se añadiría como variable `--acento` con su contraste medido.
+- Bordes de 1-2 px (`--grosor`, `--grosor-fuerte`), `--radio: 0`, sin sombras difusas ni degradados.
+  La única excepción es `--brillo`, el halo de los títulos grandes en modo oscuro.
+- Doto **solo en h1-h3** y en la marca. h4-h6 y todo lo demás, en Share Tech Mono.
+- El texto que pueda quedar encima de la lluvia lleva fondo (`.sobre-lluvia`).
+- El foco siempre visible: contorno de 2 px en `--tinta` (`:focus-visible`), no se quita nunca.
+
+## Variables
+
+### Colores
+
+| Variable | Oscuro | Claro | Uso |
+|---|---|---|---|
+| `--fondo` | `#000000` | `#f2f2f0` | Fondo de página |
+| `--panel` | `#070707` | `#ffffff` | Tarjetas y campos |
+| `--tinta` | `#e8e8e8` | `#0a0a0a` | Texto principal, relleno de lo activo, foco |
+| `--suave` | `#949494` | `#5c5c5c` | Texto secundario |
+| `--tenue` | `#2a2a2a` | `#bdbdbd` | Solo decoración |
+| `--borde` | `#d9d9d9` | `#0a0a0a` | Contorno de tarjetas, campos y botones |
+| `--lluvia` / `--alfa-lluvia` | blanco / 0,22 | negro / 0,10 | Lluvia de la portada (issue #10) |
+| `--brillo` | halo blanco 6 px | ninguno | Títulos h1 y h3 |
+| `--barrido` | negro 18 % | negro 6 % | Líneas de barrido |
+
+Cambio respecto a la maqueta: `--suave` oscuro pasa de `#8a8a8a` a `#949494` para que siga cumpliendo AA
+en las filas oscurecidas por el barrido (ver abajo).
+
+### Tipografía, espacios y rejilla
+
+- Fuentes: `--fuente-titulo` (Doto) y `--fuente-texto` (Share Tech Mono, con reservas del sistema).
+- Tamaños: `--t-mini` 12 px · `--t-pequeno` 13 px · `--t-base` 15 px · `--t-h2` 20 px · `--t-h3` 26 px ·
+  `--t-h1` de 28 a 56 px según el ancho.
+- Espacios: `--e-1` … `--e-7` = 4, 8, 12, 16, 24, 32, 48 px.
+- Rejilla: `.envoltorio` (máx. `--ancho-max` 1080 px), `.rejilla` (columnas de `--columna-min` 150 px),
+  `.disposicion` (contenido + lateral de 300 px; una columna por debajo de 820 px), `.marco` (borde
+  sólido + punteado interior).
+
+## Modo claro y oscuro
+
+1. Sin elección guardada manda `prefers-color-scheme` (funciona sin JavaScript).
+2. El conmutador guarda `claro` u `oscuro` en `localStorage` (`osintbook-tema`) y lo pone en
+   `<html data-tema="…">`.
+3. Un script mínimo en línea en el `<head>` (`TEMA_INICIAL`) aplica la elección antes de pintar, para
+   que no parpadee el tema contrario.
+4. El botón (`ConmutadorTema.astro`): `<button type="button" data-conmutador-tema>` con la etiqueta fija `tema.oscuro` de i18n;
+   el script pone `aria-pressed` según el modo activo.
+
+## Contraste (WCAG 2.2 AA)
+
+Medido con la fórmula de luminancia relativa de WCAG. Mínimos: 4,5:1 texto, 3:1 componentes y foco.
+
+| Par | Oscuro | Claro |
+|---|---|---|
+| `--tinta` sobre `--fondo` | 17,14 | 17,66 |
+| `--tinta` sobre `--panel` | 16,44 | 19,80 |
+| `--suave` sobre `--fondo` | 6,92 | 5,97 |
+| `--suave` sobre `--panel` | 6,64 | 6,69 |
+| Invertido: `--fondo` sobre `--tinta` | 17,14 | 17,66 |
+| `--borde` sobre `--fondo` (componentes) | 14,88 | 17,66 |
+| Foco `--tinta` sobre `--fondo` | 17,14 | 17,66 |
+| `--suave` en la fila oscurecida por el barrido (peor caso) | 4,82 | ≥ 5,21 |
+| `--tenue` sobre `--fondo` | 1,46 | 1,68 → solo decoración |
+
+Todo cumple AA. Cuando exista la CI, Lighthouse lo comprobará en cada PR.
+
+## Fuentes
+
+- **Doto** (The Doto Project Authors · Óliver Lalan), OFL 1.1. `doto-variable.woff2` es
+  `fonts/webfonts/Doto[ROND,wght].woff2` del repositorio original <https://github.com/oliverlalan/Doto>,
+  sin modificar (8.740 B). Licencia: `public/fuentes/OFL-Doto.txt`.
+- **Share Tech Mono** (Carrois Type Design, Ralph du Carrois), OFL 1.1. `share-tech-mono.ttf` es
+  `ShareTechMono-Regular.ttf` de <https://github.com/google/fonts/tree/main/ofl/sharetechmono>, sin
+  modificar (43.272 B). Licencia: `public/fuentes/OFL-ShareTechMono.txt`.
+- Solo se ha cambiado el nombre del archivo, no la fuente. **Ojo:** Share Tech Mono tiene el nombre
+  reservado «Share» (Reserved Font Name de la OFL). Si algún día se recorta o se convierte a WOFF2 para
+  que pese menos, la versión modificada no puede llamarse «Share…» en `font-family`.
+- Ninguna petición a Google Fonts en producción.
