@@ -1,6 +1,7 @@
 ---
 // Portada de cada idioma: /es/, /en/…
 import Base from "../../layouts/Base.astro";
+import LluviaCaracteres from "../../components/LluviaCaracteres.astro";
 import { IDIOMAS, alternativas, t, type Idioma } from "../../i18n";
 
 export function getStaticPaths() {
@@ -11,7 +12,8 @@ const idioma = Astro.params.idioma as Idioma;
 ---
 
 <Base titulo={`OsintBook · ${t(idioma, "sitio.lema")}`} descripcion={t(idioma, "sitio.descripcion")} idioma={idioma} alternativas={alternativas()}>
-  <main id="contenido">
+  <LluviaCaracteres />
+  <main id="contenido" class="sobre-lluvia">
     <h1>OsintBook</h1>
     <p>{t(idioma, "sitio.lema")}. {t(idioma, "sitio.enConstruccion")}</p>
   </main>
