@@ -1,18 +1,123 @@
 ---
-// Portada de cada idioma: /es/, /en/…
+// Portada de cada idioma: /es/, /en/… (issue #11). Titular, fichas recientes y categorías con herramientas.
+// El buscador y el listado con filtros llegan con el #4; las páginas de categoría, en F3. Mientras no
+// existan, las categorías se muestran sin enlace (src/lib/secciones.ts).
 import Base from "../../layouts/Base.astro";
-import { IDIOMAS, alternativas, t, type Idioma } from "../../i18n";
+import IconoPixel from "../../components/IconoPixel.astro";
+import TarjetaHerramienta from "../../components/TarjetaHerramienta.astro";
+import { IDIOMAS, alternativas, t, url, type Idioma } from "../../i18n";
+import { etiqueta } from "../../lib/etiquetas";
+import { herramientasConFicha } from "../../lib/herramientas";
+import { seccionPublicada } from "../../lib/secciones";
+import { CATEGORIAS } from "../../lib/taxonomia";
 
 export function getStaticPaths() {
   return IDIOMAS.map((idioma) => ({ params: { idioma } }));
 }
 
 const idioma = Astro.params.idioma as Idioma;
+const MAX_FICHAS = 12;
+
+const herramientas = await herramientasConFicha(idioma);
+// Las comprobadas más recientemente primero; a igual fecha, por nombre.
+const recientes = [...herramientas]
+  .sort((a, b) => b.datos.comprobada.getTime() - a.datos.comprobada.getTime())
+  .slice(0, MAX_FICHAS);
+
+const plural = new Intl.PluralRules(idioma);
+const cantidad = (n: number) =>
+  plural.select(n) === "one" ? t(idioma, "cantidad.herramientas.uno") : t(idioma, "cantidad.herramientas.varios").replace("{n}", String(n));
+
+const conCategorias = seccionPublicada("categorias");
+const categorias = CATEGORIAS.map((slug) => ({
+  slug,
+  nombre: etiqueta(idioma, "categoria", slug),
+  total: herramientas.filter((h) => h.datos.categorias.includes(slug)).length,
+})).filter((c) => c.total > 0);
 ---
 
 <Base titulo={`OsintBook · ${t(idioma, "sitio.lema")}`} descripcion={t(idioma, "sitio.descripcion")} idioma={idioma} alternativas={alternativas()}>
-  <main id="contenido">
-    <h1>OsintBook</h1>
-    <p>{t(idioma, "sitio.lema")}. {t(idioma, "sitio.enConstruccion")}</p>
+  <main id="contenido" class="portada envoltorio">
+    <section class="titular">
+      <h1><span class="glitch">{t(idioma, "sitio.lema")}</span><span class="cursor" aria-hidden="true"></span></h1>
+      <p class="sobre-lluvia">{t(idioma, "sitio.descripcion")}</p>
+    </section>
+
+    {
+      recientes.length > 0 && (
+        <section aria-labelledby="titulo-fichas">
+          <h2 id="titulo-fichas">{t(idioma, "portada.fichas")}</h2>
+          <div class="rejilla fichas">
+            {recientes.map((herramienta) => <TarjetaHerramienta idioma={idioma} herramienta={herramienta} />)}
+          </div>
+        </section>
+      )
+    }
+
+    {
+      categorias.length > 0 && (
+        <section aria-labelledby="titulo-categorias">
+          <h2 id="titulo-categorias">{t(idioma, "portada.categorias")}</h2>
+          <ul class="rejilla categorias">
+            {categorias.map((c) => (
+              <li class="marco categoria">
+                <IconoPixel nombre={c.slug} tamano={32} />
+                {conCategorias ? <a href={url(idioma, "categorias", c.slug)}>{c.nombre}</a> : <strong>{c.nombre}</strong>}
+                <small>{cantidad(c.total)}</small>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
   </main>
 </Base>
+
+<style>
+  /* La portada usa todo el ancho de la rejilla (el <main> provisional de global.css se queda en 70ch). */
+  .portada {
+    max-width: var(--ancho-max);
+    padding-block: 0;
+  }
+
+  .titular {
+    padding: var(--e-7) 0 var(--e-6);
+  }
+
+  .titular p {
+    display: inline-block;
+    max-width: 60ch;
+    padding: calc(var(--e-1) / 2) var(--e-1);
+    color: var(--suave);
+  }
+
+  section + section {
+    margin-top: var(--e-7);
+  }
+
+  .fichas {
+    --columna-min: 240px;
+  }
+
+  .categorias {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .categoria {
+    display: flex;
+    flex-direction: column;
+    gap: var(--e-2);
+    padding: var(--e-4);
+  }
+
+  .categoria a {
+    font-weight: 700;
+  }
+
+  .categoria small {
+    font-size: var(--t-pequeno);
+    color: var(--suave);
+  }
+</style>
