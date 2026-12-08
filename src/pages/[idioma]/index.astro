@@ -5,6 +5,7 @@
 import Base from "../../layouts/Base.astro";
 import IconoPixel from "../../components/IconoPixel.astro";
 import LluviaCaracteres from "../../components/LluviaCaracteres.astro";
+import Logo from "../../components/Logo.astro";
 import TarjetaHerramienta from "../../components/TarjetaHerramienta.astro";
 import { IDIOMAS, alternativas, t, url, type Idioma } from "../../i18n";
 import { etiqueta } from "../../lib/etiquetas";
@@ -41,6 +42,7 @@ const categorias = CATEGORIAS.map((slug) => ({
   <LluviaCaracteres />
   <main id="contenido" class="portada envoltorio">
     <section class="titular">
+      <Logo detalle={64} tamano={128} class="logo-portada" />
       <h1><span class="glitch">{t(idioma, "sitio.lema")}</span><span class="cursor" aria-hidden="true"></span></h1>
       <p class="sobre-lluvia">{t(idioma, "sitio.descripcion")}</p>
     </section>
@@ -84,6 +86,13 @@ const categorias = CATEGORIAS.map((slug) => ({
 
   .titular {
     padding: var(--e-7) 0 var(--e-6);
+  }
+
+  /* El logo es un componente hijo: sin :global, el estilo con ámbito de la página no le llega. */
+  .titular :global(.logo-portada) {
+    display: block;
+    margin-bottom: var(--e-5);
+    border: var(--grosor) solid var(--borde);
   }
 
   .titular p {

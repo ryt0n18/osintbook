@@ -2,7 +2,7 @@
 // Cabecera común (issue #9): marca, menú principal, selector de idioma y modo claro/oscuro.
 // El menú solo enlaza secciones que ya existen (src/lib/secciones.ts).
 import ConmutadorTema from "./ConmutadorTema.astro";
-import IconoPixel from "./IconoPixel.astro";
+import Logo from "./Logo.astro";
 import SelectorIdioma from "./SelectorIdioma.astro";
 import { t, url, type ClaveRuta, type Idioma } from "../i18n";
 import { etiqueta } from "../lib/etiquetas";
@@ -24,7 +24,7 @@ const enlaces = publicadas(MENU).map((clave) => ({ href: url(idioma, clave), tex
 <header class="cabecera">
   <div class="envoltorio">
     <a class="marca" href={url(idioma)} aria-label={t(idioma, "marca.inicio")}>
-      <IconoPixel nombre="marca" tamano={24} />
+      <Logo tamano={32} />
       <span aria-hidden="true">OSINT<span class="guion">_</span>BOOK</span>
     </a>
     {
