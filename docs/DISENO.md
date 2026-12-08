@@ -40,6 +40,7 @@ Las normas mandan sobre este documento; aquí está **cómo** se aplican.
 | `--lluvia` / `--alfa-lluvia` | blanco / 0,22 | negro / 0,10 | Lluvia de la portada (`src/components/LluviaCaracteres.astro`, solo en la portada) |
 | `--brillo` | halo blanco 6 px | ninguno | Títulos h1 y h3 |
 | `--barrido` | negro 18 % | negro 6 % | Líneas de barrido |
+| `--logo-fondo` / `--logo-tinta` / `--logo-gris` / `--logo-sombra` | `#000000` / `#e8e8e8` / `#949494` / `#3a3a3a` | igual | Solo el logo: no cambian con el tema (ver «Logo») |
 
 Cambio respecto a la maqueta: `--suave` oscuro pasa de `#8a8a8a` a `#949494` para que siga cumpliendo AA
 en las filas oscurecidas por el barrido (ver abajo).
@@ -111,7 +112,8 @@ está escrito en el componente: sale de `src/i18n/<idioma>.json` (`ui`).
 | `InsigniasHerramienta` | Insignias de una herramienta desde su YAML: categorías, precio, licencia, nivel, requisitos y estado con fecha de comprobación | No enseña `riesgo` (dato interno) |
 | `PestanasInstalacion` | Pestañas por plataforma con `instalacion` y `descargas` del YAML | Sin JS se ve todo seguido; con JS, pestañas WAI-ARIA (flechas, Inicio, Fin) que recuerdan la plataforma elegida (`osintbook-plataforma` en `localStorage`) |
 | `AdSlot` | Hueco de anuncio: `tamano="rectangulo"` (300×250) o `"banda"` (100 px en móvil, 90 px desde 768 px) | Con `config/anuncios.ts` apagado no carga nada; en producción el hueco está vacío y en `npm run dev` se dibuja punteado. La prop va sin «ñ» porque `astro check` no admite atributos con caracteres no ASCII |
-| `IconoPixel` | Icono 8×8 de cada una de las 26 categorías y de la marca, dibujado en el build como SVG `crispEdges` | Mapas de bits en `src/lib/iconos-pixel.ts`; mejor tamaños múltiplos de 8 |
+| `IconoPixel` | Icono 8×8 de cada una de las 26 categorías, dibujado en el build como SVG `crispEdges` | Mapas de bits en `src/lib/iconos-pixel.ts`; mejor tamaños múltiplos de 8 |
+| `Logo` | El logo (ver abajo): `detalle={32}` o `{64}` y `tamano` en px | Decorativo salvo que se le pase `etiqueta` |
 
 Ayudas en `src/lib/`:
 
@@ -119,6 +121,25 @@ Ayudas en `src/lib/`:
   `plataforma`, `precio`, `nivel`, `estado`, `requiere` y `seccion`). Si falta la clave, el build falla.
 - `secciones.ts`: la cabecera y el pie solo enlazan secciones cuya página ya existe en `src/pages`
   (convención `[<seccion>]` de `CLAUDE.md` §4). Así lychee no falla por enlaces a páginas que aún no están.
+
+## Logo (issue #42)
+
+Un libro cerrado con una cerradura en la portada y un ojo que mira por ella, en pixel art. Es el único
+símbolo de la web: cabecera, portada y favicon usan el mismo dibujo.
+
+| Versión | Dónde | Notas |
+|---|---|---|
+| `LOGO_64` (64×64) | Portada, a 128 px | Con tramado en el ojo y el lomo: solo se aprecia en grande |
+| `LOGO_32` (32×32) | Cabecera a 32 px y `public/favicon.svg` | Sin tramado. El navegador reduce el favicon a 16 px |
+
+- Mapas de bits en `src/lib/logo.ts` («X» tinta, «o» gris, «d» sombra, «.» fondo); `Logo.astro` los
+  dibuja en el build. El favicon es el mismo `LOGO_32` con los colores escritos en el SVG (un archivo
+  estático no lee variables CSS): si cambia uno, se regenera el otro.
+- Va **siempre en su cuadro negro**, también en modo claro: invertido, el ojo pierde fuerza. Por eso sus
+  colores son variables propias (`--logo-*`) que no cambian con el tema.
+- Al lado, el nombre va como texto en Doto (`OSINT_BOOK` en la cabecera), no dentro de la imagen.
+- Dibujo propio. La foto que sirvió de idea (un ojo tras una cerradura) no se usa.
+- Pendiente: `apple-touch-icon` (PNG) e imágenes Open Graph con el logo.
 
 ## Fuentes
 
