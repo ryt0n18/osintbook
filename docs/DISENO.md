@@ -124,7 +124,8 @@ Ayudas en `src/lib/`:
 
 ## Logo (issue #42)
 
-Un libro cerrado con una cerradura en la portada y un ojo que mira por ella, en pixel art. Es el único
+Un libro de tapa dura (marco en la tapa, lomo con nervios, hojas y contratapa a la vista) con una
+cerradura en la portada y un ojo que mira por ella, en pixel art. Es el único
 símbolo de la web: cabecera, portada y favicon usan el mismo dibujo.
 
 | Versión | Dónde | Notas |
