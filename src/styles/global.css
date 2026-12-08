@@ -58,6 +58,12 @@
   --margen-lateral: 16px;
   --columna-min: 150px;
   --lateral: 300px;
+
+  /* Logo (src/components/Logo.astro): va siempre en su cuadro negro, también en modo claro. */
+  --logo-fondo: #000000;
+  --logo-tinta: #e8e8e8;
+  --logo-gris: #949494;
+  --logo-sombra: #3a3a3a;
 }
 
 /* ---------- Colores: modo oscuro (por defecto) ---------- */

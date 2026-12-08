@@ -1,17 +1,14 @@
-// Iconos pixel 8×8 de OsintBook (CLAUDE.md §9, issue #9): uno por categoría de la taxonomía y uno para la
-// marca. Cada icono es un mapa de bits de 8 filas × 8 columnas: «X» es un píxel encendido y «.» uno apagado.
+// Iconos pixel 8×8 de OsintBook (CLAUDE.md §9, issue #9): uno por categoría de la taxonomía. El de la
+// marca es el logo (src/lib/logo.ts, issue #42). Cada icono es un mapa de bits de 8 filas × 8 columnas: «X» es un píxel encendido y «.» uno apagado.
 // IconoPixel.astro los convierte en SVG en el build (sin JavaScript en el navegador).
 import { CATEGORIAS } from "./taxonomia";
 
 type Categoria = (typeof CATEGORIAS)[number];
-export type NombreIcono = Categoria | "marca";
+export type NombreIcono = Categoria;
 
 type MapaDeBits = readonly [string, string, string, string, string, string, string, string];
 
 export const ICONOS: Record<NombreIcono, MapaDeBits> = {
-  // Terminal con cursor: logotipo y valor por defecto.
-  marca: ["XXXXXXXX", "X......X", "X.X....X", "X..X...X", "X.X..XXX", "X......X", "XXXXXXXX", "........"],
-
   "personas-usuarios": ["..XXXX..", ".XXXXXX.", ".XXXXXX.", "..XXXX..", "...XX...", ".XXXXXX.", "XXXXXXXX", "XXXXXXXX"],
   correos: ["........", "XXXXXXXX", "XX....XX", "X.X..X.X", "X..XX..X", "X......X", "XXXXXXXX", "........"],
   telefonos: [".XXXXXX.", ".X....X.", ".X....X.", ".X....X.", ".X....X.", ".XXXXXX.", ".XX..XX.", ".XXXXXX."],

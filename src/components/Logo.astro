@@ -1,0 +1,60 @@
+---
+// Logo de OsintBook (issue #42): libro con cerradura y ojo, en su cuadro negro (también en modo claro).
+// Se dibuja en el build como SVG `crispEdges` desde los mapas de src/lib/logo.ts.
+// Decorativo por defecto (aria-hidden); si el logo va solo, sin texto ni etiqueta al lado, pásale `etiqueta`.
+import { LOGO_32, LOGO_64, trazadosLogo } from "../lib/logo";
+
+interface Props {
+  /** 32: sin tramado, para tamaños pequeños. 64: con tramado, para verlo grande. */
+  detalle?: 32 | 64;
+  /** Lado en píxeles CSS. Mejor múltiplos del detalle (32, 64, 128…) para que cada píxel quede nítido. */
+  tamano?: number;
+  /** Texto alternativo. Sin él, el logo es decorativo. */
+  etiqueta?: string;
+  class?: string;
+}
+
+const { detalle = 32, tamano = detalle, etiqueta, class: clase } = Astro.props;
+const mapa = detalle === 64 ? LOGO_64 : LOGO_32;
+const lado = mapa.length;
+const trazados = trazadosLogo(mapa);
+---
+
+<svg
+  class:list={["logo", clase]}
+  viewBox={`0 0 ${lado} ${lado}`}
+  width={tamano}
+  height={tamano}
+  shape-rendering="crispEdges"
+  role={etiqueta ? "img" : undefined}
+  aria-label={etiqueta}
+  aria-hidden={etiqueta ? undefined : "true"}
+  focusable="false"
+>
+  <rect class="fondo" width={lado} height={lado} />
+  {trazados.sombra && <path class="sombra" d={trazados.sombra} />}
+  <path class="gris" d={trazados.gris} />
+  <path class="tinta" d={trazados.tinta} />
+</svg>
+
+<style>
+  .logo {
+    flex: none;
+  }
+
+  .fondo {
+    fill: var(--logo-fondo);
+  }
+
+  .tinta {
+    fill: var(--logo-tinta);
+  }
+
+  .gris {
+    fill: var(--logo-gris);
+  }
+
+  .sombra {
+    fill: var(--logo-sombra);
+  }
+</style>
