@@ -1,0 +1,25 @@
+nombre: TweeterID
+web: https://tweeterid.com/
+categorias: [redes-sociales, utilidades]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "User lookup: quickstart"
+    url: https://docs.x.com/x-api/users/lookup/quickstart/user-lookup
+    idioma: en
+    tipo: texto
+    autor: X (documentación oficial de la API)
+  - titulo: "User lookup: introduction"
+    url: https://docs.x.com/x-api/users/lookup/introduction
+    idioma: en
+    tipo: texto
+    autor: X (documentación oficial de la API)
+relacionadas: []
+alternativas: []
