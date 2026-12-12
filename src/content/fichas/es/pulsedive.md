@@ -23,7 +23,7 @@ Quieres saber qué sabe Pulsedive de un dominio que aparece en un correo, `examp
 3. Revisa las propiedades agrupadas por tipo de escaneo: DNS, WHOIS, certificados.
 4. Compara con una segunda fuente, por ejemplo VirusTotal o URLVoid.
 
-No mostramos una salida: la ficha del indicador se carga con JavaScript y no pudimos leer sus datos sin sesión. La API la hemos documentado, pero no la hemos ejecutado con una clave.
+La ficha del indicador se carga con JavaScript y la API pide clave, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 

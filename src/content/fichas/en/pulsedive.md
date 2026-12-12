@@ -23,7 +23,7 @@ You want to know what Pulsedive knows about a domain that appears in an email, `
 3. Review the properties grouped by scan type: DNS, WHOIS, certificates.
 4. Compare with a second source, for example VirusTotal or URLVoid.
 
-We do not show output: the indicator page loads its data with JavaScript and we could not read its contents without a session. We documented the API but did not run it with a key.
+The indicator page loads with JavaScript and the API needs a key, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 
