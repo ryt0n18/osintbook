@@ -1,0 +1,41 @@
+nombre: Kali Linux
+web: https://www.kali.org/
+categorias: [navegacion-opsec, frameworks-automatizacion]
+plataformas: [distro, docker]
+precio: gratis
+codigo_abierto: true
+licencia: varias licencias libres (paquetes de Debian)
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "2026.3"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: docker
+    comandos:
+      - "docker pull docker.io/kalilinux/kali-rolling"
+      - "docker run --tty --interactive kalilinux/kali-rolling"
+    fuente: https://www.kali.org/docs/containers/using-kali-docker-images/
+descargas:
+  - plataforma: distro
+    url: https://www.kali.org/get-kali/
+tutoriales:
+  - titulo: "Kali Linux Documentation: Introduction"
+    url: https://www.kali.org/docs/introduction/
+    idioma: en
+    tipo: texto
+    autor: Kali Linux (OffSec)
+  - titulo: "Using Kali Linux Docker Images"
+    url: https://www.kali.org/docs/containers/using-kali-docker-images/
+    idioma: en
+    tipo: texto
+    autor: Kali Linux (OffSec)
+  - titulo: "Installing Docker on Kali Linux"
+    url: https://www.kali.org/docs/containers/installing-docker-on-kali/
+    idioma: en
+    tipo: texto
+    autor: Kali Linux (OffSec)
+relacionadas: [maltego, theharvester, spiderfoot]
+alternativas: []

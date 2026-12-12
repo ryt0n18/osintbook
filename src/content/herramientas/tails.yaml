@@ -1,0 +1,34 @@
+nombre: Tails
+web: https://tails.net/
+categorias: [navegacion-opsec]
+plataformas: [distro, windows, macos, linux]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0-or-later y otras (software libre)
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "7.19"
+comprobada: 2026-12-12
+descargas:
+  - plataforma: windows
+    url: https://tails.net/install/windows/index.en.html
+  - plataforma: macos
+    url: https://tails.net/install/index.en.html
+  - plataforma: linux
+    url: https://tails.net/install/linux/index.en.html
+tutoriales:
+  - titulo: "Tails documentation"
+    url: https://tails.net/doc/index.en.html
+    idioma: en
+    tipo: texto
+    autor: Tails
+  - titulo: "Documentación de Tails"
+    url: https://tails.net/doc/index.es.html
+    idioma: es
+    tipo: texto
+    autor: Tails
+relacionadas: [tor-browser, ipleak, browserleaks]
+alternativas: [tor-browser]

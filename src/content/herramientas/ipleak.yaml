@@ -1,0 +1,15 @@
+nombre: ipleak.net
+web: https://ipleak.net/
+categorias: [navegacion-opsec, ip-infraestructura]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+relacionadas: [browserleaks, tor-browser]
+alternativas: [browserleaks]
