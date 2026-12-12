@@ -71,3 +71,9 @@
 ^https://www\.google\.com/maps/?$
 # exiftool.org: no responde a tiempo a la CI de GitHub desde el 2026-12-12. Funciona en el navegador.
 ^https://exiftool\.org/.*$
+
+# mojeek.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://(www\.|blog\.)?mojeek\.com/.*$
+
+# docs.domaintools.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://docs\.domaintools\.com/.*$
