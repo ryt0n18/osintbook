@@ -97,3 +97,6 @@
 
 # familysearch.org: responde 403 a clientes automáticos; existe y redirige a www (2026-12-12).
 ^https://(www\.)?familysearch\.org/.*$
+
+# index.commoncrawl.org: a veces corta la conexión a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://index\.commoncrawl\.org/?$
