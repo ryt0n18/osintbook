@@ -37,3 +37,6 @@
 
 # base-search.net: protección contra robots (Anubis), responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://www\.base-search\.net/.*$
+
+# etherscan.io: protección contra robots, responde 403 a la CI. Funciona en el navegador (2026-12-12).
+^https://etherscan\.io/.*$
