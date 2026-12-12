@@ -17,3 +17,6 @@
 
 # shodan.io: su protección contra robots responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://www\.shodan\.io/?$
+
+# whatsmyname.app: su protección contra robots responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://whatsmyname\.app/?$
