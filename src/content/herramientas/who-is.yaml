@@ -1,0 +1,18 @@
+nombre: Who.is
+web: https://who.is/
+categorias: [dominios-dns]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales: []
+relacionadas: [crt-sh, dnsdumpster]
+alternativas: [dnsdumpster]
