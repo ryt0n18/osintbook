@@ -1,0 +1,15 @@
+nombre: Talkwalker Social Media Search
+web: https://www.talkwalker.com/social-media-analytics-search
+categorias: [redes-sociales, noticias-desinformacion]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+relacionadas: [google-news]
+alternativas: [google-alerts]

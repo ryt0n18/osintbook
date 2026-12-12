@@ -1,0 +1,21 @@
+nombre: Namechk
+web: https://namechk.com/
+categorias: [personas-usuarios, dominios-dns]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Namechk (Bellingcat Toolkit)"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/namechk
+    idioma: en
+    tipo: texto
+    autor: Bellingcat Volunteer Team
+relacionadas: [whatsmyname, sherlock, maigret]
+alternativas: [whatsmyname, sherlock]
