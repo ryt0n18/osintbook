@@ -18,6 +18,9 @@
 # shodan.io: su protección contra robots responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://www\.shodan\.io/?$
 
+# nerdydata.com: responde 403 a cualquier cliente automático. Funciona en el navegador (2026-12-12).
+^https://www\.nerdydata\.com/?$
+^https://www\.nerdydata\.com/reports/new$
 # epieos.com: responde 403 a cualquier cliente automático (Cloudflare). Existe; no se pudo abrir con robots (2026-12-12).
 ^https://epieos\.com/?$
 
@@ -38,8 +41,17 @@
 # base-search.net: protección contra robots (Anubis), responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://www\.base-search\.net/.*$
 
+
+# courtlistener.com: responde 403 a cualquier cliente automático en la raíz. Funciona en el navegador (2026-12-12).
+^https://www\.courtlistener\.com/?$
+
+# opensecrets.org: responde 403 a cualquier cliente automático (raíz y descargas). Funciona en el navegador (2026-12-12).
+^https://www\.opensecrets\.org/?$
+^https://www\.opensecrets\.org/bulk-data/?$
 # etherscan.io: protección contra robots, responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://etherscan\.io/.*$
 
 # hackertarget.com: la página de DNS inverso responde 403 a clientes automáticos (Cloudflare). Funciona en el navegador (2026-12-12).
 ^https://hackertarget\.com/reverse-dns-lookup/?$
+# scholar.google.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://scholar\.google\.com/.*$

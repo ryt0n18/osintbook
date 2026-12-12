@@ -1,0 +1,43 @@
+nombre: JADX
+repo: https://github.com/skylot/jadx
+categorias: [codigo-fuente]
+plataformas: [cli, linux, macos, windows]
+precio: gratis
+codigo_abierto: true
+licencia: Apache-2.0
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "1.5.7"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos:
+      - "sudo pacman -S jadx"
+      - "flatpak install flathub com.github.skylot.jadx"
+    fuente: https://github.com/skylot/jadx#install
+  - plataforma: macos
+    comandos: ["brew install jadx"]
+    fuente: https://github.com/skylot/jadx#install
+descargas:
+  - plataforma: linux
+    url: https://github.com/skylot/jadx/releases/latest
+  - plataforma: macos
+    url: https://github.com/skylot/jadx/releases/latest
+  - plataforma: windows
+    url: https://github.com/skylot/jadx/releases/latest
+tutoriales:
+  - titulo: "Resumen de funciones de jadx-gui"
+    url: https://github.com/skylot/jadx/wiki/jadx-gui-features-overview
+    idioma: en
+    tipo: texto
+    autor: skylot (JADX)
+  - titulo: "Troubleshooting Q&A: problemas de descompilación"
+    url: https://github.com/skylot/jadx/wiki/Troubleshooting-Q&A
+    idioma: en
+    tipo: texto
+    autor: skylot (JADX)
+relacionadas: [mobsf]
+alternativas: []

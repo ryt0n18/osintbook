@@ -1,0 +1,37 @@
+nombre: Waybackpack
+repo: https://github.com/jsvine/waybackpack
+categorias: [archivo-web]
+plataformas: [cli, linux, macos, windows]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: sin-mantener
+ultima_version: "0.6.4"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install waybackpack"]
+    fuente: https://github.com/jsvine/waybackpack#installation
+  - plataforma: macos
+    comandos: ["pip install waybackpack"]
+    fuente: https://github.com/jsvine/waybackpack#installation
+  - plataforma: windows
+    comandos: ["pip install waybackpack"]
+    fuente: https://github.com/jsvine/waybackpack#installation
+tutoriales:
+  - titulo: "README de waybackpack"
+    url: https://github.com/jsvine/waybackpack#readme
+    idioma: en
+    tipo: texto
+    autor: Jeremy Singer-Vine
+  - titulo: "Documentación del servidor CDX de la Wayback Machine"
+    url: https://github.com/internetarchive/wayback/blob/master/wayback-cdx-server/README.md
+    idioma: en
+    tipo: texto
+    autor: Internet Archive
+relacionadas: [wayback-machine]
+alternativas: [wayback-machine]

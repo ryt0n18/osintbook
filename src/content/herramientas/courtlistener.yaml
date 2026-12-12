@@ -1,0 +1,28 @@
+nombre: CourtListener
+web: https://www.courtlistener.com
+repo: https://github.com/freelawproject/courtlistener
+categorias: [gobierno-registros]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: AGPL-3.0
+requiere: [cuenta]
+nivel: intermedio
+riesgo: medio
+ambito: US
+estado: activa
+ultima_version: "2026-12-12"
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "REST API: overview and authentication"
+    url: https://wiki.free.law/c/courtlistener/help/api/rest/v4/overview
+    idioma: en
+    tipo: texto
+    autor: Free Law Project
+  - titulo: "CourtListener help"
+    url: https://www.courtlistener.com/help/
+    idioma: en
+    tipo: texto
+    autor: Free Law Project
+relacionadas: [caselaw-access-project, pacer]
+alternativas: [pacer]
