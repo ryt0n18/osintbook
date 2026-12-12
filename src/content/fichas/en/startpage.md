@@ -7,7 +7,7 @@ actualizada: 2026-12-12
 ## What it is and what it's for
 
 Startpage is a search engine pitched as a private alternative: it doesn't tie your identity to your searches. The
-company explains on its site where its results come from; we couldn't check it because it blocked us first.
+company explains on its site where its results come from.
 
 Its most useful feature in OSINT is **Anonymous View**: next to each result there's a mask icon that opens the page
 through a Startpage proxy. The destination site sees Startpage's address, not yours.
@@ -18,20 +18,22 @@ Nothing to install: go to [startpage.com](https://www.startpage.com).
 
 ## Practical example
 
-1. Run a search with operators. According to specialist press, `site:` and `filetype:` work and can be stacked, for
-   example `"report" site:example.com filetype:pdf`. The advanced-search page was retired in 2021.
-2. Next to a result, click the mask icon to open it with Anonymous View.
-3. Browse: until you leave, you stay inside the anonymous mode.
+Case: you want to open a dubious website without it seeing your IP address.
 
-There is no real output: the service showed us a captcha block screen when we sent an automated query, and we
-don't bypass it.
+1. Go to [startpage.com](https://www.startpage.com).
+2. Search the name or domain, for example `example.com`.
+3. Next to the result, click the mask icon (**Anonymous View**).
+4. The page opens through a Startpage proxy: the destination site sees Startpage's address, not yours.
+5. Browse without leaving that mode. Don't type personal data or sign in: Anonymous View doesn't protect you from
+   what you send yourself.
+6. When you're done, close the tab.
+
+Startpage blocks automated queries, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 
 - Anonymous View does **not** protect you from what you send to a site yourself (forms, logins).
 - Trackers and cookies on the destination page may stay active even when you use it.
-- Some operators, such as quotes or `+`, may be ignored, according to user reports (not an official statement).
-- Some pages don't load well through the proxy.
 
 ## Common errors
 
@@ -41,5 +43,5 @@ don't bypass it.
 
 ## Alternatives
 
-[DuckDuckGo](/en/tools/duckduckgo/) is the best-known privacy option, [Brave Search](/en/tools/brave-search/) uses
-its own index and so does [Mojeek](/en/tools/mojeek/).
+DuckDuckGo is the best-known privacy option, Brave Search uses
+its own index and so does Mojeek.

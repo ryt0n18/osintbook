@@ -22,22 +22,20 @@ need them to search.
 
 ## Practical example
 
-The official help documents this syntax:
+Case: you are reviewing which documents of `example.com` are indexed and want to jump to a specific site quickly.
 
-```text
-"annual report" filetype:pdf site:example.com
-intitle:contact inurl:team -site:example.org
-```
+1. Go to [duckduckgo.com](https://duckduckgo.com).
+2. Search `site:example.com filetype:pdf` (`filetype:` accepts pdf, doc(x), xls(x), ppt(x) and html).
+3. Exclude another domain with `-site:`: `"annual report" -site:example.org`.
+4. Search title and URL: `intitle:contact inurl:team site:example.com`.
+5. To go straight to the first result, start the query with `\`: `\example.com`.
+6. To search another site, use a bang, for example `!w osint` for Wikipedia (list at
+   [duckduckgo.com/bangs](https://duckduckgo.com/bangs)).
 
-- `site:` limits to a domain and `-site:` excludes it.
-- `filetype:` accepts pdf, doc(x), xls(x), ppt(x) and html.
-- `intitle:` and `inurl:` search the title and the address.
-- `-` and `+` lower or raise the weight of a word.
-- A `\` before the query opens the first result directly.
-- `!w` followed by a topic searches Wikipedia; thousands of bangs are listed at [duckduckgo.com/bangs](https://duckduckgo.com/bangs).
+DuckDuckGo warns that some of its syntax doesn't work perfectly, so if a query returns nothing, remove operators
+one at a time.
 
-We paste no output: the web version of DuckDuckGo returned a verification page to an automated query, and we don't
-bypass it.
+DuckDuckGo shows a verification page to automated queries, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 
@@ -54,5 +52,5 @@ bypass it.
 
 ## Alternatives
 
-For fuller operators try [Brave Search](/en/tools/brave-search/); to cross-check against another index,
-[Mojeek](/en/tools/mojeek/); for private search with different results, [Startpage](/en/tools/startpage/).
+For fuller operators try Brave Search; to cross-check against another index,
+Mojeek; for private search with different results, Startpage.

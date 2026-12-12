@@ -22,17 +22,21 @@ e inicia sesión. Crear una cuenta es cosa tuya.
 
 ## Ejemplo práctico
 
-1. Escribe en el cuadro la búsqueda, por ejemplo `"ejemplo.test" -ofertas` (frase exacta y una palabra excluida).
-2. Pulsa **Mostrar opciones**. El formulario ofrece:
+Caso: quieres enterarte si alguien menciona tu dominio `example.com` o tu proyecto.
+
+1. Entra en [google.com/alerts](https://www.google.com/alerts) con tu cuenta de Google.
+2. Escribe la búsqueda: `"example.com" -ofertas` (frase exacta y una palabra excluida).
+3. Pulsa **Mostrar opciones** y elige:
    - **Frecuencia**: según se publica, como máximo una vez al día o una vez a la semana.
-   - **Fuentes**: automático, noticias, blogs, web, vídeo, libros, debates y finanzas.
+   - **Fuentes**: automático, noticias, blogs, web, vídeo, libros, debates o finanzas.
    - **Idioma** y **región**.
    - **Cantidad** de resultados.
    - **Enviar a**: la cuenta que recibe los avisos.
-3. Pulsa **Crear alerta**.
+4. Pulsa **Crear alerta**.
+5. Repite con otra búsqueda, por ejemplo `site:example.org "ejemplo.test"`, para vigilar un sitio concreto.
+6. Al llegar el primer aviso, revisa si hay ruido y ajusta la frecuencia o las comillas.
 
-La ayuda oficial recoge los mismos pasos. No hay salida que mostrar: crear una alerta exige una cuenta, y no
-creamos cuentas para las pruebas.
+Crear una alerta exige iniciar sesión, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 
@@ -49,5 +53,5 @@ creamos cuentas para las pruebas.
 
 ## Alternativas
 
-Para consultar noticias a demanda, mira [Google News](/es/herramientas/google-news/). Si lo que quieres es ver
-cómo era una web antes, usa la [Wayback Machine](/es/herramientas/wayback-machine/).
+Para consultar noticias a demanda, mira Google News. Si lo que quieres es ver
+cómo era una web antes, usa la Wayback Machine.

@@ -22,17 +22,21 @@ in. Creating an account is up to you.
 
 ## Practical example
 
-1. Type the search in the box, for example `"example.test" -sale` (exact phrase plus an excluded word).
-2. Click **Show options**. The form offers:
+Case: you want to know when someone mentions your domain `example.com` or your project.
+
+1. Go to [google.com/alerts](https://www.google.com/alerts) signed in to your Google account.
+2. Type the search: `"example.com" -sale` (exact phrase plus an excluded word).
+3. Click **Show options** and choose:
    - **How often**: as-it-happens, at most once a day, or at most once a week.
-   - **Sources**: automatic, news, blogs, web, video, books, discussions and finance.
+   - **Sources**: automatic, news, blogs, web, video, books, discussions or finance.
    - **Language** and **region**.
    - **How many** results.
    - **Deliver to**: the account that receives the alerts.
-3. Click **Create Alert**.
+4. Click **Create Alert**.
+5. Repeat with another search, for example `site:example.org "example.test"`, to watch a specific site.
+6. When the first alert arrives, check for noise and adjust the frequency or the quotes.
 
-The official help describes the same steps. There is no output to show: creating an alert needs an account, and we
-don't create accounts for tests.
+Creating an alert requires signing in, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 
@@ -49,5 +53,5 @@ don't create accounts for tests.
 
 ## Alternatives
 
-To look at news on demand, see [Google News](/en/tools/google-news/). To see how a page used to look, use the
-[Wayback Machine](/en/tools/wayback-machine/).
+To look at news on demand, see Google News. To see how a page used to look, use the
+Wayback Machine.

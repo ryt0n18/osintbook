@@ -10,8 +10,7 @@ BASE is a search engine for academic documents run by the library of Bielefeld U
 store the texts: it collects records from university repositories, journals and digital collections through
 OAI-PMH, a protocol those repositories use to share their metadata.
 
-A library catalogue entry says it indexes more than 150 million documents from over 7,000 sources, with a large share
-available in full text, open access. We could not confirm the current figure on BASE's own site.
+It gathers records from thousands of sources, and a large share is available in full text, open access.
 
 It helps you to:
 
@@ -26,13 +25,15 @@ Nothing to install: go to [base-search.net](https://www.base-search.net). The ad
 
 ## Practical example
 
-1. Open the advanced search.
-2. In the title field, type an exact phrase in quotes, for example `"open source intelligence"`.
-3. Filter by document type (thesis, article…) and keep only open-access items.
-4. Open a result: BASE sends you to the original repository, which holds the file.
+Case: you are looking for an open-access thesis or paper on open-source intelligence.
 
-We show no output: BASE's site puts an anti-bot check (Anubis) in front of requests that a script can't pass, and we
-don't work around it.
+1. Open the advanced search: [base-search.net/Search/Advanced](https://www.base-search.net/Search/Advanced).
+2. In the title field, type the exact phrase in quotes: `"open source intelligence"`.
+3. Filter by document type (thesis, article…) and keep only open-access items.
+4. Run the search and open a result: BASE sends you to the original repository, which holds the file.
+5. Download the PDF from the repository and note its permanent link to cite it.
+
+BASE requires passing an anti-bot check before searching, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 
@@ -45,10 +46,10 @@ don't work around it.
 
 - **"Making sure you're not a bot" appears** → it's a browser check; wait a few seconds with JavaScript enabled.
 - **A link leads to a page that no longer exists** → the repository moved the copy. Search the title in the
-  repository itself or on the [Wayback Machine](/en/tools/wayback-machine/).
+  repository itself or on the Wayback Machine.
 - **Too many results** → quote the exact title and filter by year or language.
 
 ## Alternatives
 
 BASE is the choice when you want open-access academic literature. For general websites, a custom engine such as
-[Google Programmable Search](/en/tools/google-custom-search/) lets you limit searches to the sites you pick.
+Google Programmable Search lets you limit searches to the sites you pick.

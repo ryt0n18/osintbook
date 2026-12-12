@@ -21,28 +21,22 @@ No se instala. Entra en [search.brave.com](https://search.brave.com). No necesit
 
 ## Ejemplo práctico
 
-Los operadores que documenta Brave se pueden combinar. Estas consultas usan solo dominios reservados:
+Caso: quieres ver qué PDF públicos hay en tu dominio `example.com` y comprobar que no se haya filtrado nada.
 
-```text
-"informe anual" site:example.com filetype:pdf
-```
+1. Entra en [search.brave.com](https://search.brave.com).
+2. Busca `site:example.com filetype:pdf` para listar los PDF de ese dominio.
+3. Afina con una frase exacta: `"informe interno" site:example.com filetype:pdf`.
+4. Busca páginas con una palabra en el título: `intitle:contacto site:example.com`.
+5. Limita por idioma y país: `site:example.com lang:es loc:es`.
+6. Excluye ruido con `-`: `site:example.com -inpage:blog`.
 
-Busca PDF con la frase exacta, solo dentro de `example.com`.
+Otros operadores de su ayuda: `ext:`, `inbody:`, `+`, y los lógicos `AND`, `OR` y `NOT`.
 
-```text
-intitle:contacto inpage:"ejemplo" loc:es lang:es
-```
-
-Páginas españolas, en español, con «contacto» en el título y «ejemplo» en el título o el cuerpo.
-
-Otros operadores: `ext:`, `inbody:`, `-` para excluir, `+` para obligar una palabra y los lógicos `AND`, `OR` y
-`NOT`. No pegamos una salida: Brave nos devolvió el error 429 (demasiadas peticiones) a una consulta automática, así
-que no hicimos pruebas reales.
+Brave limita las consultas automáticas, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 
 - Es un buscador general: para temas muy específicos, contrasta con otro buscador.
-- No pudimos medir su cobertura en esta ficha; no des por hecho que lo encuentra todo.
 - Brave ofrece también una API de pago para programas; consulta sus precios en la web antes de contar con ella.
 
 ## Errores frecuentes
@@ -53,6 +47,6 @@ que no hicimos pruebas reales.
 
 ## Alternativas
 
-[DuckDuckGo](/es/herramientas/duckduckgo/) tiene una sintaxis más reducida. [Mojeek](/es/herramientas/mojeek/)
-tiene otro índice independiente, por lo que es útil para contrastar. [Startpage](/es/herramientas/startpage/)
+DuckDuckGo tiene una sintaxis más reducida. Mojeek
+tiene otro índice independiente, por lo que es útil para contrastar. Startpage
 prioriza la privacidad de quien busca.

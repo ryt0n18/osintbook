@@ -22,22 +22,20 @@ Para buscar con más precisión usa el formulario de búsqueda avanzada oficial
 
 ## Ejemplo práctico
 
-El formulario avanzado de Baidu tiene estos campos (los comprobamos en la página oficial):
+Caso: quieres saber qué se publica en China sobre tu propio dominio, `example.com`.
 
-- Palabras que deben aparecer **todas**, una **frase exacta**, **cualquiera** de varias palabras y palabras
-  **excluidas**.
-- Número de resultados por página: 10, 20 o 50.
-- Fecha: último día, semana, mes o año.
-- Idioma: chino simplificado o tradicional.
-- Formato: PDF, Word, Excel, PowerPoint o RTF.
-- Dónde buscar las palabras: en cualquier parte, solo en el título o solo en la URL.
-- Buscar dentro de un sitio concreto (por ejemplo, `example.com`).
+1. Abre [baidu.com/gaoji/advanced.html](https://www.baidu.com/gaoji/advanced.html), el formulario de búsqueda
+   avanzada oficial (está en chino).
+2. En el apartado de sitio, escribe `example.com`.
+3. Deja el idioma en «todos los idiomas» para ver también páginas que no estén en chino.
+4. Acota el tiempo a «último año» para ver solo lo reciente.
+5. Para ver solo documentos, elige un formato (PDF, Word, Excel, PowerPoint o RTF).
+6. Pulsa el botón de búsqueda y revisa los resultados.
 
-Un caso típico: quieres saber qué se publica en China sobre un dominio propio. Rellena el campo de sitio con
-`example.com`, deja el idioma en «todos» y ordena por el último año.
+Los campos del formulario permiten además exigir todas las palabras, una frase exacta, cualquiera de varias
+palabras o excluir palabras, y elegir 10, 20 o 50 resultados por página.
 
-No te enseñamos una salida: Baidu nos pidió un código de verificación al lanzar una consulta automática, así que
-no pudimos ejecutar búsquedas de prueba.
+Baidu bloquea las consultas automáticas, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 
@@ -51,9 +49,9 @@ no pudimos ejecutar búsquedas de prueba.
   Resuélvelo a mano desde el navegador o espera un rato antes de repetir.
 - **No encuentras nada en español o inglés** → busca el término en chino (nombre de la empresa, marca o dominio)
   y usa el traductor para el nombre.
-- **El resultado lleva a una web caída** → prueba la [Wayback Machine](/es/herramientas/wayback-machine/).
+- **El resultado lleva a una web caída** → prueba la Wayback Machine.
 
 ## Alternativas
 
 Baidu gana cuando el objetivo está en China. Para el resto de la web, un buscador de uso general como
-[DuckDuckGo](/es/herramientas/duckduckgo/) o [Brave Search](/es/herramientas/brave-search/) cubre más idiomas.
+DuckDuckGo o Brave Search cubre más idiomas.

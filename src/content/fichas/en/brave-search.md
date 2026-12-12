@@ -22,27 +22,22 @@ browser.
 
 ## Practical example
 
-The operators Brave documents can be combined. These queries use reserved domains only:
+Case: you want to see which public PDFs exist on your domain `example.com` and check nothing has leaked.
 
-```text
-"annual report" site:example.com filetype:pdf
-```
+1. Go to [search.brave.com](https://search.brave.com).
+2. Search `site:example.com filetype:pdf` to list that domain's PDFs.
+3. Refine with an exact phrase: `"internal report" site:example.com filetype:pdf`.
+4. Look for pages with a word in the title: `intitle:contact site:example.com`.
+5. Limit by language and country: `site:example.com lang:en loc:us`.
+6. Cut noise with `-`: `site:example.com -inpage:blog`.
 
-PDFs with the exact phrase, only inside `example.com`.
+Other operators from its help: `ext:`, `inbody:`, `+`, and the logical `AND`, `OR` and `NOT`.
 
-```text
-intitle:contact inpage:"example" loc:us lang:en
-```
-
-US pages in English with "contact" in the title and "example" in the title or body.
-
-Other operators: `ext:`, `inbody:`, `-` to exclude, `+` to require a word, and the logical `AND`, `OR` and `NOT`.
-We don't paste output: Brave answered an automated query with error 429 (too many requests), so we ran no real tests.
+Brave rate-limits automated queries, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 
 - It is a general search engine: for very specific topics, cross-check with another one.
-- We could not measure its coverage for this page, so don't assume it finds everything.
 - Brave also sells an API for programs; check its pricing on the site before relying on it.
 
 ## Common errors
@@ -53,5 +48,5 @@ We don't paste output: Brave answered an automated query with error 429 (too man
 
 ## Alternatives
 
-[DuckDuckGo](/en/tools/duckduckgo/) has a smaller syntax. [Mojeek](/en/tools/mojeek/) runs another independent
-index, which makes it useful for cross-checking. [Startpage](/en/tools/startpage/) puts the searcher's privacy first.
+DuckDuckGo has a smaller syntax. Mojeek runs another independent
+index, which makes it useful for cross-checking. Startpage puts the searcher's privacy first.

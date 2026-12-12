@@ -18,22 +18,19 @@ No se instala: entra en [mojeek.com](https://www.mojeek.com). No necesitas cuent
 
 ## Ejemplo práctico
 
-La documentación oficial describe estos operadores:
+Caso: contrastas lo que Google muestra de `example.com` con otro índice y buscas lo reciente.
 
-```text
-intitle:informe site:example.com
-inurl:contacto since:year
-allintitle:memoria anual
-```
+1. Entra en [mojeek.com](https://www.mojeek.com).
+2. Busca `site:example.com` para ver qué páginas del dominio tiene indexadas.
+3. Añade `since:year` para quedarte con lo modificado en el último año: `site:example.com since:year`.
+4. Busca en el título: `intitle:informe site:example.com`.
+5. Busca páginas que enlazan con ese texto: `inanchor:ejemplo`.
+6. Compara con el resultado de otro buscador y anota lo que solo aparece en uno.
 
-- `intitle:`, `intext:`, `inurl:` e `inanchor:` buscan en el título, el cuerpo, la URL y el texto de los enlaces
-  que apuntan a la página.
-- `allintitle:` y similares usan toda la consulta en ese campo.
-- `since:` y `before:` aceptan `YYYYMMDD`, `day`, `month` o `year` y filtran por última modificación.
-- `site:` limita a un sitio.
+`since:` y `before:` aceptan `YYYYMMDD`, `day`, `month` o `year`; `allintitle:` y similares aplican toda la consulta
+a ese campo.
 
-No mostramos salida: Mojeek respondió 403 («su red parece enviar consultas automáticas») a una consulta de
-prueba hecha con un programa.
+Mojeek bloquea las consultas automáticas, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 
@@ -49,6 +46,6 @@ prueba hecha con un programa.
 
 ## Alternativas
 
-[Brave Search](/es/herramientas/brave-search/) tiene otro índice propio y más operadores.
-[DuckDuckGo](/es/herramientas/duckduckgo/) mezcla fuentes. [Startpage](/es/herramientas/startpage/) se centra en
+Brave Search tiene otro índice propio y más operadores.
+DuckDuckGo mezcla fuentes. Startpage se centra en
 privacidad.

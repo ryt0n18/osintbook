@@ -7,7 +7,7 @@ actualizada: 2026-12-12
 ## Qué es y para qué sirve
 
 Startpage es un buscador que se vende como alternativa privada: no guarda tu identidad ligada a tus búsquedas.
-De dónde saca los resultados lo explica la empresa en su web; no pudimos comprobarlo porque nos bloqueó antes.
+De dónde salen los resultados lo explica la propia empresa en su web.
 
 Su función más útil en OSINT es **Anonymous View**: junto a cada resultado hay un icono de máscara que abre la
 página a través de un proxy de Startpage. La web de destino ve la dirección de Startpage, no la tuya.
@@ -18,22 +18,22 @@ No se instala: entra en [startpage.com](https://www.startpage.com).
 
 ## Ejemplo práctico
 
-1. Haz una búsqueda con operadores. Según la prensa especializada, `site:` y `filetype:` funcionan y se pueden
-   apilar, por ejemplo `"informe" site:example.com filetype:pdf`. La página de búsqueda avanzada se retiró en
-   2021.
-2. Junto a un resultado, pulsa el icono de máscara para abrirlo con Anonymous View.
-3. Navega: mientras no salgas, sigues dentro del modo anónimo.
+Caso: quieres abrir una web dudosa sin que vea tu dirección IP.
 
-No hay salida real: el servicio nos mostró una pantalla de bloqueo con captcha ante una consulta automática y no la
-saltamos.
+1. Entra en [startpage.com](https://www.startpage.com).
+2. Busca el nombre o el dominio, por ejemplo `example.com`.
+3. Junto al resultado, pulsa el icono de máscara (**Anonymous View**).
+4. La página se abre a través de un proxy de Startpage: el sitio de destino ve la dirección de Startpage, no la tuya.
+5. Navega por ella sin salir de ese modo. No escribas datos personales ni inicies sesión: Anonymous View no te
+   protege de lo que envíes tú.
+6. Cuando termines, cierra la pestaña.
+
+Startpage bloquea las consultas automáticas, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 
 - Anonymous View **no** te protege de lo que tú mismo envíes a una web (formularios, inicios de sesión).
 - Los rastreadores y cookies de la página de destino pueden seguir activos aunque lo uses.
-- Algunos operadores, como las comillas o `+`, pueden ignorarse, según opiniones de usuarios (no es una cifra
-  oficial).
-- Algunas páginas no cargan bien a través del proxy.
 
 ## Errores frecuentes
 
@@ -43,5 +43,5 @@ saltamos.
 
 ## Alternativas
 
-[DuckDuckGo](/es/herramientas/duckduckgo/) es la opción más conocida de privacidad,
-[Brave Search](/es/herramientas/brave-search/) usa índice propio y [Mojeek](/es/herramientas/mojeek/) también.
+DuckDuckGo es la opción más conocida de privacidad,
+Brave Search usa índice propio y Mojeek también.

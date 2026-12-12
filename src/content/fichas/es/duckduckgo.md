@@ -22,22 +22,21 @@ extensiones, pero no hacen falta para buscar.
 
 ## Ejemplo práctico
 
-La ayuda oficial documenta esta sintaxis:
+Caso: vas a revisar qué documentos de `example.com` están indexados y quieres abrir una web concreta rápido.
 
-```text
-"informe anual" filetype:pdf site:example.com
-intitle:contacto inurl:equipo -site:example.org
-```
+1. Entra en [duckduckgo.com](https://duckduckgo.com).
+2. Busca `site:example.com filetype:pdf` (`filetype:` acepta pdf, doc(x), xls(x), ppt(x) y html).
+3. Excluye otro dominio con `-site:`: `"informe anual" -site:example.org`.
+4. Busca en título y en URL: `intitle:contacto inurl:equipo site:example.com`.
+5. Para ir directo al primer resultado, empieza la búsqueda con `\`: `\example.com`.
+6. Para buscar en otra web, usa un bang, por ejemplo `!w osint` para Wikipedia (lista en
+   [duckduckgo.com/bangs](https://duckduckgo.com/bangs)).
 
-- `site:` limita a un dominio y `-site:` lo excluye.
-- `filetype:` acepta pdf, doc(x), xls(x), ppt(x) y html.
-- `intitle:` y `inurl:` buscan en el título y en la dirección.
-- `-` y `+` restan o suman peso a una palabra.
-- `\` delante de la búsqueda abre directamente el primer resultado.
-- `!w` seguido de un tema busca en Wikipedia; hay miles de bangs en [duckduckgo.com/bangs](https://duckduckgo.com/bangs).
+DuckDuckGo avisa de que parte de su sintaxis no funciona al cien por cien, así que si una consulta no da nada,
+quita operadores de uno en uno.
 
-No pegamos salida: la versión web de DuckDuckGo devolvió una página de comprobación a una consulta automática, y
-no la saltamos.
+DuckDuckGo muestra una comprobación a las consultas automáticas, así que aquí no se muestra una salida; estos son
+los pasos.
 
 ## Requisitos y limitaciones
 
@@ -54,6 +53,6 @@ no la saltamos.
 
 ## Alternativas
 
-Para operadores más completos prueba [Brave Search](/es/herramientas/brave-search/); para contrastar con otro
-índice, [Mojeek](/es/herramientas/mojeek/); para buscar con privacidad con otros resultados,
-[Startpage](/es/herramientas/startpage/).
+Para operadores más completos prueba Brave Search; para contrastar con otro
+índice, Mojeek; para buscar con privacidad con otros resultados,
+Startpage.

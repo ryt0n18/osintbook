@@ -22,25 +22,21 @@ No se instala. Entra en [news.google.com](https://news.google.com); no necesitas
 
 ## Ejemplo práctico
 
-En el cuadro de búsqueda funcionan estos operadores, que recogen guías de terceros y la ayuda general de Google:
+Caso: quieres saber cuándo salió por primera vez una noticia sobre `example.com` y cómo la contaron los medios.
 
-```text
-"example.com" when:7d
-intitle:ejemplo site:example.org
-```
-
-- `when:7d` limita a los últimos 7 días (`1h`, `1d`… según la guía de terceros que consultamos).
-- `site:` limita a un medio.
-- No dejes espacio tras los dos puntos.
-
-Probamos el canal RSS **no oficial** de búsqueda, que devuelve las mismas noticias en XML:
+1. Entra en [news.google.com](https://news.google.com) (no hace falta cuenta).
+2. Busca `"example.com" when:7d` para limitar a la última semana. No dejes espacio tras los dos puntos.
+3. Afina por medio con `site:`: `"example.com" site:example.org`.
+4. Abre cada noticia y anota la fecha y el medio original; el enlace de Google no es la fuente.
+5. Ordena tus notas por fecha: la más antigua te dice quién publicó primero.
+6. Si necesitas repetirlo a menudo, el canal RSS de búsqueda devuelve las mismas noticias en XML. Google no lo
+   documenta y puede dejar de funcionar:
 
 ```bash
 curl -sL "https://news.google.com/rss/search?q=example.com+when:7d&hl=es&gl=ES&ceid=ES:es"
 ```
 
-Respondió 200 y devolvió una lista de resultados con título, enlace y fecha (unos 30 en la prueba). Es una
-dirección que Google no documenta, así que puede dejar de funcionar.
+Ese comando respondió 200 y devolvió una lista de resultados con título, enlace y fecha.
 
 ## Requisitos y limitaciones
 
@@ -57,5 +53,5 @@ dirección que Google no documenta, así que puede dejar de funcionar.
 
 ## Alternativas
 
-Si quieres que te avisen en vez de consultar, usa [Google Alerts](/es/herramientas/google-alerts/). Para ver una
-noticia que se borró, la [Wayback Machine](/es/herramientas/wayback-machine/).
+Si quieres que te avisen en vez de consultar, usa Google Alerts. Para ver una
+noticia que se borró, la Wayback Machine.

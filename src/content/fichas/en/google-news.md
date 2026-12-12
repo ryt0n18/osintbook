@@ -22,25 +22,21 @@ Nothing to install. Go to [news.google.com](https://news.google.com); no account
 
 ## Practical example
 
-These operators work in the search box, as third-party guides and Google's general help describe:
+Case: you want to know when a story about `example.com` first appeared and how outlets covered it.
 
-```text
-"example.com" when:7d
-intitle:example site:example.org
-```
-
-- `when:7d` limits to the last 7 days (`1h`, `1d`… per the third-party guide we read).
-- `site:` limits to one outlet.
-- Don't leave a space after the colon.
-
-We tried the **unofficial** search RSS feed, which returns the same stories as XML:
+1. Go to [news.google.com](https://news.google.com) (no account needed).
+2. Search `"example.com" when:7d` to limit to the last week. Leave no space after the colon.
+3. Narrow by outlet with `site:`: `"example.com" site:example.org`.
+4. Open each story and note the date and original outlet; Google's link is not the source.
+5. Sort your notes by date: the oldest tells you who published first.
+6. If you need to repeat this often, the search RSS feed returns the same stories as XML. Google doesn't document
+   it and it may stop working:
 
 ```bash
 curl -sL "https://news.google.com/rss/search?q=example.com+when:7d&hl=en-US&gl=US&ceid=US:en"
 ```
 
-It answered 200 and returned a list of results with title, link and date (about 30 in our test). Google doesn't
-document this address, so it may stop working.
+That command answered 200 and returned a list of results with title, link and date.
 
 ## Requirements and limitations
 
@@ -57,5 +53,5 @@ document this address, so it may stop working.
 
 ## Alternatives
 
-If you'd rather be notified than check, use [Google Alerts](/en/tools/google-alerts/). To see a story that was
-deleted, the [Wayback Machine](/en/tools/wayback-machine/).
+If you'd rather be notified than check, use Google Alerts. To see a story that was
+deleted, the Wayback Machine.

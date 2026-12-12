@@ -18,22 +18,19 @@ Nothing to install: go to [mojeek.com](https://www.mojeek.com). No account neede
 
 ## Practical example
 
-The official documentation describes these operators:
+Case: you cross-check what Google shows for `example.com` against another index and look for recent content.
 
-```text
-intitle:report site:example.com
-inurl:contact since:year
-allintitle:annual report
-```
+1. Go to [mojeek.com](https://www.mojeek.com).
+2. Search `site:example.com` to see which pages of the domain it has indexed.
+3. Add `since:year` to keep what changed in the past year: `site:example.com since:year`.
+4. Search the title: `intitle:report site:example.com`.
+5. Find pages linked with certain anchor text: `inanchor:example`.
+6. Compare with another engine's results and note what appears in only one.
 
-- `intitle:`, `intext:`, `inurl:` and `inanchor:` search the title, body, URL and the anchor text of links pointing to
-  the page.
-- `allintitle:` and similar apply the whole query to that field.
-- `since:` and `before:` take `YYYYMMDD`, `day`, `month` or `year` and filter by last modification.
-- `site:` limits to one site.
+`since:` and `before:` take `YYYYMMDD`, `day`, `month` or `year`; `allintitle:` and similar apply the whole query to
+that field.
 
-We show no output: Mojeek answered 403 ("your network appears to be sending automated queries") to a test query sent
-by a program.
+Mojeek blocks automated queries, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 
@@ -49,5 +46,5 @@ by a program.
 
 ## Alternatives
 
-[Brave Search](/en/tools/brave-search/) has another own index and more operators. [DuckDuckGo](/en/tools/duckduckgo/)
-mixes sources. [Startpage](/en/tools/startpage/) focuses on privacy.
+Brave Search has another own index and more operators. DuckDuckGo
+mixes sources. Startpage focuses on privacy.

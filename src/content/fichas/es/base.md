@@ -10,8 +10,7 @@ BASE es un buscador de documentos académicos que mantiene la Biblioteca de la U
 (Alemania). No guarda los textos: recoge las fichas de repositorios universitarios, revistas y colecciones
 digitales mediante OAI-PMH, un protocolo que permiten estos repositorios para compartir sus metadatos.
 
-Según una ficha bibliotecaria, indexa más de 150 millones de documentos de más de 7 000 fuentes, y una parte
-importante tiene el texto completo en abierto. No hemos podido confirmar la cifra actual en la web de BASE.
+Recoge registros de miles de fuentes y una parte importante tiene el texto completo en abierto.
 
 Te sirve para:
 
@@ -26,13 +25,16 @@ Nada que instalar: entra en [base-search.net](https://www.base-search.net). La b
 
 ## Ejemplo práctico
 
-1. Abre la búsqueda avanzada.
-2. Escribe en el campo de título una frase exacta entre comillas, por ejemplo `"open source intelligence"`.
-3. Filtra por tipo de documento (tesis, artículo…) y marca que solo muestre acceso abierto.
-4. Abre un resultado: BASE te lleva al repositorio original, que es quien tiene el archivo.
+Caso: buscas una tesis o un artículo en abierto sobre inteligencia de fuentes abiertas.
 
-No mostramos una salida: la web de BASE exige superar una comprobación anti-robots (Anubis) que un programa no
-supera, y no la saltamos.
+1. Abre la búsqueda avanzada: [base-search.net/Search/Advanced](https://www.base-search.net/Search/Advanced).
+2. En el campo de título, escribe la frase exacta entre comillas: `"open source intelligence"`.
+3. Filtra por tipo de documento (tesis, artículo…) y marca que solo muestre acceso abierto.
+4. Lanza la búsqueda y abre un resultado: BASE te lleva al repositorio original, que es quien tiene el archivo.
+5. Descarga el PDF desde el repositorio y anota su enlace permanente para citarlo.
+
+BASE pide superar una comprobación anti-robots antes de buscar, así que aquí no se muestra una salida; estos son
+los pasos.
 
 ## Requisitos y limitaciones
 
@@ -46,11 +48,11 @@ supera, y no la saltamos.
 - **Sale «Making sure you're not a bot»** → es una comprobación del navegador; espera unos segundos con
   JavaScript activado.
 - **Un enlace lleva a una página que no existe** → la copia del repositorio se movió. Busca el título en el
-  propio repositorio o en la [Wayback Machine](/es/herramientas/wayback-machine/).
+  propio repositorio o en la Wayback Machine.
 - **Demasiados resultados** → entre comillas el título exacto y filtra por año o idioma.
 
 ## Alternativas
 
 BASE es la opción cuando buscas literatura académica en abierto. Para webs generales, un buscador a medida como
-[Google Programmable Search](/es/herramientas/google-custom-search/) te deja limitar la búsqueda a las webs que tú
+Google Programmable Search te deja limitar la búsqueda a las webs que tú
 elijas.

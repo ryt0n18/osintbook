@@ -22,21 +22,20 @@ For more precise searches, use the official advanced-search form
 
 ## Practical example
 
-Baidu's advanced form has these fields (we checked them on the official page):
+Case: you want to know what is published in China about your own domain, `example.com`.
 
-- Words that must **all** appear, an **exact phrase**, **any** of several words, and **excluded** words.
-- Results per page: 10, 20 or 50.
-- Date: past day, week, month or year.
-- Language: simplified or traditional Chinese.
-- File format: PDF, Word, Excel, PowerPoint or RTF.
-- Where the words must appear: anywhere, title only, or URL only.
-- Search inside one site (for example `example.com`).
+1. Open [baidu.com/gaoji/advanced.html](https://www.baidu.com/gaoji/advanced.html), the official advanced-search
+   form (it is in Chinese).
+2. In the site section, type `example.com`.
+3. Leave the language on "all languages" so you also see pages that aren't in Chinese.
+4. Set the time to "past year" to see only recent items.
+5. To see only documents, pick a format (PDF, Word, Excel, PowerPoint or RTF).
+6. Click search and review the results.
 
-A typical case: you want to see what is published in China about your own domain. Put `example.com` in the site
-field, leave the language on "all" and set the period to the past year.
+The form's fields also let you require all words, an exact phrase, any of several words, or exclude words, and
+choose 10, 20 or 50 results per page.
 
-We show no output: Baidu asked for a verification code when we sent an automated query, so we could not run test
-searches.
+Baidu blocks automated queries, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 
@@ -50,9 +49,9 @@ searches.
   a browser or wait before retrying.
 - **Nothing found in English or Spanish** → search the term in Chinese (company name, brand or domain) and use a
   translator for the name.
-- **A result leads to a dead site** → try the [Wayback Machine](/en/tools/wayback-machine/).
+- **A result leads to a dead site** → try the Wayback Machine.
 
 ## Alternatives
 
 Baidu wins when your target is in China. For the rest of the web, a general-purpose engine such as
-[DuckDuckGo](/en/tools/duckduckgo/) or [Brave Search](/en/tools/brave-search/) covers more languages.
+DuckDuckGo or Brave Search covers more languages.

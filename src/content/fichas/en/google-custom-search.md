@@ -21,11 +21,17 @@ you get a search page and a code to embed it in a website.
 
 ## Practical example
 
-1. Create a new engine and add `example.com` and `example.org` as sites.
-2. Name it and create it.
-3. Open its public page and search a term: only results from those two domains appear.
+Case: you want a search engine that only queries two reference sites, `example.com` and `example.org`.
 
-There is no real output: creating one needs an account and we don't open accounts for tests.
+1. Go to [programmablesearchengine.google.com](https://programmablesearchengine.google.com) signed in to your
+   Google account.
+2. Click **Add** to create a search engine.
+3. Under "Sites to search", add `example.com` and `example.org`.
+4. Name it and click **Create**.
+5. Open the engine's public page and try a search: only results from those two domains appear.
+6. If you want to use it on a website, copy the embed code the control panel gives you.
+
+Creating an engine requires signing in, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 
@@ -33,18 +39,16 @@ There is no real output: creating one needs an account and we don't open account
 - **Mind the calendar**: the Custom Search JSON API, the one programs use, is closed to new customers, and existing
   ones have until **1 January 2027** to migrate. Its free tier was 100 queries a day. Google states this in its
   documentation.
-- According to third-party sources, since January 2026 new engines only allow a list of sites (up to 50 domains),
-  not the whole web. Check the documentation before depending on it.
 - Results are not identical to google.com.
 
 ## Common errors
 
-- **There's no "search the entire web" option** → new engines no longer offer it; use a list of sites.
+- **There's no "search the entire web" option** → create the engine with a list of sites; whole-web search depends on what Google offers in its control panel.
 - **The API returns 403 on a new account** → the API is closed to new customers.
 - **A site's results are missing** → Google may not index it well; try `site:` on Google itself.
 
 ## Alternatives
 
 If searching by hand across a few sites is enough, a general engine with a `site:` operator such as
-[Brave Search](/en/tools/brave-search/) does the same without an account. For academic literature, see
-[BASE](/en/tools/base/).
+Brave Search does the same without an account. For academic literature, see
+BASE.

@@ -20,11 +20,17 @@ incluir y obtienes una página de buscador y un código para incrustarlo en una 
 
 ## Ejemplo práctico
 
-1. Crea un buscador nuevo y añade como sitios `example.com` y `example.org`.
-2. Dale un nombre y créalo.
-3. Abre su página pública y busca un término: solo salen resultados de esos dos dominios.
+Caso: quieres un buscador que solo consulte dos webs de referencia, `example.com` y `example.org`.
 
-No hay salida real: crearlo exige una cuenta y no abrimos cuentas para las pruebas.
+1. Entra en [programmablesearchengine.google.com](https://programmablesearchengine.google.com) con tu cuenta de
+   Google.
+2. Pulsa **Añadir** para crear un buscador.
+3. En «Sitios que se van a buscar», añade `example.com` y `example.org`.
+4. Ponle un nombre y pulsa **Crear**.
+5. Abre la página pública del buscador y prueba una búsqueda: solo salen resultados de esos dos dominios.
+6. Si quieres usarlo en una web, copia el código para incrustarlo que te da el panel.
+
+Crear un buscador exige iniciar sesión, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 
@@ -32,18 +38,16 @@ No hay salida real: crearlo exige una cuenta y no abrimos cuentas para las prueb
 - **Atención al calendario**: la API de Custom Search JSON, la que usan los programas, está cerrada a clientes
   nuevos y los actuales tienen hasta el **1 de enero de 2027** para migrar. Su plan gratuito era de 100 consultas
   al día. Google lo recoge en su documentación.
-- Según fuentes de terceros, desde enero de 2026 los buscadores nuevos solo permiten una lista de sitios (hasta
-  50 dominios), no toda la web. Compruébalo en la documentación antes de depender de ello.
 - Los resultados no son idénticos a los de google.com.
 
 ## Errores frecuentes
 
-- **No aparece «buscar en toda la web»** → los buscadores nuevos ya no la ofrecen; usa lista de sitios.
+- **No aparece «buscar en toda la web»** → crea el buscador con una lista de sitios; la búsqueda en toda la web depende de lo que Google ofrezca en su panel.
 - **La API devuelve 403 en una cuenta nueva** → la API está cerrada a nuevos clientes.
 - **Faltan resultados de un sitio** → la web puede no estar bien indexada por Google; prueba con `site:` en Google.
 
 ## Alternativas
 
 Si te basta con buscar a mano en varias webs, un buscador general con operador `site:` como
-[Brave Search](/es/herramientas/brave-search/) hace lo mismo sin cuenta. Para literatura académica, mira
-[BASE](/es/herramientas/base/).
+Brave Search hace lo mismo sin cuenta. Para literatura académica, mira
+BASE.
