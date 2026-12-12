@@ -1,0 +1,33 @@
+nombre: GrayhatWarfare Public Buckets
+web: https://buckets.grayhatwarfare.com/
+categorias: [filtraciones-brechas, ip-infraestructura]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Blocking public access to your Amazon S3 storage"
+    url: https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html
+    idioma: en
+    tipo: texto
+    autor: Amazon Web Services
+  - titulo: "Security best practices for Amazon S3"
+    url: https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html
+    idioma: en
+    tipo: texto
+    autor: Amazon Web Services
+  - titulo: "Remediate anonymous read access to blob data"
+    url: https://learn.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent
+    idioma: en
+    tipo: texto
+    autor: Microsoft
+relacionadas: [cloud-enum]
+alternativas: [cloud-enum]

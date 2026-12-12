@@ -89,3 +89,9 @@
 ^https://blockscan\.com/?$
 ^https://whois\.domaintools\.com/?$
 ^https://www\.stationx\.net/how-to-use-maltego/?$
+
+# infosniper.net: responde 403 a clientes automáticos (curl). Con un user-agent de navegador responde 200 (2026-12-12).
+^https://www\.infosniper\.net/.*$
+
+# cirt.net: responde 403 a algunos clientes automáticos y 200 con un user-agent de navegador (2026-12-12).
+^https://cirt\.net/.*$

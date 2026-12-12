@@ -1,0 +1,32 @@
+nombre: CloudFail
+repo: https://github.com/m0rtem/CloudFail
+categorias: [ip-infraestructura, dominios-dns]
+plataformas: [cli, linux]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: avanzado
+riesgo: medio
+ambito: global
+estado: sin-mantener
+ultima_version: "1.0.5"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["sudo apt-get install python3-pip", "pip3 install -r requirements.txt"]
+    fuente: https://github.com/m0rtem/CloudFail#install-on-kalidebian
+descargas: []
+tutoriales:
+  - titulo: "Protect your origin server"
+    url: https://developers.cloudflare.com/fundamentals/basic-tasks/protect-your-origin-server/
+    idioma: en
+    tipo: texto
+    autor: Cloudflare
+  - titulo: "Bypassing Cloudflare WAF with origin server IP"
+    url: https://blog.detectify.com/2019/07/31/bypassing-cloudflare-waf-with-the-origin-server-ip-address/
+    idioma: en
+    tipo: texto
+    autor: Detectify
+relacionadas: [shodan, subfinder]
+alternativas: [censys]

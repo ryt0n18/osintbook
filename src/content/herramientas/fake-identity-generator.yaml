@@ -1,0 +1,28 @@
+nombre: Fake Identity Generator
+web: https://backgroundchecks.org/justdeleteme/fake-identity-generator/
+categorias: [navegacion-opsec, utilidades]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "How our test data generator makes fake data look real"
+    url: https://www.freecodecamp.org/news/how-our-test-data-generator-makes-fake-data-look-real-ace01c5bde4a/
+    idioma: en
+    tipo: texto
+    autor: Tom Winter (freeCodeCamp)
+  - titulo: "Faker documentation"
+    url: https://faker.readthedocs.io/en/master/
+    idioma: en
+    tipo: texto
+    autor: Faker project
+relacionadas: [have-i-been-pwned]
+alternativas: []
