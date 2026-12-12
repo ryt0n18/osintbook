@@ -5,7 +5,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { getCollection } from "astro:content";
 
-const OBJETIVO = 200;
+const OBJETIVO = 400;
 const RUTA_CSV = "docs/investigacion/osint-framework.csv";
 
 /** CSV sencillo con comillas dobles (el de la criba de OSINT Framework). */
@@ -124,6 +124,8 @@ export async function GET() {
       cuenta: herramientas.filter((h) => h.data.requiere.includes("cuenta")).length,
       api: herramientas.filter((h) => h.data.requiere.includes("api")).length,
     },
+    // Ritmo: fichas por fecha de comprobación (en la práctica, el día en que se hicieron o revisaron).
+    porDia: contar(herramientas.map((h) => h.data.comprobada.toISOString().slice(0, 10))).sort((a, b) => a[0].localeCompare(b[0])),
     tutoriales: herramientas.reduce((n, h) => n + h.data.tutoriales.length, 0),
     calidad: {
       sinTutoriales: nombres(herramientas.filter((h) => h.data.tutoriales.length === 0)),
