@@ -1,0 +1,28 @@
+nombre: DuckDuckGo
+web: https://duckduckgo.com
+categorias: [buscadores, navegacion-opsec]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "How to use advanced syntax on DuckDuckGo Search"
+    url: https://duckduckgo.com/duckduckgo-help-pages/results/syntax/
+    idioma: en
+    tipo: texto
+    autor: DuckDuckGo
+  - titulo: "!Bang shortcuts"
+    url: https://duckduckgo.com/bangs
+    idioma: en
+    tipo: texto
+    autor: DuckDuckGo
+relacionadas: [brave-search, mojeek, startpage]
+alternativas: [brave-search, mojeek, startpage]

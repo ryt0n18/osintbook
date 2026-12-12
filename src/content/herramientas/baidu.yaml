@@ -1,0 +1,28 @@
+nombre: Baidu
+web: https://www.baidu.com
+categorias: [buscadores]
+plataformas: [web, android, ios]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Baidu advanced search (formulario oficial)"
+    url: https://www.baidu.com/gaoji/advanced.html
+    idioma: en
+    tipo: texto
+    autor: Baidu
+  - titulo: "Search Engines: search operators in Google and Baidu"
+    url: https://libguides.nyit.edu/marketing/searchengines
+    idioma: en
+    tipo: texto
+    autor: NYIT Library
+relacionadas: [duckduckgo, brave-search]
+alternativas: [duckduckgo, brave-search]
