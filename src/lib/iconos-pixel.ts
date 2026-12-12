@@ -63,3 +63,68 @@ for (const [nombre, filas] of Object.entries(ICONOS)) {
     throw new Error(`src/lib/iconos-pixel.ts: el icono «${nombre}» no es un mapa de 8×8 con «X» y «.»`);
   }
 }
+
+// ---------- Iconos de los apartados de una ficha (CLAUDE.md §5.2, en el mismo orden) ----------
+// Se pintan en los títulos del texto de la ficha con CSS (máscara), así que van como URL de datos SVG.
+export const ICONOS_APARTADO: readonly MapaDeBits[] = [
+  // 1. Qué es y para qué sirve: «i» en un círculo
+  ["..XXXX..", ".X....X.", "X..XX..X", "X......X", "X..XX..X", "X..XX..X", ".X....X.", "..XXXX.."],
+  // 2. Instalación: flecha de descarga
+  ["...XX...", "...XX...", "...XX...", "XXXXXXXX", ".XXXXXX.", "..XXXX..", "...XX...", "XXXXXXXX"],
+  // 3. Ejemplo práctico: terminal
+  ["XXXXXXXX", "X......X", "X.X....X", "X..X...X", "X.X....X", "X...XX.X", "X......X", "XXXXXXXX"],
+  // 4. Requisitos y limitaciones: lista con casillas
+  ["XX.XXXXX", "XX......", "........", "XX.XXXXX", "XX......", "........", "XX.XXXXX", "XX......"],
+  // 5. Errores frecuentes: triángulo de aviso
+  ["...XX...", "..X..X..", "..X..X..", ".X.XX.X.", ".X.XX.X.", "X......X", "X..XX..X", "XXXXXXXX"],
+  // 6. Alternativas: flechas en dos sentidos
+  ["..X.....", ".XX.....", "XXXXXXXX", ".XX.....", ".....XX.", "XXXXXXXX", ".....XX.", ".....X.."],
+];
+
+/** Trazado SVG de cualquier mapa de bits cuadrado (filas de «X» y «.»). */
+export function trazadoMapa(filas: readonly string[]): string {
+  const tramos: string[] = [];
+  filas.forEach((fila, y) => {
+    for (const encendido of fila.matchAll(/X+/g)) {
+      tramos.push(`M${encendido.index} ${y}h${encendido[0].length}v1h-${encendido[0].length}z`);
+    }
+  });
+  return tramos.join("");
+}
+
+/** URL de datos de un mapa de bits, para usarla como máscara en CSS (el color lo pone `background`). */
+export function urlDatosMapa(filas: readonly string[]): string {
+  const lado = filas.length;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${lado} ${lado}" shape-rendering="crispEdges"><path d="${trazadoMapa(filas)}"/></svg>`;
+  return `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
+}
+
+// ---------- Sello de cada herramienta ----------
+// No usamos logos ajenos (son marcas y romperían la estética): cada herramienta tiene un sello pixel 8×8,
+// simétrico como un identicono, que sale de su slug. Siempre el mismo para la misma herramienta.
+
+/** FNV-1a de 32 bits. */
+function hash32(texto: string, semilla = 0x811c9dc5): number {
+  let h = semilla >>> 0;
+  for (let i = 0; i < texto.length; i++) {
+    h ^= texto.charCodeAt(i);
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return h;
+}
+
+/** Mapa de bits 8×8 del sello: 4 columnas sacadas del hash y reflejadas, con un mínimo de relleno. */
+export function mapaSello(slug: string): MapaDeBits {
+  for (let intento = 0; ; intento++) {
+    const bits = [hash32(slug, 0x811c9dc5 + intento), hash32(`${slug}#`, 0x01000193 + intento)];
+    const filas = Array.from({ length: 8 }, (_, y) => {
+      const mitad = Array.from({ length: 4 }, (_, x) => {
+        const n = y * 4 + x;
+        return ((bits[y < 4 ? 0 : 1]! >>> (n & 31)) & 1) ? "X" : ".";
+      }).join("");
+      return mitad + [...mitad].reverse().join("");
+    });
+    const encendidos = filas.join("").split("X").length - 1;
+    if ((encendidos >= 20 && encendidos <= 44) || intento > 20) return filas as unknown as MapaDeBits;
+  }
+}
