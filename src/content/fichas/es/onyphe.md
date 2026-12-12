@@ -44,8 +44,7 @@ servicio de acceso remoto visible desde internet:
 4. Para cada resultado, mira los puertos, la fecha de la última observación y las etiquetas de vulnerabilidad.
 5. Anota la fecha: el índice es una foto del pasado, no del estado actual de la máquina.
 
-No hemos podido ejecutar estas consultas porque requieren cuenta, así que aquí no se muestra una salida; estos son
-los pasos.
+Estas consultas requieren cuenta, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 

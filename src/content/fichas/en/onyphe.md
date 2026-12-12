@@ -44,7 +44,7 @@ visible from the internet:
 4. For each result, check the ports, the date of the last observation and the vulnerability tags.
 5. Note the date: the index is a snapshot of the past, not the current state of the machine.
 
-We could not run these queries because they need an account, so no output is shown here; these are the steps.
+These queries need an account, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 

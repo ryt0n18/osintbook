@@ -43,8 +43,7 @@ Te llega una foto de un edificio y quieres confirmar en qué ciudad se tomó y s
 5. Si necesitas que la foto encaje con una hora concreta, la herramienta de sombras de la versión Pro ayuda a
    comprobarlo.
 
-No hemos podido ejecutar esta prueba en el equipo de la guía: la aplicación es visual, así que aquí no se muestra
-una salida; estos son los pasos.
+La aplicación es visual, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 

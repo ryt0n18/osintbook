@@ -34,8 +34,7 @@ is on:
 4. If the area has several dates, use the "See more dates" option to compare the facade with older imagery.
 5. Note the date of each panorama: not all of them are recent.
 
-We could not run this test here, because search and Street View are visual and depend on the location, so no output is
-shown; these are the steps.
+Search and Street View are visual and depend on your location, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 

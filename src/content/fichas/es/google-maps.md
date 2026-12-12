@@ -36,8 +36,7 @@ está:
 4. Si la zona tiene varias fechas, usa la opción «Ver más fechas» para comparar la fachada con imágenes antiguas.
 5. Anota la fecha de cada panorámica: no todas son recientes.
 
-No hemos podido ejecutar esta prueba aquí, porque la búsqueda y Street View son visuales y dependen de la ubicación;
-por eso no se muestra una salida y estos son solo los pasos.
+La búsqueda y Street View son visuales y dependen de la ubicación, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 

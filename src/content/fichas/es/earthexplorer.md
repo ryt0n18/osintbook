@@ -36,8 +36,7 @@ Quieres ver cómo cambió una zona entre dos fechas, por ejemplo una carretera n
 4. Inicia sesión para descargar. Si no tienes cuenta, regístrate con tus propios datos; el registro es gratuito.
 5. Abre las dos escenas en un visor de imágenes o en un SIG y compara la misma zona.
 
-No hemos podido ejecutar la búsqueda con una cuenta, porque la descarga exige registro; por eso no se muestra una
-salida y estos son solo los pasos.
+La descarga exige una cuenta del USGS, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 

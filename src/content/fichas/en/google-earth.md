@@ -41,7 +41,7 @@ the same as two years ago:
    vegetation.
 5. If you need to match the photo to a specific time of day, the shadow tool in the Pro version helps you check it.
 
-We did not run this on the test machine: the app is visual, so no output is shown; these are the steps.
+The app is visual, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 

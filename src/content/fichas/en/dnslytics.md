@@ -36,12 +36,11 @@ its IP:
 4. For each domain of interest, check its hosting history and WHOIS, and note the dates.
 5. Save the search with its date: results change over time.
 
-We could not view live results without a paid plan, so no output is shown here; these are the steps.
+The service only shows full results on a paid plan, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 
-- We could not confirm what is available without an account or what each plan costs. The website shows monthly and
-  yearly plans.
+- The website lists monthly and yearly plans; check what each one includes before relying on the service.
 - An IP shared by many domains does not mean they are related. That is typical of shared hosting.
 - The data can be incomplete or out of date.
 - Use the results as leads and verify them with other sources, such as the WHOIS record itself.

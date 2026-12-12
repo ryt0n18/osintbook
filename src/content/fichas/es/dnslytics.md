@@ -36,12 +36,11 @@ su IP:
 4. Para cada dominio sospechoso, consulta su historial de alojamiento y su WHOIS, y anota las fechas.
 5. Guarda la búsqueda con la fecha: los resultados cambian con el tiempo.
 
-No hemos podido ver resultados reales sin cuenta de pago, así que aquí no se muestra una salida; estos son los pasos.
+El servicio solo muestra resultados completos con un plan de pago, así que aquí no se muestra una salida; estos son los pasos.
 
 ## Requisitos y limitaciones
 
-- No hemos podido confirmar qué se puede hacer sin cuenta ni cuánto cuesta cada plan. La web muestra planes
-  mensuales y anuales.
+- La web muestra planes mensuales y anuales; consulta en ella qué incluye cada uno antes de contar con el servicio.
 - Una IP compartida por muchos dominios no significa que tengan relación. En hosting compartido es lo habitual.
 - Los datos pueden estar incompletos o desactualizados.
 - Usa la información para orientarte y verificar después con otras fuentes, como el propio registro WHOIS.

@@ -35,8 +35,7 @@ You want to see how an area changed between two dates, for example a new road in
 4. Sign in to download. If you have no account, register with your own details; registration is free.
 5. Open the two scenes in an image viewer or a GIS and compare the same area.
 
-We could not run the search with an account, because downloading requires registration; so no output is shown here,
-and these are the steps.
+Downloading requires a USGS account, so no output is shown here; these are the steps.
 
 ## Requirements and limitations
 
