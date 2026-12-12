@@ -1,0 +1,15 @@
+nombre: Disboard
+web: https://disboard.org/
+categorias: [redes-sociales]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+relacionadas: []
+alternativas: []

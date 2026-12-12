@@ -1,0 +1,14 @@
+nombre: Sogou WeChat Search
+web: https://weixin.sogou.com/
+categorias: [redes-sociales, buscadores]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+relacionadas: [baidu]
+alternativas: []

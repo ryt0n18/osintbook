@@ -1,0 +1,21 @@
+nombre: TGStat
+web: https://tgstat.com/
+categorias: [redes-sociales]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "TGStat (Bellingcat Toolkit)"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/tgstat
+    idioma: en
+    tipo: texto
+    autor: Bellingcat Volunteer Team
+relacionadas: []
+alternativas: []
