@@ -1,0 +1,23 @@
+nombre: Startpage
+web: https://www.startpage.com
+categorias: [buscadores, navegacion-opsec]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Refine Google searches"
+    url: https://support.google.com/websearch/answer/2466433
+    idioma: en
+    tipo: texto
+    autor: Google
+relacionadas: [duckduckgo, brave-search, mojeek]
+alternativas: [duckduckgo, brave-search, mojeek]

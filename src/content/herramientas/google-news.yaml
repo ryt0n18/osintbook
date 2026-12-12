@@ -1,0 +1,28 @@
+nombre: Google News
+web: https://news.google.com
+categorias: [buscadores, noticias-desinformacion]
+plataformas: [web, android, ios]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Google News Help"
+    url: https://support.google.com/news
+    idioma: en
+    tipo: texto
+    autor: Google
+  - titulo: "Refine Google searches"
+    url: https://support.google.com/websearch/answer/2466433
+    idioma: en
+    tipo: texto
+    autor: Google
+relacionadas: [google-alerts, wayback-machine]
+alternativas: [google-alerts]
