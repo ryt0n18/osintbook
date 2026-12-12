@@ -29,3 +29,7 @@
 
 # base-search.net: protección contra robots (Anubis), responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://www\.base-search\.net/.*$
+
+# sec.gov/edgar/search: responde 403 a clientes automáticos (curl, con y sin user-agent de navegador). Su contenido
+# se leyó con un lector web y sigue publicado (2026-12-12).
+^https://www\.sec\.gov/edgar/search/?$
