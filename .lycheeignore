@@ -43,3 +43,6 @@
 
 # etherscan.io: protección contra robots, responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://etherscan\.io/.*$
+
+# centralops.net: corta la conexión a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://centralops\.net/.*$
