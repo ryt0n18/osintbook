@@ -1,0 +1,28 @@
+nombre: Companies House
+web: https://find-and-update.company-information.service.gov.uk/
+categorias: [empresas-finanzas, gobierno-registros]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: GB
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Searching the Companies House register"
+    url: https://www.gov.uk/guidance/searching-the-companies-house-register
+    idioma: en
+    tipo: texto
+    autor: GOV.UK
+  - titulo: "Using the find and update company information service"
+    url: https://companieshouse.blog.gov.uk/2021/09/03/using-the-find-and-update-company-information-service/
+    idioma: en
+    tipo: texto
+    autor: Companies House
+relacionadas: [opencorporates, opensanctions]
+alternativas: [opencorporates]

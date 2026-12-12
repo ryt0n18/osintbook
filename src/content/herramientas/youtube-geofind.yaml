@@ -1,0 +1,28 @@
+nombre: YouTube Geofind
+web: https://mattw.io/youtube-geofind/
+repo: https://github.com/mattwright324/youtube-geofind
+categorias: [geolocalizacion, redes-sociales]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "2026-08-30"
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "MW Geofind"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/mw-geofind
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "youtube-geofind wiki"
+    url: https://github.com/mattwright324/youtube-geofind/wiki
+    idioma: en
+    tipo: texto
+    autor: mattwright324
+relacionadas: [suncalc]
+alternativas: []

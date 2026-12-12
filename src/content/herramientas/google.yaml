@@ -1,0 +1,26 @@
+nombre: Google
+web: https://www.google.com
+categorias: [buscadores]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Refine Google searches (operadores de búsqueda)"
+    url: https://support.google.com/websearch/answer/2466433?hl=es
+    idioma: es
+    tipo: texto
+    autor: Google
+  - titulo: "Búsqueda avanzada de Google"
+    url: https://support.google.com/websearch/answer/35890
+    idioma: en
+    tipo: texto
+    autor: Google
+relacionadas: [bing, yandex, google-scholar]
+alternativas: [bing, yandex]
