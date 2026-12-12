@@ -1,0 +1,26 @@
+nombre: GPS Visualizer
+web: https://www.gpsvisualizer.com
+categorias: [geolocalizacion, mapas-satelite]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: [api]
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Geocoding (GPS Visualizer)"
+    url: https://www.gpsvisualizer.com/geocoding.html
+    idioma: en
+    tipo: texto
+    autor: GPS Visualizer
+  - titulo: "Multiple Address Locator"
+    url: https://www.gpsvisualizer.com/geocoder/
+    idioma: en
+    tipo: texto
+    autor: GPS Visualizer
+relacionadas: [suncalc, picarta]
+alternativas: []

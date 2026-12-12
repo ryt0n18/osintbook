@@ -1,0 +1,40 @@
+nombre: Photon
+repo: https://github.com/s0md3v/Photon
+categorias: [dominios-dns, frameworks-automatizacion]
+plataformas: [cli, linux, macos, windows, docker]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "1.3.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["git clone https://github.com/s0md3v/Photon.git", "cd Photon", "pip install -r requirements.txt"]
+    fuente: https://github.com/s0md3v/Photon
+  - plataforma: macos
+    comandos: ["git clone https://github.com/s0md3v/Photon.git", "cd Photon", "pip install -r requirements.txt"]
+    fuente: https://github.com/s0md3v/Photon
+  - plataforma: windows
+    comandos: ["git clone https://github.com/s0md3v/Photon.git", "cd Photon", "pip install -r requirements.txt"]
+    fuente: https://github.com/s0md3v/Photon
+  - plataforma: docker
+    comandos: ["docker build -t photon .", "docker run -it --name photon photon:latest -u https://example.com"]
+    fuente: https://github.com/s0md3v/Photon
+tutoriales:
+  - titulo: "Photon wiki: Usage"
+    url: https://github.com/s0md3v/Photon/wiki/Usage
+    idioma: en
+    tipo: texto
+    autor: s0md3v
+  - titulo: "Photon Scanner: Scrape the Web for OSINT Data"
+    url: https://null-byte.wonderhowto.com/how-to/use-photon-scanner-scrape-web-osint-data-0194420
+    idioma: en
+    tipo: texto
+    autor: Null Byte
+relacionadas: [spiderfoot, theharvester]
+alternativas: [spiderfoot]

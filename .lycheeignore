@@ -29,3 +29,14 @@
 
 # base-search.net: protección contra robots (Anubis), responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://www\.base-search\.net/.*$
+
+# picarta.ai: responde 403 a cualquier cliente automático (raíz y guía de uso). Funciona en el navegador (2026-12-12).
+^https://picarta\.ai/?$
+^https://picarta\.ai/how-to-use/?$
+
+# courtlistener.com: responde 403 a cualquier cliente automático en la raíz. Funciona en el navegador (2026-12-12).
+^https://www\.courtlistener\.com/?$
+
+# opensecrets.org: responde 403 a cualquier cliente automático (raíz y descargas). Funciona en el navegador (2026-12-12).
+^https://www\.opensecrets\.org/?$
+^https://www\.opensecrets\.org/bulk-data/?$
