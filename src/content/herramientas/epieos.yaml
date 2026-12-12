@@ -1,0 +1,28 @@
+nombre: Epieos
+web: https://epieos.com
+categorias: [correos, redes-sociales]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Epieos en el Transform Hub de Maltego"
+    url: https://www.maltego.com/transform-hub/epieos/
+    idioma: en
+    tipo: texto
+    autor: Maltego
+  - titulo: "¿De dónde obtienen los ciberdelincuentes nuestros datos?"
+    url: https://www.incibe.es/ciudadania/blog/de-donde-obtienen-los-ciberdelincuentes-nuestros-datos
+    idioma: es
+    tipo: texto
+    autor: INCIBE
+relacionadas: [holehe, ghunt, have-i-been-pwned]
+alternativas: [holehe, ghunt]
