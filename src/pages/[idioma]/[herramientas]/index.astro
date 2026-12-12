@@ -1,0 +1,446 @@
+---
+// Listado de herramientas con buscador y filtros (issue #4): /es/herramientas/, /en/tools/…
+//
+// Todas las tarjetas se pintan en el build y el script de abajo las filtra sin recargar. Los filtros se
+// guardan en la URL (?q=…&categoria=a,b&plataforma=…&precio=…&abierto=true&sin=cuenta&nivel=…&estado=…),
+// así que un enlace copiado abre el listado con los mismos filtros. Dentro de un grupo basta con cumplir
+// una de las opciones marcadas; entre grupos hay que cumplirlos todos. «Que no pida» quita las herramientas
+// que piden lo marcado.
+//
+// La búsqueda usa Pagefind: su índice se genera después del build (`pagefind --site dist`), uno por idioma
+// según el lang de la página, y solo con el texto de las fichas (data-pagefind-body en [slug].astro). El
+// navegador solo lo descarga cuando alguien escribe. Si no está (npm run dev), busca en el texto de las
+// tarjetas.
+import Base from "../../../layouts/Base.astro";
+import MigasDePan from "../../../components/MigasDePan.astro";
+import TarjetaHerramienta from "../../../components/TarjetaHerramienta.astro";
+import { alternativas, rutasDeSeccion, t, url, type Idioma } from "../../../i18n";
+import { etiqueta } from "../../../lib/etiquetas";
+import { herramientasConFicha } from "../../../lib/herramientas";
+import { CATEGORIAS, ESTADOS, NIVELES, PLATAFORMAS, PRECIOS, REQUISITOS } from "../../../lib/taxonomia";
+
+export const getStaticPaths = () => rutasDeSeccion("herramientas", "herramientas");
+
+interface Props {
+  idioma: Idioma;
+}
+
+const { idioma } = Astro.props;
+const herramientas = await herramientasConFicha(idioma);
+const titulo = etiqueta(idioma, "seccion", "herramientas");
+
+const plural = new Intl.PluralRules(idioma);
+const cantidad = (n: number) =>
+  plural.select(n) === "one" ? t(idioma, "cantidad.herramientas.uno") : t(idioma, "cantidad.herramientas.varios").replace("{n}", String(n));
+
+type Datos = (typeof herramientas)[number]["datos"];
+
+interface Grupo {
+  /** Nombre del parámetro en la URL. */
+  clave: string;
+  /** Atributo data-* de la tarjeta, como lo lee dataset (data-codigo-abierto → codigoAbierto). */
+  atributo: string;
+  /** incluye: la herramienta tiene alguna opción marcada. excluye: no tiene ninguna. */
+  modo: "incluye" | "excluye";
+  leyenda: string;
+  /** La leyenda solo para lectores de pantalla (cuando la opción ya lo dice todo). */
+  leyendaOculta?: boolean;
+  opciones: { valor: string; texto: string }[];
+}
+
+// Solo se ofrecen las opciones que tiene alguna herramienta: un filtro que siempre da cero no ayuda.
+const usadas = <T extends string>(valores: readonly T[], de: (h: Datos) => readonly string[]) =>
+  valores.filter((valor) => herramientas.some((h) => de(h.datos).includes(valor)));
+
+const todosLosGrupos: Grupo[] = [
+  {
+    clave: "categoria",
+    atributo: "categorias",
+    modo: "incluye",
+    leyenda: t(idioma, "filtro.categoria"),
+    opciones: usadas(CATEGORIAS, (h) => h.categorias).map((v) => ({ valor: v, texto: etiqueta(idioma, "categoria", v) })),
+  },
+  {
+    clave: "plataforma",
+    atributo: "plataformas",
+    modo: "incluye",
+    leyenda: t(idioma, "filtro.plataforma"),
+    opciones: usadas(PLATAFORMAS, (h) => h.plataformas).map((v) => ({ valor: v, texto: etiqueta(idioma, "plataforma", v) })),
+  },
+  {
+    clave: "precio",
+    atributo: "precio",
+    modo: "incluye",
+    leyenda: t(idioma, "filtro.precio"),
+    opciones: usadas(PRECIOS, (h) => [h.precio]).map((v) => ({ valor: v, texto: etiqueta(idioma, "precio", v) })),
+  },
+  {
+    clave: "abierto",
+    atributo: "codigoAbierto",
+    modo: "incluye",
+    leyenda: t(idioma, "insignia.codigoAbierto"),
+    leyendaOculta: true,
+    opciones: herramientas.some((h) => h.datos.codigo_abierto) ? [{ valor: "true", texto: t(idioma, "filtro.abierto") }] : [],
+  },
+  {
+    clave: "sin",
+    atributo: "requiere",
+    modo: "excluye",
+    leyenda: t(idioma, "filtro.sin"),
+    opciones: usadas(REQUISITOS, (h) => h.requiere).map((v) => ({ valor: v, texto: etiqueta(idioma, "requiere", v) })),
+  },
+  {
+    clave: "nivel",
+    atributo: "nivel",
+    modo: "incluye",
+    leyenda: t(idioma, "filtro.nivel"),
+    opciones: usadas(NIVELES, (h) => [h.nivel]).map((v) => ({ valor: v, texto: etiqueta(idioma, "nivel", v) })),
+  },
+  {
+    clave: "estado",
+    atributo: "estado",
+    modo: "incluye",
+    leyenda: t(idioma, "filtro.estado"),
+    opciones: usadas(ESTADOS, (h) => [h.estado]).map((v) => ({ valor: v, texto: etiqueta(idioma, "estado", v) })),
+  },
+];
+const grupos = todosLosGrupos.filter((grupo) => grupo.opciones.length > 0);
+---
+
+<Base titulo={`${titulo} · OsintBook`} descripcion={t(idioma, "listado.descripcion")} idioma={idioma} alternativas={alternativas("herramientas")}>
+  <main id="contenido" class="listado envoltorio">
+    <MigasDePan idioma={idioma} migas={[{ texto: titulo }]} />
+    <h1>{titulo}</h1>
+    <p class="entradilla">{t(idioma, "listado.descripcion")}</p>
+
+    <form class="buscador" role="search" data-listado>
+      <label for="buscar-herramientas" class="visualmente-oculto">{t(idioma, "listado.buscar")}</label>
+      <input id="buscar-herramientas" name="q" type="search" autocomplete="off" placeholder={t(idioma, "listado.buscarEjemplo")} />
+
+      <details class="filtros marco">
+        <summary>{t(idioma, "listado.filtros")} <span data-activos></span></summary>
+        <div class="grupos">
+          {
+            grupos.map((grupo) => (
+              <fieldset data-grupo={grupo.clave} data-atributo={grupo.atributo} data-modo={grupo.modo}>
+                <legend class:list={{ "visualmente-oculto": grupo.leyendaOculta }}>{grupo.leyenda}</legend>
+                <div class="opciones">
+                  {grupo.opciones.map((opcion) => (
+                    <label class="chip">
+                      <input type="checkbox" class="visualmente-oculto" name={grupo.clave} value={opcion.valor} />
+                      {opcion.texto}
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+            ))
+          }
+        </div>
+        <button type="reset" class="quitar">{t(idioma, "listado.quitar")}</button>
+      </details>
+    </form>
+
+    <section aria-labelledby="titulo-resultados">
+      <h2 id="titulo-resultados" class="visualmente-oculto">{t(idioma, "listado.resultados")}</h2>
+      <p
+        class="cuenta"
+        role="status"
+        data-cuenta
+        data-uno={t(idioma, "cantidad.herramientas.uno")}
+        data-varios={t(idioma, "cantidad.herramientas.varios")}
+      >
+        {cantidad(herramientas.length)}
+      </p>
+      <ul class="rejilla tarjetas">
+        {
+          herramientas.map((herramienta) => (
+            <li data-herramienta data-url={url(idioma, "herramientas", herramienta.slug)}>
+              <TarjetaHerramienta idioma={idioma} herramienta={herramienta} />
+            </li>
+          ))
+        }
+      </ul>
+      <p class="vacio" data-vacio hidden>{t(idioma, "listado.vacio")}</p>
+    </section>
+  </main>
+</Base>
+
+<script>
+  interface Grupo {
+    clave: string;
+    atributo: string;
+    excluye: boolean;
+    casillas: HTMLInputElement[];
+  }
+
+  interface Pagefind {
+    search: (consulta: string) => Promise<{ results: { data: () => Promise<{ url: string }> }[] }>;
+  }
+
+  // Se genera después del build; no es un módulo del proyecto, por eso la ruta va en una variable.
+  const RUTA_PAGEFIND = "/pagefind/pagefind.js";
+  const ESPERA_BUSQUEDA = 200;
+
+  const formulario = document.querySelector<HTMLFormElement>("[data-listado]");
+  if (formulario) prepara(formulario);
+
+  /** Minúsculas y sin tildes, para la búsqueda de reserva. */
+  const normaliza = (texto: string) => texto.toLocaleLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+
+  let pagefind: Promise<Pagefind | null> | undefined;
+  function cargaPagefind(): Promise<Pagefind | null> {
+    pagefind ??= import(/* @vite-ignore */ RUTA_PAGEFIND).then(
+      (modulo: Pagefind) => modulo,
+      () => null,
+    );
+    return pagefind;
+  }
+
+  function prepara(formulario: HTMLFormElement): void {
+    const buscador = formulario.querySelector<HTMLInputElement>('input[type="search"]');
+    const detalles = formulario.querySelector<HTMLDetailsElement>("details");
+    const activos = formulario.querySelector<HTMLElement>("[data-activos]");
+    const cuenta = document.querySelector<HTMLElement>("[data-cuenta]");
+    const vacio = document.querySelector<HTMLElement>("[data-vacio]");
+    if (!buscador || !detalles || !activos || !cuenta || !vacio) return;
+
+    const elementos = [...document.querySelectorAll<HTMLLIElement>("[data-herramienta]")];
+    const grupos: Grupo[] = [...formulario.querySelectorAll<HTMLFieldSetElement>("fieldset[data-grupo]")].map((campo) => ({
+      clave: campo.dataset.grupo ?? "",
+      atributo: campo.dataset.atributo ?? "",
+      excluye: campo.dataset.modo === "excluye",
+      casillas: [...campo.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')],
+    }));
+    const plural = new Intl.PluralRules(document.documentElement.lang);
+
+    const marcadas = (grupo: Grupo) => grupo.casillas.filter((casilla) => casilla.checked).map((casilla) => casilla.value);
+
+    function cumple(grupo: Grupo, elemento: HTMLElement): boolean {
+      const elegidas = marcadas(grupo);
+      if (elegidas.length === 0) return true;
+      const tarjeta = elemento.querySelector<HTMLElement>("[data-estado]");
+      const valores = (tarjeta?.dataset[grupo.atributo] ?? "").split(" ");
+      const coincide = elegidas.some((valor) => valores.includes(valor));
+      return grupo.excluye ? !coincide : coincide;
+    }
+
+    /** URL de cada herramienta que encaja con la búsqueda, con su posición (la más relevante, 0). */
+    async function busca(consulta: string): Promise<Map<string, number>> {
+      const motor = await cargaPagefind();
+      if (motor) {
+        const { results } = await motor.search(consulta);
+        const datos = await Promise.all(results.map((resultado) => resultado.data()));
+        return new Map(datos.map((dato, posicion) => [dato.url, posicion]));
+      }
+      const palabras = normaliza(consulta).split(/\s+/).filter(Boolean);
+      const encontradas = elementos.filter((elemento) => {
+        const texto = normaliza(elemento.textContent ?? "");
+        return palabras.every((palabra) => texto.includes(palabra));
+      });
+      return new Map(encontradas.map((elemento, posicion) => [elemento.dataset.url ?? "", posicion]));
+    }
+
+    function guardaEnUrl(consulta: string): void {
+      const partes = [
+        ...(consulta ? [`q=${encodeURIComponent(consulta)}`] : []),
+        ...grupos.flatMap((grupo) => {
+          const elegidas = marcadas(grupo);
+          return elegidas.length ? [`${grupo.clave}=${elegidas.map(encodeURIComponent).join(",")}`] : [];
+        }),
+      ];
+      history.replaceState(history.state, "", partes.length ? `?${partes.join("&")}` : location.pathname);
+    }
+
+    let turno = 0;
+    async function aplica(): Promise<void> {
+      const esteTurno = ++turno;
+      const consulta = buscador!.value.trim();
+      const orden = consulta ? await busca(consulta) : null;
+      if (esteTurno !== turno) return; // Llegó otra búsqueda mientras tanto.
+
+      let visibles = 0;
+      for (const elemento of elementos) {
+        const posicion = orden?.get(elemento.dataset.url ?? "");
+        const pasa = (!orden || posicion !== undefined) && grupos.every((grupo) => cumple(grupo, elemento));
+        elemento.hidden = !pasa;
+        elemento.style.order = pasa && posicion !== undefined ? String(posicion) : "";
+        if (pasa) visibles++;
+      }
+
+      const plantilla = plural.select(visibles) === "one" ? cuenta!.dataset.uno : cuenta!.dataset.varios;
+      cuenta!.textContent = (plantilla ?? "").replace("{n}", String(visibles));
+      vacio!.hidden = visibles > 0;
+      const totalMarcadas = grupos.reduce((suma, grupo) => suma + marcadas(grupo).length, 0);
+      activos!.textContent = totalMarcadas ? `(${totalMarcadas})` : "";
+      guardaEnUrl(consulta);
+    }
+
+    // Estado inicial desde la URL.
+    const parametros = new URLSearchParams(location.search);
+    buscador.value = parametros.get("q") ?? "";
+    for (const grupo of grupos) {
+      const elegidas = (parametros.get(grupo.clave) ?? "").split(",");
+      grupo.casillas.forEach((casilla) => (casilla.checked = elegidas.includes(casilla.value)));
+    }
+    if (grupos.some((grupo) => marcadas(grupo).length > 0)) detalles.open = true;
+    if (location.search) void aplica();
+
+    let espera: number | undefined;
+    buscador.addEventListener("input", () => {
+      void cargaPagefind();
+      clearTimeout(espera);
+      espera = window.setTimeout(() => void aplica(), ESPERA_BUSQUEDA);
+    });
+    formulario.addEventListener("change", (evento) => {
+      if (evento.target !== buscador) void aplica();
+    });
+    formulario.addEventListener("submit", (evento) => {
+      evento.preventDefault();
+      void aplica();
+    });
+    // «Quitar filtros» vacía el formulario; se aplica cuando el navegador ya lo ha vaciado.
+    formulario.addEventListener("reset", () => setTimeout(() => void aplica()));
+  }
+</script>
+
+<style>
+  /* El listado usa todo el ancho de la rejilla (el <main> provisional de global.css se queda en 70ch). */
+  .listado {
+    max-width: var(--ancho-max);
+    padding-block: var(--e-5) 0;
+  }
+
+  .entradilla {
+    color: var(--suave);
+  }
+
+  .buscador {
+    display: flex;
+    flex-direction: column;
+    gap: var(--e-3);
+    margin-block: var(--e-5);
+  }
+
+  input[type="search"] {
+    width: 100%;
+    padding: var(--e-3) var(--e-4);
+    font: inherit;
+    color: var(--tinta);
+    background: var(--panel);
+    border: var(--grosor) solid var(--borde);
+    border-radius: var(--radio);
+  }
+
+  input[type="search"]::placeholder {
+    color: var(--suave);
+  }
+
+  input[type="search"]:focus-visible,
+  .quitar:focus-visible,
+  summary:focus-visible {
+    outline: var(--grosor-fuerte) solid var(--tinta);
+    outline-offset: 2px;
+  }
+
+  .filtros {
+    padding: var(--e-3) var(--e-4);
+  }
+
+  summary {
+    cursor: pointer;
+  }
+
+  .grupos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: var(--e-4);
+    margin-block: var(--e-4);
+  }
+
+  fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  legend {
+    margin-bottom: var(--e-2);
+    padding: 0;
+    font-size: var(--t-pequeno);
+    color: var(--suave);
+  }
+
+  .opciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-1);
+  }
+
+  .chip {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 2px var(--e-2);
+    font-size: var(--t-pequeno);
+    color: var(--suave);
+    background: var(--fondo);
+    border: var(--grosor) solid var(--tenue);
+    cursor: pointer;
+  }
+
+  .chip:hover {
+    color: var(--tinta);
+    border-color: var(--suave);
+  }
+
+  .chip:has(input:checked) {
+    color: var(--fondo);
+    background: var(--tinta);
+    border-color: var(--tinta);
+  }
+
+  .chip:has(input:focus-visible) {
+    outline: var(--grosor-fuerte) solid var(--tinta);
+    outline-offset: 2px;
+  }
+
+  .quitar {
+    padding: var(--e-1) var(--e-3);
+    font: inherit;
+    font-size: var(--t-pequeno);
+    color: var(--tinta);
+    background: var(--fondo);
+    border: var(--grosor) solid var(--borde);
+    border-radius: var(--radio);
+    cursor: pointer;
+  }
+
+  .cuenta {
+    font-size: var(--t-pequeno);
+    color: var(--suave);
+  }
+
+  .tarjetas {
+    --columna-min: 240px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .tarjetas > li {
+    display: flex;
+  }
+
+  .tarjetas > li[hidden] {
+    display: none;
+  }
+
+  .tarjetas > li > :global(.tarjeta) {
+    flex: 1;
+  }
+
+  .vacio {
+    padding: var(--e-5) 0;
+  }
+</style>

@@ -10,7 +10,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "check": "astro check",
     "enlaces": "lychee --no-progress --exclude-loopback --root-dir \"$PWD/dist\" \"dist/**/*.html\"",
@@ -22,6 +22,7 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@types/node": "26.6.11",
+    "pagefind": "1.6.0",
     "typescript": "6.0.3",
     "wrangler": "4.165.0"
   }
