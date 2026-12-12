@@ -1,0 +1,26 @@
+nombre: cloud_enum
+repo: https://github.com/initstring/cloud_enum
+categorias: [ip-infraestructura, dominios-dns]
+plataformas: [cli, linux]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "0.9"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["uv tool install git+https://github.com/initstring/cloud_enum"]
+    fuente: https://github.com/initstring/cloud_enum#usage
+tutoriales:
+  - titulo: "cloud_enum: README y guía de uso del autor"
+    url: https://github.com/initstring/cloud_enum
+    idioma: en
+    tipo: texto
+    autor: initstring
+relacionadas: [amass, subfinder]
+alternativas: []

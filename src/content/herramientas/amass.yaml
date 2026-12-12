@@ -1,0 +1,41 @@
+nombre: OWASP Amass
+web: https://owasp.org/www-project-amass/
+repo: https://github.com/owasp-amass/amass
+categorias: [dominios-dns, ip-infraestructura]
+plataformas: [cli, linux, macos, windows, docker]
+precio: gratis
+codigo_abierto: true
+licencia: Apache-2.0
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "5.1.3"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["brew tap owasp-amass/amass", "brew install amass"]
+    fuente: https://github.com/owasp-amass/amass#homebrew
+  - plataforma: macos
+    comandos: ["brew tap owasp-amass/amass", "brew install amass"]
+    fuente: https://github.com/owasp-amass/amass#homebrew
+  - plataforma: docker
+    comandos: ["docker pull caffix/amass"]
+    fuente: https://github.com/owasp-amass/amass#docker-container
+descargas:
+  - plataforma: windows
+    url: https://github.com/owasp-amass/amass/releases
+tutoriales:
+  - titulo: "OWASP Amass: an extensive tutorial"
+    url: https://github.com/owasp-amass/amass/blob/master/doc/tutorial.md
+    idioma: en
+    tipo: texto
+    autor: OWASP Amass Project
+  - titulo: "OWASP Amass"
+    url: https://linuxhandbook.com/owasp-amass/
+    idioma: en
+    tipo: texto
+    autor: Linux Handbook
+relacionadas: [subfinder, crt-sh, dnsdumpster]
+alternativas: [subfinder]

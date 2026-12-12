@@ -1,0 +1,21 @@
+nombre: Jotti's malware scan
+web: https://virusscan.jotti.org/
+categorias: [inteligencia-amenazas]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Jotti Malware Scan: how to use this free online file scanner"
+    url: https://scamsandbox.com/blog/jotti-malware-scan-how-to-use/
+    idioma: en
+    tipo: texto
+    autor: ScamSandbox
+relacionadas: [virustotal]
+alternativas: [virustotal]
