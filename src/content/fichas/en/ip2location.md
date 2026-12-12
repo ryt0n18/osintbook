@@ -14,7 +14,7 @@ In an investigation it gives you a **starting context** for an IP that appears i
 
 There is nothing to install. In a browser, go to `https://www.ip2location.com/demo` and enter the IP. You can also open the address directly with the IP in the URL, such as `https://www.ip2location.com/8.8.8.8`, which shows the same result.
 
-To use the lookup from programs, the company offers its IP2Location.io service with an API key. We did not test that part for this article.
+To use the lookup from programs, the company offers its IP2Location.io service with an API key.
 
 ## Practical example
 

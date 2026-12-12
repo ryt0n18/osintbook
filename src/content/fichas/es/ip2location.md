@@ -14,7 +14,7 @@ En una investigación sirve para dar un **contexto de partida** a una IP que apa
 
 No hay nada que instalar. Desde el navegador, entra en `https://www.ip2location.com/demo` y escribe la IP. También puedes usar directamente la dirección con la IP en la URL, como `https://www.ip2location.com/8.8.8.8`, que muestra el mismo resultado.
 
-Para usar la consulta desde programas, la empresa ofrece su servicio IP2Location.io con clave de API; esa parte no se ha probado en esta ficha.
+Para usar la consulta desde programas, la empresa ofrece su servicio IP2Location.io con clave de API.
 
 ## Ejemplo práctico
 
