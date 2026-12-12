@@ -34,10 +34,5 @@ tutoriales:
     idioma: en
     tipo: texto
     autor: Debian
-  - titulo: "DNSRecon: enumerador de DNS (foro Underc0de)"
-    url: https://underc0de.org/foro/index.php?msg=136611
-    idioma: es
-    tipo: texto
-    autor: Underc0de
 relacionadas: [dnsdumpster, crt-sh, dnstwist]
 alternativas: [dnsdumpster]
