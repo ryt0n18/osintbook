@@ -1,0 +1,21 @@
+nombre: IDCrawl
+web: https://www.idcrawl.com
+categorias: [personas-usuarios, redes-sociales]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Remove My Information"
+    url: https://www.idcrawl.com/remove-my-information
+    idioma: en
+    tipo: texto
+    autor: IDCrawl
+relacionadas: [webmii, yasni, have-i-been-pwned, whatsmyname]
+alternativas: [webmii, yasni]

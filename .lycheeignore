@@ -89,3 +89,12 @@
 ^https://blockscan\.com/?$
 ^https://whois\.domaintools\.com/?$
 ^https://www\.stationx\.net/how-to-use-maltego/?$
+
+# ancestry.com, help.ancestry.com, support.ancestry.co.uk: responden 403 a la CI de GitHub; existen (2026-12-12).
+^https://((www|help|support)\.)?ancestry\.(com|co\.uk)/.*$
+
+# findmypast.com: responde 403 a la CI de GitHub; existe (2026-12-12).
+^https://www\.findmypast\.com/.*$
+
+# idcrawl.com: responde con un desafío WAF (202) a la CI de GitHub; existe (2026-12-12).
+^https://www\.idcrawl\.com/.*$

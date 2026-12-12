@@ -1,0 +1,21 @@
+nombre: Webmii
+web: https://webmii.com
+categorias: [personas-usuarios, buscadores]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "About Webmii"
+    url: https://webmii.com/about
+    idioma: en
+    tipo: texto
+    autor: Webmii
+relacionadas: [yasni, idcrawl]
+alternativas: [yasni, idcrawl]

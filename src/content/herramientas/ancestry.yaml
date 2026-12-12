@@ -1,0 +1,26 @@
+nombre: Ancestry
+web: https://www.ancestry.com
+categorias: [personas-usuarios, gobierno-registros]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "What to do with an Ancestry Membership"
+    url: https://help.ancestry.com/hc/en-us/articles/53933347568787-What-to-do-with-an-Ancestry-Membership
+    idioma: en
+    tipo: texto
+    autor: Ancestry
+  - titulo: "Finding Records Online with Ancestry Web Records"
+    url: https://help.ancestry.com/hc/en-us/articles/53933331868179-Finding-Records-Online-with-Ancestry-Web-Records
+    idioma: en
+    tipo: texto
+    autor: Ancestry
+relacionadas: [findmypast]
+alternativas: [findmypast]

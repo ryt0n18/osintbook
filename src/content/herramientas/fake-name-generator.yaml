@@ -1,0 +1,31 @@
+nombre: Fake Name Generator
+web: https://www.fakenamegenerator.com
+categorias: [navegacion-opsec, utilidades]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Preguntas frecuentes sobre los datos"
+    url: https://www.fakenamegenerator.com/faq.php
+    idioma: en
+    tipo: texto
+    autor: Fake Name Generator
+  - titulo: "Responsible use"
+    url: https://www.fakenamegenerator.com/responsible-use.php
+    idioma: en
+    tipo: texto
+    autor: Fake Name Generator
+  - titulo: "Safe test data"
+    url: https://www.fakenamegenerator.com/safe-test-data.php
+    idioma: en
+    tipo: texto
+    autor: Fake Name Generator
+relacionadas: []
+alternativas: []
