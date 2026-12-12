@@ -1,0 +1,280 @@
+<!doctype html>
+<!--
+  Panel interno y TEMPORAL del proyecto (Álvaro y Jose). Pinta /panel.json, que Astro recalcula en cada build
+  (src/pages/panel.json.ts). Está fuera de la web a propósito: sin enlace desde ella, sin indexar y sin buscador.
+  Se borra, junto con src/pages/panel.json.ts, antes de publicar la web (F4).
+-->
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Panel del proyecto · OsintBook</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      try {
+        var t = localStorage.getItem("osintbook-tema");
+        if (t === "claro" || t === "oscuro") document.documentElement.dataset.tema = t;
+      } catch (e) {}
+    </script>
+    <style>
+      @font-face {
+        font-family: "Doto";
+        src: url("/fuentes/doto-variable.woff2") format("woff2");
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Share Tech Mono";
+        src: url("/fuentes/share-tech-mono.ttf") format("truetype");
+        font-display: swap;
+      }
+      :root {
+        color-scheme: dark;
+        --fondo: #000;
+        --tinta: #e8e8e8;
+        --suave: #949494;
+        --tenue: #2a2a2a;
+        --borde: #d9d9d9;
+      }
+      @media (prefers-color-scheme: light) {
+        :root:not([data-tema="oscuro"]) {
+          color-scheme: light;
+          --fondo: #f2f2f0;
+          --tinta: #0a0a0a;
+          --suave: #5c5c5c;
+          --tenue: #bdbdbd;
+          --borde: #0a0a0a;
+        }
+      }
+      :root[data-tema="claro"] {
+        color-scheme: light;
+        --fondo: #f2f2f0;
+        --tinta: #0a0a0a;
+        --suave: #5c5c5c;
+        --tenue: #bdbdbd;
+        --borde: #0a0a0a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--fondo);
+        color: var(--tinta);
+        font: 0.9375rem/1.6 "Share Tech Mono", ui-monospace, monospace;
+      }
+      main {
+        max-width: 1320px;
+        margin-inline: auto;
+        padding: 32px 16px 64px;
+      }
+      h1,
+      h2 {
+        font-family: "Doto", "Share Tech Mono", monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        margin: 0 0 12px;
+      }
+      h1 {
+        font-size: clamp(1.75rem, 5vw, 3rem);
+      }
+      h2 {
+        font-size: 1.25rem;
+        margin-top: 48px;
+      }
+      h2::before {
+        content: "// ";
+        color: var(--suave);
+      }
+      h3 {
+        font-size: 0.9375rem;
+        margin: 16px 0 6px;
+      }
+      a {
+        color: inherit;
+      }
+      .suave,
+      .nota {
+        color: var(--suave);
+        font-size: 0.8125rem;
+      }
+      .cifras {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 12px;
+        margin: 16px 0 24px;
+      }
+      .cifra {
+        border: 1px solid var(--borde);
+        outline: 1px dashed var(--tenue);
+        outline-offset: -4px;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+      }
+      .cifra strong {
+        font-family: "Doto", monospace;
+        font-size: 2.4rem;
+        line-height: 1.1;
+      }
+      .cifra span {
+        color: var(--suave);
+        font-size: 0.8125rem;
+      }
+      .barra {
+        height: 12px;
+        border: 1px solid var(--borde);
+        margin: 4px 0 16px;
+      }
+      .barra > span {
+        display: block;
+        height: 100%;
+        background: var(--tinta);
+      }
+      .barras {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        gap: 4px;
+      }
+      .barras li {
+        display: grid;
+        grid-template-columns: minmax(12ch, 26ch) minmax(0, 1fr) 4ch;
+        gap: 12px;
+        align-items: center;
+        font-size: 0.8125rem;
+      }
+      .barras .barra {
+        height: 8px;
+        margin: 0;
+      }
+      .barras .num {
+        text-align: right;
+      }
+      .columnas {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 16px;
+      }
+      ul.datos {
+        font-size: 0.8125rem;
+        padding-left: 18px;
+      }
+      details {
+        border: 1px solid var(--tenue);
+        padding: 8px 12px;
+        margin-bottom: 8px;
+      }
+      summary {
+        cursor: pointer;
+      }
+      .nombres {
+        color: var(--suave);
+        font-size: 0.8125rem;
+        margin: 8px 0 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Panel del proyecto</h1>
+      <p class="nota">
+        Interno y temporal. Se recalcula con cada publicación a partir de lo que hay en <code>main</code>.
+        <span id="generado"></span>
+      </p>
+      <div id="panel"><p class="suave">Cargando datos…</p></div>
+
+      <h2>Enlaces de trabajo</h2>
+      <ul class="datos">
+        <li><a href="https://github.com/users/ryt0n18/projects/1">Tablero de tareas</a></li>
+        <li><a href="https://github.com/ryt0n18/osintbook/pulls">Propuestas abiertas</a></li>
+        <li><a href="https://github.com/ryt0n18/osintbook/issues?q=is%3Aissue+is%3Aopen+%22Decidir+si+entran%22">Herramientas en duda («Decidir si entran»)</a></li>
+        <li><a href="https://github.com/ryt0n18/osintbook/actions">Revisor automático (CI)</a></li>
+        <li><a href="/es/herramientas/">Listado de fichas de la web</a></li>
+      </ul>
+    </main>
+
+    <script>
+      const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+      const pct = (n, de) => (de ? Math.round((n / de) * 100) : 0);
+      const barra = (p, etiqueta) =>
+        `<div class="barra" role="img" aria-label="${esc(etiqueta)}"><span style="width:${Math.min(p, 100)}%"></span></div>`;
+      const lista = (nombres) => (nombres.length ? nombres.map(esc).join(", ") : "ninguna");
+      const datos = (pares) => `<ul class="datos">${pares.map(([k, n]) => `<li>${esc(k)}: ${n}</li>`).join("")}</ul>`;
+
+      fetch("/panel.json")
+        .then((r) => r.json())
+        .then((d) => {
+          document.getElementById("generado").textContent =
+            "Datos del " + new Date(d.generado).toLocaleString("es-ES", { dateStyle: "long", timeStyle: "short" }) + ".";
+          const hechas = d.criba.candidatas - d.criba.pendientes;
+          const maxCat = d.reparto.categoria[0]?.[1] ?? 1;
+          document.getElementById("panel").innerHTML = `
+            <h2>Resumen</h2>
+            <div class="cifras">
+              <div class="cifra"><strong>${d.total}</strong><span>fichas publicadas</span></div>
+              <div class="cifra"><strong>${Math.max(d.objetivo - d.total, 0)}</strong><span>para llegar a ${d.objetivo}</span></div>
+              <div class="cifra"><strong>${d.criba.pendientes}</strong><span>candidatas sin ficha</span></div>
+              <div class="cifra"><strong>${d.tutoriales}</strong><span>tutoriales enlazados</span></div>
+            </div>
+            <p class="suave">Objetivo de ${d.objetivo} fichas: ${pct(d.total, d.objetivo)} %</p>
+            ${barra(pct(d.total, d.objetivo), "Progreso hacia el objetivo")}
+            <p class="suave">Candidatas de la criba ya fichadas: ${hechas} de ${d.criba.candidatas} (${pct(hechas, d.criba.candidatas)} %)</p>
+            ${barra(pct(hechas, d.criba.candidatas), "Candidatas fichadas")}
+            <ul class="datos">
+              <li>Fichas con texto en español e inglés: ${d.total - d.incompletas.length} de ${d.total}${d.incompletas.length ? " (incompletas: " + lista(d.incompletas) + ")" : ""}</li>
+              <li>Guías: ${d.contenido.guias} · Glosario: ${d.contenido.glosario} términos · Novedades: ${d.contenido.novedades}</li>
+            </ul>
+
+            <h2>Qué queda por fichar</h2>
+            <p class="nota">Candidatas de la criba de OSINT Framework que aún no tienen ficha. El cruce es por nombre y web, así que es
+            aproximado: alguna puede estar hecha con otro nombre o haberse descartado al investigarla.</p>
+            ${
+              d.criba.disponible
+                ? d.criba.porPrioridad
+                    .map(
+                      (p) => `<details ${p.prioridad !== "baja" ? "open" : ""}>
+                        <summary>Prioridad ${esc(p.prioridad)}: ${p.pendientes.length} pendientes de ${p.total}</summary>
+                        <p class="nombres">${p.pendientes.map(esc).join(" · ") || "Ninguna."}</p></details>`,
+                    )
+                    .join("")
+                : "<p>No está el archivo de la criba.</p>"
+            }
+            ${d.criba.enDuda.length ? `<p class="datos"><strong>En duda</strong> (no se publican hasta decidirlo): ${lista(d.criba.enDuda)}.</p>` : ""}
+
+            <h2>Reparto de las fichas</h2>
+            <h3>Por categoría</h3>
+            <ul class="barras">${d.reparto.categoria
+              .map(([k, n]) => `<li><span>${esc(k)}</span>${barra(pct(n, maxCat), k)}<span class="num">${n}</span></li>`)
+              .join("")}</ul>
+            <div class="columnas">
+              <div><h3>Estado</h3>${datos(d.reparto.estado)}</div>
+              <div><h3>Precio</h3>${datos(d.reparto.precio)}</div>
+              <div><h3>Nivel</h3>${datos(d.reparto.nivel)}</div>
+              <div><h3>Plataforma</h3>${datos(d.reparto.plataforma)}</div>
+            </div>
+            <ul class="datos">
+              <li>Código abierto: ${d.codigoAbierto} (${pct(d.codigoAbierto, d.total)} %)</li>
+              <li>Piden cuenta: ${d.piden.cuenta} (${pct(d.piden.cuenta, d.total)} %) · Piden clave de API: ${d.piden.api}</li>
+            </ul>
+
+            <h2>Calidad y mantenimiento</h2>
+            <ul class="datos">
+              <li>Sin ningún tutorial: ${d.calidad.sinTutoriales.length}${d.calidad.sinTutoriales.length ? " (" + lista(d.calidad.sinTutoriales) + ")" : ""}</li>
+              <li>Sin tutorial en español: ${d.calidad.sinTutorialEs} de ${d.total}</li>
+              <li>Comprobadas hace más de 90 días: ${d.calidad.porComprobar.length}${d.calidad.porComprobar.length ? " (" + lista(d.calidad.porComprobar) + ")" : ""}${
+                d.calidad.masAntigua ? ` · La comprobación más antigua es del ${esc(d.calidad.masAntigua.fecha)} (${esc(d.calidad.masAntigua.nombre)}).` : ""
+              }</li>
+              <li>Sin mantener o desaparecidas: ${
+                d.calidad.noActivas.length ? d.calidad.noActivas.map((h) => `${esc(h.nombre)} (${esc(h.estado)})`).join(", ") : "ninguna"
+              }</li>
+              <li>Webs que el revisor de enlaces no comprueba porque bloquean a robots: ${d.calidad.ignorados}</li>
+            </ul>`;
+        })
+        .catch(() => {
+          document.getElementById("panel").innerHTML = '<p class="suave">No se han podido cargar los datos (/panel.json).</p>';
+        });
+    </script>
+  </body>
+</html>
