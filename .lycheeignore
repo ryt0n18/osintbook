@@ -46,3 +46,6 @@
 ^https://www\.sec\.gov/edgar/search/?$
 # etherscan.io: protección contra robots, responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://etherscan\.io/.*$
+
+# who.is: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://who\.is/?$
