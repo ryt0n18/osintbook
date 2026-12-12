@@ -1,0 +1,32 @@
+nombre: ZoomEye
+web: https://www.zoomeye.ai
+repo: https://github.com/zoomeye-ai/ZoomEye-python
+categorias: [ip-infraestructura, buscadores]
+plataformas: [web, cli, linux]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "3.0.1"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip3 install zoomeyeai"]
+    fuente: https://github.com/zoomeye-ai/ZoomEye-python
+tutoriales:
+  - titulo: "zoomeye (guía de uso en x-cmd)"
+    url: https://www.x-cmd.com/es/pkg/zoomeye
+    idioma: es
+    tipo: texto
+    autor: x-cmd
+  - titulo: "Using ZoomEye to discover convenient tools: OSINT-driven reconnaissance for security researchers"
+    url: https://dev.to/rrrowan/using-zoomeye-to-discover-convenient-tools-osint-driven-reconnaissance-for-security-researchers-2b7i
+    idioma: en
+    tipo: texto
+    autor: rrrowan
+relacionadas: [shodan, censys]
+alternativas: [shodan, censys]

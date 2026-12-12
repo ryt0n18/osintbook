@@ -18,6 +18,17 @@
 # shodan.io: su protección contra robots responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://www\.shodan\.io/?$
 
+# nerdydata.com: responde 403 a cualquier cliente automático. Funciona en el navegador (2026-12-12).
+^https://www\.nerdydata\.com/?$
+^https://www\.nerdydata\.com/reports/new$
+# epieos.com: responde 403 a cualquier cliente automático (Cloudflare). Existe; no se pudo abrir con robots (2026-12-12).
+^https://epieos\.com/?$
+
+# intel.arkm.com: responde 403 a clientes automáticos y redirige a arkm.com (2026-12-12).
+^https://intel\.arkm\.com/?$
+
+# blockchair.com: responde 401 a clientes automáticos; su API sí responde (2026-12-12).
+^https://blockchair\.com/?$
 # censys.com y platform.censys.io: responden 403 a cualquier cliente automático. Funcionan en el navegador (2026-12-12).
 ^https://censys\.com/?$
 ^https://platform\.censys\.io/?$
@@ -37,3 +48,5 @@
 # opensecrets.org: responde 403 a cualquier cliente automático (raíz y descargas). Funciona en el navegador (2026-12-12).
 ^https://www\.opensecrets\.org/?$
 ^https://www\.opensecrets\.org/bulk-data/?$
+# etherscan.io: protección contra robots, responde 403 a la CI. Funciona en el navegador (2026-12-12).
+^https://etherscan\.io/.*$
