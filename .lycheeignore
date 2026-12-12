@@ -17,3 +17,7 @@
 
 # shodan.io: su protección contra robots responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://www\.shodan\.io/?$
+
+# nerdydata.com: responde 403 a cualquier cliente automático. Funciona en el navegador (2026-12-12).
+^https://www\.nerdydata\.com/?$
+^https://www\.nerdydata\.com/reports/new$
