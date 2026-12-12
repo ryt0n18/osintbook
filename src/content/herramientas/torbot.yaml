@@ -1,0 +1,33 @@
+nombre: TorBot
+web: https://owasp.org/www-project-torbot/
+repo: https://github.com/DedSecInside/TorBot
+categorias: [dark-web, utilidades]
+plataformas: [cli, linux]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: [tor]
+nivel: intermedio
+riesgo: alto
+ambito: global
+estado: activa
+ultima_version: "4.4.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["python3 -m venv .venv", "source .venv/bin/activate", "python -m pip install --upgrade pip", "python -m pip install -r requirements.txt", "python -m pip install -e ."]
+    fuente: https://github.com/DedSecInside/TorBot#local-setup
+descargas: []
+tutoriales:
+  - titulo: "TorBot: página del proyecto"
+    url: https://owasp.org/www-project-torbot/
+    idioma: en
+    tipo: texto
+    autor: OWASP
+  - titulo: "Introducción a la investigación de la dark web orientada a la ciberseguridad"
+    url: https://www.eset.com/blog/es/hogar/seguridad-digital/introduccion-investigacion-darkweb-orientada-ciberseguridad
+    idioma: es
+    tipo: texto
+    autor: Mario Micucci (ESET)
+relacionadas: [ahmia, onioff]
+alternativas: []
