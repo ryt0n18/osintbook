@@ -1,0 +1,21 @@
+nombre: Twitonomy
+web: https://www.twitonomy.com/
+categorias: [redes-sociales]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "SMToolbox: improve your Twitter insights with Twitonomy"
+    url: https://www.socialmediatoday.com/news/smtoolbox-improve-your-twitter-insights-with-twitonomy/460355/
+    idioma: en
+    tipo: texto
+    autor: Social Media Today
+relacionadas: [sherlock]
+alternativas: []

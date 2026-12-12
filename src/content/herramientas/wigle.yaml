@@ -1,0 +1,29 @@
+nombre: WiGLE
+web: https://wigle.net/
+categorias: [wifi-radio, geolocalizacion]
+plataformas: [web, android]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: intermedio
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+descargas:
+  - plataforma: android
+    url: https://play.google.com/store/apps/details?id=net.wigle.wigleandroid
+tutoriales:
+  - titulo: "Integrating wireless data into your OSINT investigations"
+    url: https://maltego.com/blog/integrating-wireless-data-into-your-osint-investigations
+    idioma: en
+    tipo: texto
+    autor: Maltego
+  - titulo: "WiGLE FAQ"
+    url: https://wigle.net/faq
+    idioma: en
+    tipo: texto
+    autor: WiGLE
+relacionadas: [openstreetmap]
+alternativas: []

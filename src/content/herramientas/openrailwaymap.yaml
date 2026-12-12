@@ -1,0 +1,22 @@
+nombre: OpenRailwayMap
+web: https://www.openrailwaymap.org/
+repo: https://github.com/OpenRailwayMap/OpenRailwayMap
+categorias: [transporte, mapas-satelite]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "OpenRailwayMap"
+    url: https://wiki.openstreetmap.org/wiki/OpenRailwayMap
+    idioma: en
+    tipo: texto
+    autor: OpenStreetMap Wiki
+relacionadas: [openstreetmap]
+alternativas: []

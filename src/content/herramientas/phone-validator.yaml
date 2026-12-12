@@ -1,0 +1,26 @@
+nombre: Phone Validator
+web: https://www.phonevalidator.com/
+categorias: [telefonos]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "How to tell a cell phone from a landline"
+    url: https://www.phonevalidator.com/resources/cell-phone-or-landline
+    idioma: en
+    tipo: texto
+    autor: PhoneValidator
+  - titulo: "Phone validation vs. verification"
+    url: https://www.phonevalidator.com/resources/phone-validation-vs-verification
+    idioma: en
+    tipo: texto
+    autor: PhoneValidator
+relacionadas: []
+alternativas: []
