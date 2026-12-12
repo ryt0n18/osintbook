@@ -1,0 +1,16 @@
+nombre: PublicWWW
+web: https://publicwww.com/
+categorias: [codigo-fuente, buscadores]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales: []
+relacionadas: [nerdydata, urlscan-io]
+alternativas: [nerdydata]
