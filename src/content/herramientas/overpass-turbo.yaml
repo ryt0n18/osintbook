@@ -1,0 +1,38 @@
+nombre: Overpass Turbo
+web: https://overpass-turbo.eu
+repo: https://github.com/tyrasd/overpass-turbo
+categorias: [geolocalizacion, mapas-satelite]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "último commit del 2026-12-01"
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Overpass turbo/Wizard"
+    url: https://wiki.openstreetmap.org/wiki/Overpass_turbo/Wizard
+    idioma: en
+    tipo: texto
+    autor: "Comunidad de OpenStreetMap (wiki)"
+  - titulo: "Overpass turbo/Wizard (versión en español)"
+    url: https://wiki.openstreetmap.org/wiki/ES:Overpass_turbo/Wizard
+    idioma: es
+    tipo: texto
+    autor: "Comunidad de OpenStreetMap (wiki)"
+  - titulo: "Overpass turbo/Examples"
+    url: https://wiki.openstreetmap.org/wiki/Overpass_turbo/Examples
+    idioma: en
+    tipo: texto
+    autor: "Comunidad de OpenStreetMap (wiki)"
+  - titulo: "Overpass turbo (tutorial)"
+    url: https://docs.mapbox.com/help/tutorials/overpass-turbo
+    idioma: en
+    tipo: texto
+    autor: Mapbox
+relacionadas: [openstreetmap, openinframap]
+alternativas: []

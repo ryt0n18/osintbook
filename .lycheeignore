@@ -89,3 +89,6 @@
 ^https://blockscan\.com/?$
 ^https://whois\.domaintools\.com/?$
 ^https://www\.stationx\.net/how-to-use-maltego/?$
+
+# map.baidu.com: responde 403 a consultas automáticas (curl, 2026-12-12); la web oficial existe.
+^https://map\.baidu\.com/?$
