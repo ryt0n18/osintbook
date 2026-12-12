@@ -45,11 +45,6 @@ tutoriales:
     idioma: en
     tipo: texto
     autor: Tactical Tech (Exposing the Invisible)
-  - titulo: "Work with Open-Source Intelligence (Part 1): Extracting information from online images"
-    url: https://resources.rsf.org/work-with-open-source-intelligence-part-1-extracting-information-from-online-images/
-    idioma: en
-    tipo: texto
-    autor: Reporters Without Borders (RSF)
   - titulo: "Ver y editar metadatos de archivos con ExifTool en Linux y Windows"
     url: https://www.solvetic.com/tutoriales/article/3885-ver-editar-metadatos-de-archivos-exiftool-linux-windows/
     idioma: es
