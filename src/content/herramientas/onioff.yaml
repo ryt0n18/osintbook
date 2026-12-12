@@ -1,0 +1,32 @@
+nombre: ONIOFF
+repo: https://github.com/k4m4/onioff
+categorias: [dark-web, utilidades]
+plataformas: [cli, linux]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: [tor]
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: sin-mantener
+ultima_version: "2.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["git clone https://github.com/k4m4/onioff.git", "cd onioff", "pip3 install -r requirements.txt"]
+    fuente: https://github.com/k4m4/onioff#installation
+descargas: []
+tutoriales:
+  - titulo: "ONIOFF: documentación del repositorio"
+    url: https://github.com/k4m4/onioff
+    idioma: en
+    tipo: texto
+    autor: Nikolaos Kamarinakis (k4m4)
+  - titulo: "Introducción a la investigación de la dark web orientada a la ciberseguridad"
+    url: https://www.eset.com/blog/es/hogar/seguridad-digital/introduccion-investigacion-darkweb-orientada-ciberseguridad
+    idioma: es
+    tipo: texto
+    autor: Mario Micucci (ESET)
+relacionadas: [torbot, ahmia]
+alternativas: []
