@@ -2,7 +2,7 @@ nombre: Crunchbase
 web: https://www.crunchbase.com
 categorias: [empresas-finanzas]
 plataformas: [web]
-precio: freemium
+precio: pago
 codigo_abierto: false
 licencia: servicio
 requiere: [cuenta]
