@@ -1,0 +1,23 @@
+nombre: Current Location
+web: https://current-location.com/
+categorias: [imagenes-video, geolocalizacion]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Photo mapping"
+    url: https://www.openstreetmap.org/wiki/Photo_mapping
+    idioma: en
+    tipo: texto
+    autor: OpenStreetMap Wiki
+relacionadas: [openstreetmap, google-maps]
+alternativas: [google-maps]

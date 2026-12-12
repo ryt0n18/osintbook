@@ -1,0 +1,28 @@
+nombre: National Sex Offender Public Website (NSOPW)
+web: https://www.nsopw.gov/
+categorias: [gobierno-registros]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: US
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "NSOPW fact sheet"
+    url: https://smart.ojp.gov/nsopw-fact-sheet
+    idioma: en
+    tipo: texto
+    autor: Oficina SMART del Departamento de Justicia de EE. UU.
+  - titulo: "NSOPW: preguntas frecuentes"
+    url: https://www.nsopw.gov/faqs
+    idioma: en
+    tipo: texto
+    autor: NSOPW (Departamento de Justicia de EE. UU.)
+relacionadas: [bop-inmate-locator, judyrecords]
+alternativas: []

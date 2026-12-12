@@ -1,0 +1,28 @@
+nombre: EXIFEditor
+web: https://exifeditor.io
+categorias: [documentos-metadatos, imagenes-video]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Edición de datos y metadatos"
+    url: https://privacyguides.org/es/data-redaction/
+    idioma: es
+    tipo: texto
+    autor: Privacy Guides
+  - titulo: "Los datos EXIF en las fotos compartidas pueden comprometer tu privacidad"
+    url: https://proton.me/es-es/blog/exif-data
+    idioma: es
+    tipo: texto
+    autor: Proton
+relacionadas: [exiftool, forensically]
+alternativas: [exiftool]

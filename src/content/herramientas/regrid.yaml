@@ -1,0 +1,28 @@
+nombre: Regrid
+web: https://regrid.com
+categorias: [gobierno-registros, mapas-satelite]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: intermedio
+riesgo: alto
+ambito: US
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Filter Data Tutorial"
+    url: https://regrid.com/tutorials/filter-data
+    idioma: en
+    tipo: texto
+    autor: Regrid
+  - titulo: "Parcel API endpoints"
+    url: https://support.regrid.com/api/parcel-api-endpoints
+    idioma: en
+    tipo: texto
+    autor: Regrid
+relacionadas: [openstreetmap, google-earth]
+alternativas: [openstreetmap]

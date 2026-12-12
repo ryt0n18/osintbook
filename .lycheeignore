@@ -89,3 +89,8 @@
 ^https://blockscan\.com/?$
 ^https://whois\.domaintools\.com/?$
 ^https://www\.stationx\.net/how-to-use-maltego/?$
+
+# lenso.ai: responde 403 a los robots (curl sin navegador) pero funciona en el navegador (2026-12-12).
+^https://lenso\.ai/?$
+^https://lenso\.ai/en/blog/guides/how-to-use-lensoai-a-simple-tutorial-to-reverse-image-search-on-desktop-and-phone$
+^https://lenso\.ai/en/blog/guides/reverse-image-search-how-to-search-by-image$

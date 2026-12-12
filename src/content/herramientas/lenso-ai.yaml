@@ -1,0 +1,28 @@
+nombre: Lenso.ai
+web: https://lenso.ai/
+categorias: [imagenes-video, personas-usuarios]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "How to Use lenso.ai – a Simple Tutorial to Reverse Image Search on Desktop and Phone"
+    url: https://lenso.ai/en/blog/guides/how-to-use-lensoai-a-simple-tutorial-to-reverse-image-search-on-desktop-and-phone
+    idioma: en
+    tipo: texto
+    autor: Lenso.ai
+  - titulo: "Reverse image search: how to search by image"
+    url: https://lenso.ai/en/blog/guides/reverse-image-search-how-to-search-by-image
+    idioma: en
+    tipo: texto
+    autor: Lenso.ai
+relacionadas: [tineye, yandex-images, google-images]
+alternativas: [tineye]
