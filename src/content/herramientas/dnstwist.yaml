@@ -1,0 +1,46 @@
+nombre: dnstwist
+web: https://dnstwist.it
+repo: https://github.com/elceef/dnstwist
+categorias: [dominios-dns, inteligencia-amenazas]
+plataformas: [linux, macos, windows, cli, docker, web]
+precio: gratis
+codigo_abierto: true
+licencia: Apache-2.0
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: sin-mantener
+ultima_version: "20250130"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install dnstwist[full]"]
+    fuente: https://github.com/elceef/dnstwist#installation
+  - plataforma: macos
+    comandos: ["brew install dnstwist"]
+    fuente: https://github.com/elceef/dnstwist#installation
+  - plataforma: windows
+    comandos: ["pip install dnstwist[full]"]
+    fuente: https://github.com/elceef/dnstwist#installation
+  - plataforma: docker
+    comandos: ["docker run -it elceef/dnstwist"]
+    fuente: https://github.com/elceef/dnstwist#installation
+tutoriales:
+  - titulo: "dnstwist: guía de inicio rápido (README oficial)"
+    url: https://github.com/elceef/dnstwist#quick-start-guide
+    idioma: en
+    tipo: texto
+    autor: Marcin Ulikowski
+  - titulo: "dnstwist en Kali Linux: opciones y uso"
+    url: https://www.kali.org/tools/dnstwist
+    idioma: en
+    tipo: texto
+    autor: Kali Linux
+  - titulo: "I Found 48 Phishing Domains in 5 Minutes"
+    url: https://dev.to/lingqian/i-found-48-phishing-domains-in-5-minutes-heres-how-you-can-too-1b2g
+    idioma: en
+    tipo: texto
+    autor: lingqian
+relacionadas: [crt-sh, urlscan-io, virustotal]
+alternativas: [crt-sh]
