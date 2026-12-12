@@ -1,0 +1,48 @@
+nombre: Change Detection
+web: https://changedetection.io
+repo: https://github.com/dgtlmoon/changedetection.io
+categorias: [archivo-web, utilidades]
+plataformas: [web, docker, linux, macos, windows, extension]
+precio: gratis
+codigo_abierto: true
+licencia: Apache-2.0
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "0.71.3"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: docker
+    comandos: ['docker run -d --restart always -p "127.0.0.1:5000:5000" -v datastore-volume:/datastore --name changedetection.io docker.io/dgtlmoon/changedetection.io']
+    fuente: https://github.com/dgtlmoon/changedetection.io#docker
+  - plataforma: linux
+    comandos: ["pip3 install changedetection.io", "changedetection.io -d /path/to/empty/data/dir -p 5000"]
+    fuente: https://github.com/dgtlmoon/changedetection.io#python-pip
+  - plataforma: macos
+    comandos: ["pip3 install changedetection.io", "changedetection.io -d /path/to/empty/data/dir -p 5000"]
+    fuente: https://github.com/dgtlmoon/changedetection.io#python-pip
+descargas:
+  - plataforma: extension
+    url: https://chromewebstore.google.com/detail/changedetectionio-website/kefcfmgmlhmankjmnbijimhofdjekbop
+  - plataforma: windows
+    url: https://github.com/dgtlmoon/changedetection.io/wiki/Microsoft-Windows
+tutoriales:
+  - titulo: "Tutoriales y guías de changedetection.io"
+    url: https://changedetection.io/tutorials
+    idioma: en
+    tipo: texto
+    autor: changedetection.io
+  - titulo: "How to monitor keywords on any website"
+    url: https://changedetection.io/tutorial/how-monitor-keywords-any-website
+    idioma: en
+    tipo: texto
+    autor: changedetection.io
+  - titulo: "Wiki oficial de changedetection.io"
+    url: https://github.com/dgtlmoon/changedetection.io/wiki
+    idioma: en
+    tipo: texto
+    autor: changedetection.io
+relacionadas: [wayback-machine, urlscan-io]
+alternativas: [visualping]
