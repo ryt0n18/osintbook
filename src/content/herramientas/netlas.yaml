@@ -1,0 +1,31 @@
+nombre: Netlas
+web: https://netlas.io/
+categorias: [ip-infraestructura, dominios-dns]
+plataformas: [web, cli]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: cli
+    comandos: ["pip install netlas"]
+    fuente: https://github.com/netlas-io/netlas-python#installation
+descargas: []
+tutoriales:
+  - titulo: "Netlas: documentación oficial"
+    url: https://docs.netlas.io/
+    idioma: en
+    tipo: texto
+    autor: Netlas
+  - titulo: "Netlas Python SDK y CLI: instalación y uso (repositorio oficial)"
+    url: https://github.com/netlas-io/netlas-python
+    idioma: en
+    tipo: texto
+    autor: Netlas
+relacionadas: [shodan, criminal-ip, dnsdumpster]
+alternativas: [shodan]

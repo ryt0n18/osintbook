@@ -1,0 +1,36 @@
+nombre: Wappalyzer
+web: https://www.wappalyzer.com/
+categorias: [dominios-dns, utilidades]
+plataformas: [web, extension]
+precio: freemium
+codigo_abierto: false
+licencia: propietaria
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "6.12.9"
+comprobada: 2026-12-12
+instalacion: []
+descargas:
+  - plataforma: extension
+    url: https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg
+tutoriales:
+  - titulo: "Wappalyzer: documentación oficial"
+    url: https://www.wappalyzer.com/docs/
+    idioma: en
+    tipo: texto
+    autor: Wappalyzer
+  - titulo: "Esta extensión para Chrome y Firefox identifica todas las tecnologías usadas en los sitios web que visitas"
+    url: https://www.genbeta.com/herramientas/esta-extension-para-chrome-y-firefox-identifica-todas-las-tecnologias-usadas-en-los-sitios-web-que-visitas/amp
+    idioma: es
+    tipo: texto
+    autor: Genbeta
+  - titulo: "¿Qué es Wappalyzer? (ciberseguridad)"
+    url: https://keepcoding.io/blog/que-es-wappalyzer-ciberseguridad
+    idioma: es
+    tipo: texto
+    autor: KeepCoding
+relacionadas: [dnsdumpster, similarweb, criminal-ip]
+alternativas: [similarweb]

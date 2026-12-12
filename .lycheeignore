@@ -54,6 +54,8 @@
 # etherscan.io: protección contra robots, responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://etherscan\.io/.*$
 
+# centralops.net: corta la conexión a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://centralops\.net/.*$
 # hackertarget.com: la página de DNS inverso responde 403 a clientes automáticos (Cloudflare). Funciona en el navegador (2026-12-12).
 ^https://hackertarget\.com/reverse-dns-lookup/?$
 # phishtank.com: responde 403 a los clientes automáticos (curl y lectores de páginas). La API de consulta sí responde (2026-12-12).
@@ -65,5 +67,16 @@
 # scholar.google.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://scholar\.google\.com/.*$
 
+# viewdns.info: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://viewdns\.info/.*$
+
+# duckduckgo.com: a veces no responde a tiempo a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://duckduckgo\.com/?$
 # exiftool.org: no responde a tiempo a la CI de GitHub desde el 2026-12-12. Funciona en el navegador.
 ^https://exiftool\.org/.*$
+
+# mojeek.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://(www\.|blog\.)?mojeek\.com/.*$
+
+# docs.domaintools.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://docs\.domaintools\.com/.*$
