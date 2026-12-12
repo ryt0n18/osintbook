@@ -1,7 +1,7 @@
 # OsintBook — normas del proyecto
 
 > **v1.1, aprobada por Álvaro el 2026-12-05** (v1: 2026-12-03; v1.1: un único aviso de responsabilidad en vez de
-> avisos de ética en cada ficha, y campo `descargas`). Cualquier cambio de estas normas se hace **solo mediante un PR**
+> avisos de ética en cada ficha, y campo `descargas`; 2026-12-12: `AdSlot` usa `tamano`, sin «ñ»). Cualquier cambio de estas normas se hace **solo mediante un PR**
 > que toque únicamente este archivo (y los documentos que repiten la norma), avisando a la otra persona.
 
 Este archivo lo leen los dos Claudes (el de Álvaro y el de Jose) al arrancar. Manda sobre cualquier otra
@@ -217,7 +217,7 @@ Solo datos reservados o claramente ficticios:
 ## 10. Anuncios
 
 - Apagados hasta que se decida en `docs/PLAN.md` (fase F4). Interruptor único: `config/anuncios.ts`.
-- `<AdSlot tamaño="…">` reserva siempre su hueco (sin saltos de maquetación). Sitios permitidos: lateral,
+- `<AdSlot tamano="…">` (sin «ñ»: `astro check` no admite atributos con caracteres no ASCII) reserva siempre su hueco (sin saltos de maquetación). Sitios permitidos: lateral,
   entre secciones largas y al final de la ficha. Nunca dentro de bloques de código ni antes del primer
   párrafo.
 - Nada de anuncios en las páginas de ética, retirada ni legales.

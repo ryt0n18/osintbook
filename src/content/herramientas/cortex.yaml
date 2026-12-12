@@ -1,0 +1,43 @@
+nombre: Cortex
+web: https://strangebee.com/cortex/
+repo: https://github.com/TheHive-Project/Cortex
+categorias: [inteligencia-amenazas, frameworks-automatizacion]
+plataformas: [linux, docker, web]
+precio: gratis
+codigo_abierto: true
+licencia: AGPL-3.0-only
+requiere: [api]
+nivel: avanzado
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "4.2.0"
+comprobada: 2026-12-05
+instalacion:
+  - plataforma: linux
+    comandos:
+      - "wget -O /tmp/cortex_4.2.0-1_all.deb https://cortex.download.strangebee.com/4.2/deb/cortex_4.2.0-1_all.deb"
+      - "sudo apt-get install /tmp/cortex_4.2.0-1_all.deb"
+    fuente: https://docs.strangebee.com/cortex/installation-and-configuration/step-by-step-guide/#step-51-install-cortex
+  - plataforma: docker
+    comandos:
+      - "git clone https://github.com/StrangeBeeCorp/docker.git"
+      - "cd docker/prod1-cortex"
+      - "bash ./scripts/init.sh"
+      - "docker compose up -d"
+      - "docker compose ps"
+    fuente: https://docs.strangebee.com/cortex/installation-and-configuration/run-cortex-with-docker/#deploy-cortex-with-docker-compose
+descargas: []
+tutoriales:
+  - titulo: "TheHive and Cortex: DomainTools Iris App"
+    url: https://docs.domaintools.com/integrations/thehive/thehive-cortex/
+    idioma: en
+    tipo: texto
+    autor: "DomainTools"
+  - titulo: "It all starts with a [SPAM] email"
+    url: https://blog.apnic.net/2019/10/29/it-all-starts-with-a-spam-email/
+    idioma: en
+    tipo: texto
+    autor: "Imtiaz Rahman (APNIC Blog)"
+relacionadas: [intelowl]
+alternativas: [intelowl]

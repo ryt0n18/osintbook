@@ -1,0 +1,40 @@
+nombre: Maltego
+web: https://www.maltego.com
+categorias: [analisis-visualizacion, frameworks-automatizacion, personas-usuarios]
+plataformas: [windows, macos, linux]
+precio: freemium
+codigo_abierto: false
+licencia: propietaria
+requiere: [cuenta]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "4.14.1"
+comprobada: 2026-12-05
+instalacion: []
+descargas:
+  - plataforma: windows
+    url: https://www.maltego.com/downloads/
+  - plataforma: macos
+    url: https://www.maltego.com/downloads/
+  - plataforma: linux
+    url: https://www.maltego.com/downloads/
+tutoriales:
+  - titulo: "Beginners' Guide | Setting up Basic and Basic+ plan"
+    url: https://www.maltego.com/blog/beginners-guide-to-maltego-setting-up-maltego-community-edition-ce/
+    idioma: en
+    tipo: texto
+    autor: "Maltego"
+  - titulo: "How to Use Maltego: A Beginner's Guide to OSINT Analysis"
+    url: https://www.stationx.net/how-to-use-maltego/
+    idioma: en
+    tipo: texto
+    autor: "Richard Dezso (StationX)"
+  - titulo: "Maltego: Una herramienta de minería de datos – Instalación en GNU/Linux"
+    url: https://blog.desdelinux.net/maltego-herramienta-mineria-datos-instalacion-linux/
+    idioma: es
+    tipo: texto
+    autor: "Jose Albert (DesdeLinux)"
+relacionadas: []
+alternativas: [spiderfoot]

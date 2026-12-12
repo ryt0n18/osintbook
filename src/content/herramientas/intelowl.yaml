@@ -1,0 +1,38 @@
+nombre: IntelOwl
+web: https://intelowlproject.github.io
+repo: https://github.com/intelowlproject/IntelOwl
+categorias: [inteligencia-amenazas, frameworks-automatizacion, ip-infraestructura]
+plataformas: [linux, docker, web]
+precio: gratis
+codigo_abierto: true
+licencia: AGPL-3.0-only
+requiere: [api]
+nivel: avanzado
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "6.8.0"
+comprobada: 2026-12-05
+instalacion:
+  - plataforma: docker
+    comandos:
+      - "git clone https://github.com/intelowlproject/IntelOwl"
+      - "cd IntelOwl/"
+      - "./initialize.sh"
+      - "./start prod up"
+      - "sudo docker exec -ti intelowl_uwsgi python3 manage.py createsuperuser"
+    fuente: https://intelowlproject.github.io/docs/IntelOwl/installation/#tldr
+descargas: []
+tutoriales:
+  - titulo: "IntelOwl: Open-source threat intelligence management"
+    url: https://www.helpnetsecurity.com/2024/08/14/intelowl-open-source-threat-intelligence-management/
+    idioma: en
+    tipo: texto
+    autor: "Mirko Zorz (Help Net Security)"
+  - titulo: "IntelOwl Project"
+    url: https://archive.fosdem.org/2023/schedule/event/security_intelowl/
+    idioma: en
+    tipo: video
+    autor: "FOSDEM 2023"
+relacionadas: [cortex]
+alternativas: [cortex]
