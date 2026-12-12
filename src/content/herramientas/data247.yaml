@@ -1,0 +1,18 @@
+nombre: Data247
+web: https://www.data247.com
+categorias: [telefonos, personas-usuarios]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: avanzado
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales: []
+relacionadas: []
+alternativas: []
