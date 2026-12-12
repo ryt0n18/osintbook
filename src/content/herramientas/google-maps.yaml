@@ -1,0 +1,34 @@
+nombre: Google Maps
+web: https://www.google.com/maps/
+categorias: [mapas-satelite, geolocalizacion]
+plataformas: [web, android, ios]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+descargas:
+  - plataforma: ios
+    url: https://apps.apple.com/us/app/google-maps/id585027354
+tutoriales:
+  - titulo: "Google Maps"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/google-maps
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Usar Street View en Google Maps"
+    url: https://support.google.com/maps/answer/3093484
+    idioma: en
+    tipo: texto
+    autor: Google
+  - titulo: "OSINT At Home #4: identify a location from a photo or video"
+    url: https://makiuto.github.io/p/osint-at-home-4-identify-a-location-from-a-photo-or-video-geolocation.html
+    idioma: en
+    tipo: texto
+    autor: Makiuto
+relacionadas: [google-earth, openstreetmap]
+alternativas: [openstreetmap, google-earth]

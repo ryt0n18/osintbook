@@ -1,0 +1,32 @@
+nombre: PeeringDB
+web: https://www.peeringdb.com
+repo: https://github.com/peeringdb/peeringdb
+categorias: [ip-infraestructura]
+plataformas: [web, cli]
+precio: gratis
+codigo_abierto: true
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "HOWTO: Get Started with Search in PeeringDB"
+    url: https://docs.peeringdb.com/howto/search/
+    idioma: en
+    tipo: texto
+    autor: PeeringDB
+  - titulo: "HOWTO: Get Started with PeeringDB as a Network Operator"
+    url: https://docs.peeringdb.com/howto/get-started-operator/
+    idioma: en
+    tipo: texto
+    autor: PeeringDB
+  - titulo: "Guía de PeeringDB (en español)"
+    url: https://docs.peeringdb.com/guide/guia_PeeringDB.pdf
+    idioma: es
+    tipo: texto
+    autor: PeeringDB
+relacionadas: [shodan, maxmind-geoip]
+alternativas: []

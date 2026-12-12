@@ -1,0 +1,28 @@
+nombre: ONYPHE
+web: https://www.onyphe.com/
+categorias: [ip-infraestructura, inteligencia-amenazas]
+plataformas: [web]
+precio: pago
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Getting started"
+    url: https://search.onyphe.io/docs/getting-started
+    idioma: en
+    tipo: texto
+    autor: ONYPHE
+  - titulo: "Use-Onyphe: how-to para usar la API desde PowerShell"
+    url: https://github.com/MS-LUF/Use-Onyphe/blob/master/Howto.md
+    idioma: en
+    tipo: texto
+    autor: MS-LUF
+relacionadas: [shodan, censys]
+alternativas: [shodan]
