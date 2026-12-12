@@ -5,6 +5,7 @@ import "../styles/global.css";
 import Cabecera from "../components/Cabecera.astro";
 import Pie from "../components/Pie.astro";
 import { IDIOMA_X_DEFAULT, type Idioma } from "../i18n";
+import { OG_ALTO, OG_ANCHO, rutaImagenSocial } from "../lib/imagen-social";
 import { TEMA_INICIAL } from "../scripts/tema";
 
 interface Props {
@@ -13,11 +14,14 @@ interface Props {
   idioma: Idioma;
   /** URL de esta misma página en cada idioma en que existe. Vacío = página sin equivalentes (p. ej. «/»). */
   alternativas?: Record<Idioma, string>;
+  /** Imagen Open Graph propia (rutaImagenSocial). Sin ella, la de la portada del idioma (issue #44). */
+  imagen?: string;
 }
 
-const { titulo, descripcion, idioma, alternativas = {} } = Astro.props;
+const { titulo, descripcion, idioma, alternativas = {}, imagen = rutaImagenSocial(idioma) } = Astro.props;
 const absoluta = (ruta: string) => new URL(ruta, Astro.site).href;
 const xDefault = alternativas[IDIOMA_X_DEFAULT];
+const canonica = absoluta(Astro.url.pathname);
 ---
 
 <!doctype html>
@@ -30,13 +34,24 @@ const xDefault = alternativas[IDIOMA_X_DEFAULT];
     <!-- Doto va en el titular de cada página: se pide pronto para no saltar al cargar. -->
     <link rel="preload" href="/fuentes/doto-variable.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <!-- Hasta la fase F4 (dominio propio) nada se indexa. -->
     <meta name="robots" content="noindex, nofollow" />
     <title>{titulo}</title>
     <meta name="description" content={descripcion} />
-    <link rel="canonical" href={absoluta(Astro.url.pathname)} />
+    <link rel="canonical" href={canonica} />
     {Object.entries(alternativas).map(([hreflang, ruta]) => <link rel="alternate" hreflang={hreflang} href={absoluta(ruta)} />)}
     {xDefault && <link rel="alternate" hreflang="x-default" href={absoluta(xDefault)} />}
+    <!-- Al compartir el enlace (Open Graph y X/Twitter). Imágenes generadas en el build: src/pages/og/. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OsintBook" />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:url" content={canonica} />
+    <meta property="og:image" content={absoluta(imagen)} />
+    <meta property="og:image:width" content={String(OG_ANCHO)} />
+    <meta property="og:image:height" content={String(OG_ALTO)} />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <Cabecera idioma={idioma} alternativas={alternativas} />

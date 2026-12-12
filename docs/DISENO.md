@@ -140,7 +140,30 @@ símbolo de la web: cabecera, portada y favicon usan el mismo dibujo.
   colores son variables propias (`--logo-*`) que no cambian con el tema.
 - Al lado, el nombre va como texto en Doto (`OSINT_BOOK` en la cabecera), no dentro de la imagen.
 - Dibujo propio. La foto que sirvió de idea (un ojo tras una cerradura) no se usa.
-- Pendiente: `apple-touch-icon` (PNG) e imágenes Open Graph con el logo.
+
+## Imágenes generadas en el build (issue #44)
+
+PNG hechos en cada build desde `LOGO_64`, sin dependencias ni binarios en el repo. Si cambia el logo,
+cambian solas.
+
+| Imagen | Ruta | Qué lleva |
+|---|---|---|
+| `apple-touch-icon` | `/apple-touch-icon.png` (180×180) | El logo a ×2 sobre negro, con margen (iOS redondea las esquinas) |
+| Open Graph de la portada | `/og/<idioma>/portada.png` (1200×630) | Logo, marca y lema (`sitio.lema`) |
+| Open Graph de cada ficha | `/og/<idioma>/<slug>.png` (1200×630) | Logo, marca, nombre de la herramienta y sus categorías |
+
+- Piezas:
+  - `src/lib/png.ts`: lienzo con paleta y codificador PNG con `node:zlib`;
+  - `src/lib/fuente-pixel.ts`: fuente propia de 5×7, solo mayúsculas, sin tildes salvo la Ñ;
+  - `src/lib/imagen-social.ts`: composición de las imágenes;
+  - las rutas `src/pages/apple-touch-icon.png.ts` y `src/pages/og/[idioma]/[nombre].png.ts`.
+- `Base.astro` pone `og:*` y `twitter:card` en todas las páginas. Cada página puede pasar su `imagen`
+  (`rutaImagenSocial(idioma, slug)`); sin ella, usa la de la portada de su idioma.
+- Los textos salen de i18n y del contenido. Solo la marca va escrita en el código.
+- El título usa la letra más grande con la que quepa en dos líneas. Si no cabe ni con la más pequeña,
+  se corta con «...».
+- Un carácter que no está en la fuente sale como espacio. Si una herramienta lo necesita, se añade
+  el glifo a `fuente-pixel.ts`.
 
 ## Fuentes
 
