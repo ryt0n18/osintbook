@@ -1,0 +1,41 @@
+nombre: CyberChef
+web: https://gchq.github.io/CyberChef/
+repo: https://github.com/gchq/CyberChef
+categorias: [utilidades, analisis-visualizacion]
+plataformas: [web, docker]
+precio: gratis
+codigo_abierto: true
+licencia: Apache-2.0
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "11.7.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: docker
+    comandos:
+      - "docker run -it -p 8080:8080 ghcr.io/gchq/cyberchef:latest"
+    fuente: https://github.com/gchq/CyberChef#with-docker
+descargas:
+  - plataforma: web
+    url: https://github.com/gchq/CyberChef/releases
+tutoriales:
+  - titulo: "Cómo usar CyberChef: guía para principiantes"
+    url: https://hackerdna.com/blog/como-usar-cyberchef
+    idioma: es
+    tipo: texto
+    autor: HackerDNA
+  - titulo: "CyberChef Tutorial and Tips"
+    url: https://hackertarget.com/cyberchef-tutorial-tips/
+    idioma: en
+    tipo: texto
+    autor: HackerTarget
+  - titulo: "Hacker tools: CyberChef – The cyber swiss army knife"
+    url: https://intigriti.com/researchers/blog/hacking-tools/hacker-tools-cyberchef/
+    idioma: en
+    tipo: texto
+    autor: Intigriti
+relacionadas: [virustotal, urlscan-io]
+alternativas: []

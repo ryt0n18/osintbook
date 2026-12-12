@@ -1,0 +1,41 @@
+nombre: Google Earth
+web: https://earth.google.com/web/
+categorias: [mapas-satelite, geolocalizacion]
+plataformas: [web, windows, macos, linux, android, ios]
+precio: gratis
+codigo_abierto: false
+licencia: propietaria
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "7.3"
+comprobada: 2026-12-12
+descargas:
+  - plataforma: windows
+    url: https://www.google.com/earth/versions/
+  - plataforma: macos
+    url: https://www.google.com/earth/versions/
+  - plataforma: linux
+    url: https://www.google.com/earth/versions/
+  - plataforma: ios
+    url: https://apps.apple.com/us/app/google-earth/id293622097
+tutoriales:
+  - titulo: "Google Earth Pro"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/google-earth-pro
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Google Earth Historical Imagery"
+    url: https://mcsi-library.readthedocs.io/articles/2022/07/google-earth-historical-imagery/google-earth-historical-imagery.html
+    idioma: en
+    tipo: texto
+    autor: MCSI
+  - titulo: "Verification and Geolocation Tricks and Tips with Google Earth"
+    url: https://bellingcat.com/resources/how-tos/2014/07/09/verification-and-geolocation-tricks-and-tips-with-google-earth
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+relacionadas: [google-maps, suncalc]
+alternativas: [google-maps, openstreetmap]

@@ -1,0 +1,37 @@
+nombre: MISP
+web: https://www.misp-project.org
+repo: https://github.com/MISP/MISP
+categorias: [inteligencia-amenazas, frameworks-automatizacion]
+plataformas: [web, cli, docker, linux]
+precio: gratis
+codigo_abierto: true
+licencia: AGPL-3.0
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "3.0.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip3 install pymisp"]
+    fuente: https://github.com/MISP/PyMISP
+tutoriales:
+  - titulo: "MISP: documentación del proyecto"
+    url: https://www.circl.lu/doc/misp/
+    idioma: en
+    tipo: texto
+    autor: CIRCL
+  - titulo: "MISP quick start"
+    url: https://www.circl.lu/doc/misp/quick-start/
+    idioma: en
+    tipo: texto
+    autor: CIRCL
+  - titulo: "MISP training materials"
+    url: https://github.com/MISP/misp-training
+    idioma: en
+    tipo: curso
+    autor: CIRCL
+relacionadas: [cortex, intelowl, virustotal]
+alternativas: []

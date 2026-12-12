@@ -1,0 +1,32 @@
+nombre: OpenStreetMap
+web: https://www.openstreetmap.org
+repo: https://github.com/openstreetmap/openstreetmap-website
+categorias: [mapas-satelite, geolocalizacion]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: ODbL-1.0
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Overpass turbo"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/overpass-turbo
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Overpass API/Advanced examples"
+    url: https://www.openstreetmap.org/wiki/Overpass_API/Advanced_examples
+    idioma: en
+    tipo: texto
+    autor: OpenStreetMap Wiki
+  - titulo: "Finding Geolocation Leads with Bellingcat's OpenStreetMap Search Tool"
+    url: https://www.bellingcat.com/resources/howi-tos/2023/05/08/finding-geolocation-leads-with-bellingcats-openstreetmap-search-tool/
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+relacionadas: [google-maps, google-earth]
+alternativas: [google-maps]

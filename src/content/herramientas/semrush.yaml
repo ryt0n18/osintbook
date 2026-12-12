@@ -1,0 +1,23 @@
+nombre: SEMrush
+web: https://www.semrush.com/
+categorias: [dominios-dns, analisis-visualizacion]
+plataformas: [web]
+precio: pago
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Semrush: base de conocimiento (oficial)"
+    url: https://www.semrush.com/kb/
+    idioma: en
+    tipo: texto
+    autor: Semrush
+relacionadas: [similarweb, robtex]
+alternativas: [similarweb]

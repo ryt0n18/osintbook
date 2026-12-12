@@ -1,0 +1,26 @@
+nombre: FOCA
+repo: https://github.com/ElevenPaths/FOCA
+categorias: [documentos-metadatos]
+plataformas: [windows]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: sin-mantener
+ultima_version: "3.4.7.1"
+comprobada: 2026-12-12
+instalacion: []
+descargas:
+  - plataforma: windows
+    url: https://github.com/ElevenPaths/FOCA/releases
+tutoriales:
+  - titulo: "¿Cómo utilizar FOCA para extraer y analizar metadatos de una página web o un documento?"
+    url: https://internetpasoapaso.com/analizar-extraer-metadatos-foca/
+    idioma: es
+    tipo: texto
+    autor: Mario José (Internet Paso a Paso)
+relacionadas: [exiftool]
+alternativas: [exiftool]

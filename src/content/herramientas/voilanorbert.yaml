@@ -1,0 +1,23 @@
+nombre: VoilaNorbert
+web: https://www.voilanorbert.com/
+categorias: [correos, empresas-finanzas]
+plataformas: [web, extension]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "VoilaNorbert API"
+    url: https://www.voilanorbert.com/api/
+    idioma: en
+    tipo: texto
+    autor: VoilaNorbert
+relacionadas: [email-format, reacher]
+alternativas: [email-format]

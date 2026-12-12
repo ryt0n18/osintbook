@@ -7,6 +7,7 @@ import Base from "../../../layouts/Base.astro";
 import AdSlot from "../../../components/AdSlot.astro";
 import InsigniasHerramienta from "../../../components/InsigniasHerramienta.astro";
 import MigasDePan, { type Miga } from "../../../components/MigasDePan.astro";
+import SelloHerramienta from "../../../components/SelloHerramienta.astro";
 import PestanasInstalacion from "../../../components/PestanasInstalacion.astro";
 import TarjetaHerramienta from "../../../components/TarjetaHerramienta.astro";
 import Tutoriales from "../../../components/Tutoriales.astro";
@@ -14,6 +15,7 @@ import { IDIOMAS, alternativas, segmento, t, url, type Idioma } from "../../../i
 import { etiqueta } from "../../../lib/etiquetas";
 import { herramientasConFicha, type HerramientaConFicha } from "../../../lib/herramientas";
 import { seccionPublicada } from "../../../lib/secciones";
+import { ICONOS_APARTADO, urlDatosMapa } from "../../../lib/iconos-pixel";
 
 export async function getStaticPaths() {
   const porIdioma = await Promise.all(IDIOMAS.map(async (idioma) => ({ idioma, lista: await herramientasConFicha(idioma) })));
@@ -45,6 +47,8 @@ const migas: Miga[] = [
   ...(seccionPublicada("herramientas") ? [{ texto: etiqueta(idioma, "seccion", "herramientas"), href: url(idioma, "herramientas") }] : []),
   { texto: h.nombre },
 ];
+// Icono de cada apartado del texto (§5.2: siempre los mismos seis y en el mismo orden), como variables CSS.
+const iconosApartado = ICONOS_APARTADO.map((mapa, i) => `--icono-${i + 1}: ${urlDatosMapa(mapa)}`).join("; ");
 const dominio = (enlace: string) => new URL(enlace).hostname.replace(/^www\./, "");
 ---
 
@@ -54,7 +58,10 @@ const dominio = (enlace: string) => new URL(enlace).hostname.replace(/^www\./, "
     <div class="disposicion">
       <article data-pagefind-body>
         <header class="cabecera-ficha marco">
-          <h1>{ficha.data.titulo}</h1>
+          <div class="titulo-ficha">
+            <span class="marco-sello"><SelloHerramienta slug={slug} tamano={48} /></span>
+            <h1>{ficha.data.titulo}</h1>
+          </div>
           <p class="entradilla">{ficha.data.descripcion}</p>
           <InsigniasHerramienta idioma={idioma} herramienta={h} />
           <dl class="datos">
@@ -84,7 +91,7 @@ const dominio = (enlace: string) => new URL(enlace).hostname.replace(/^www\./, "
           }
         </header>
 
-        <div class="texto">
+        <div class="texto" style={iconosApartado}>
           <Content />
         </div>
 
@@ -160,8 +167,112 @@ const dominio = (enlace: string) => new URL(enlace).hostname.replace(/^www\./, "
     list-style: none;
   }
 
+  .titulo-ficha {
+    display: flex;
+    align-items: center;
+    gap: var(--e-4);
+    margin-bottom: var(--e-3);
+  }
+
+  .titulo-ficha h1 {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .marco-sello {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 72px;
+    height: 72px;
+    border: var(--grosor-fuerte) solid var(--tinta);
+    outline: var(--grosor) dashed var(--tenue);
+    outline-offset: -6px;
+    background: var(--panel);
+  }
+
+  /* ---------- Texto de la ficha: más aire y apartados que se vean ---------- */
   .texto {
-    max-width: 70ch;
+    max-width: 95ch;
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .texto :global(h2) {
+    display: flex;
+    align-items: center;
+    gap: var(--e-3);
+    margin: var(--e-7) 0 var(--e-4);
+    padding-bottom: var(--e-3);
+    border-bottom: var(--grosor) dashed var(--tenue);
+    font-size: 1.5rem;
+    color: var(--tinta);
+    text-shadow: var(--brillo);
+  }
+
+  .texto :global(h2:first-child) {
+    margin-top: var(--e-6);
+  }
+
+  /* El icono del apartado sustituye al «//» de los demás títulos. */
+  .texto :global(h2)::before {
+    content: "";
+    flex: none;
+    width: 24px;
+    height: 24px;
+    background: currentColor;
+    mask: var(--icono, none) center / contain no-repeat;
+  }
+
+  .texto :global(h2:nth-of-type(1)) { --icono: var(--icono-1); }
+  .texto :global(h2:nth-of-type(2)) { --icono: var(--icono-2); }
+  .texto :global(h2:nth-of-type(3)) { --icono: var(--icono-3); }
+  .texto :global(h2:nth-of-type(4)) { --icono: var(--icono-4); }
+  .texto :global(h2:nth-of-type(5)) { --icono: var(--icono-5); }
+  .texto :global(h2:nth-of-type(6)) { --icono: var(--icono-6); }
+
+  .texto :global(h3) {
+    margin: var(--e-5) 0 var(--e-3);
+    font-size: 1.125rem;
+  }
+
+  .texto :global(p) {
+    margin: 0 0 var(--e-5);
+  }
+
+  .texto :global(ul),
+  .texto :global(ol) {
+    margin: 0 0 var(--e-5);
+    padding-left: var(--e-5);
+  }
+
+  .texto :global(li) {
+    margin-bottom: var(--e-3);
+    padding-left: var(--e-1);
+  }
+
+  /* Viñetas pixel: un cuadrado en vez del punto redondo. */
+  .texto :global(ul > li)::marker {
+    content: "■  ";
+    font-size: 0.7em;
+    color: var(--suave);
+  }
+
+  .texto :global(strong) {
+    color: var(--tinta);
+  }
+
+  .texto :global(:not(pre) > code) {
+    padding: 1px 6px;
+    border: var(--grosor) solid var(--tenue);
+    background: var(--panel);
+  }
+
+  .texto :global(pre) {
+    margin: var(--e-4) 0 var(--e-5);
+    padding: var(--e-4);
+    line-height: 1.6;
+    border-left: var(--grosor-fuerte) solid var(--tinta);
   }
 
   /* Bloques de código del texto: que no desborden en pantallas estrechas. */

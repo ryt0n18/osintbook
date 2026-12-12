@@ -1,0 +1,428 @@
+<!doctype html>
+<!--
+  Panel interno y TEMPORAL del proyecto (Álvaro y Jose). Pinta /panel.json, que Astro recalcula en cada build
+  (src/pages/panel.json.ts). Está fuera de la web a propósito: sin enlace desde ella, sin indexar y sin buscador.
+  Se borra, junto con src/pages/panel.json.ts, antes de publicar la web (F4).
+-->
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Panel del proyecto · OsintBook</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      try {
+        var t = localStorage.getItem("osintbook-tema");
+        if (t === "claro" || t === "oscuro") document.documentElement.dataset.tema = t;
+      } catch (e) {}
+    </script>
+    <style>
+      @font-face {
+        font-family: "Doto";
+        src: url("/fuentes/doto-variable.woff2") format("woff2");
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Share Tech Mono";
+        src: url("/fuentes/share-tech-mono.ttf") format("truetype");
+        font-display: swap;
+      }
+      :root {
+        color-scheme: dark;
+        --fondo: #000;
+        --tinta: #e8e8e8;
+        --suave: #949494;
+        --tenue: #2a2a2a;
+        --borde: #d9d9d9;
+      }
+      @media (prefers-color-scheme: light) {
+        :root:not([data-tema="oscuro"]) {
+          color-scheme: light;
+          --fondo: #f2f2f0;
+          --tinta: #0a0a0a;
+          --suave: #5c5c5c;
+          --tenue: #bdbdbd;
+          --borde: #0a0a0a;
+        }
+      }
+      :root[data-tema="claro"] {
+        color-scheme: light;
+        --fondo: #f2f2f0;
+        --tinta: #0a0a0a;
+        --suave: #5c5c5c;
+        --tenue: #bdbdbd;
+        --borde: #0a0a0a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--fondo);
+        color: var(--tinta);
+        font: 0.9375rem/1.6 "Share Tech Mono", ui-monospace, monospace;
+      }
+      main {
+        max-width: 1320px;
+        margin-inline: auto;
+        padding: 32px 16px 64px;
+      }
+      h1,
+      h2 {
+        font-family: "Doto", "Share Tech Mono", monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        margin: 0 0 12px;
+      }
+      h1 {
+        font-size: clamp(1.75rem, 5vw, 3rem);
+      }
+      h2 {
+        font-size: 1.25rem;
+        margin-top: 48px;
+      }
+      h2::before {
+        content: "// ";
+        color: var(--suave);
+      }
+      h3 {
+        font-size: 0.9375rem;
+        margin: 16px 0 6px;
+      }
+      a {
+        color: inherit;
+      }
+      .suave,
+      .nota {
+        color: var(--suave);
+        font-size: 0.8125rem;
+      }
+      .cifras {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 12px;
+        margin: 16px 0 24px;
+      }
+      .cifra {
+        border: 1px solid var(--borde);
+        outline: 1px dashed var(--tenue);
+        outline-offset: -4px;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+      }
+      .cifra strong {
+        font-family: "Doto", monospace;
+        font-size: 2.4rem;
+        line-height: 1.1;
+      }
+      .cifra span {
+        color: var(--suave);
+        font-size: 0.8125rem;
+      }
+      .barra {
+        height: 12px;
+        border: 1px solid var(--borde);
+        margin: 4px 0 16px;
+      }
+      .barra > span {
+        display: block;
+        height: 100%;
+        background: var(--tinta);
+      }
+      .barras {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        gap: 4px;
+      }
+      .barras li {
+        display: grid;
+        grid-template-columns: minmax(12ch, 26ch) minmax(0, 1fr) 4ch;
+        gap: 12px;
+        align-items: center;
+        font-size: 0.8125rem;
+      }
+      .barras .barra {
+        height: 8px;
+        margin: 0;
+      }
+      .barras .num {
+        text-align: right;
+      }
+      .columnas {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 16px;
+      }
+      ul.datos {
+        font-size: 0.8125rem;
+        padding-left: 18px;
+      }
+      details {
+        border: 1px solid var(--tenue);
+        padding: 8px 12px;
+        margin-bottom: 8px;
+      }
+      summary {
+        cursor: pointer;
+      }
+      .nombres {
+        color: var(--suave);
+        font-size: 0.8125rem;
+        margin: 8px 0 0;
+      }
+      .graficos {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 16px;
+        margin: 16px 0;
+      }
+      .tarjeta {
+        border: 1px solid var(--borde);
+        outline: 1px dashed var(--tenue);
+        outline-offset: -4px;
+        padding: 16px;
+      }
+      .tarjeta .cifras {
+        grid-template-columns: 1fr 1fr;
+        margin: 8px 0 12px;
+      }
+      .tarjeta .cifra strong {
+        font-size: 1.8rem;
+      }
+      .tarjeta h3 {
+        margin-top: 0;
+      }
+      .anillo {
+        --p: 0;
+        width: 180px;
+        aspect-ratio: 1;
+        margin: 8px auto 12px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        background:
+          radial-gradient(closest-side, var(--fondo) 72%, transparent 73%),
+          conic-gradient(var(--tinta) calc(var(--p) * 1%), var(--tenue) 0);
+      }
+      .anillo strong {
+        font-family: "Doto", monospace;
+        font-size: 2.6rem;
+      }
+      .tarta {
+        width: 140px;
+        aspect-ratio: 1;
+        margin: 8px auto 12px;
+        border-radius: 50%;
+        background: var(--sectores);
+        -webkit-mask: radial-gradient(closest-side, transparent 55%, #000 56%);
+        mask: radial-gradient(closest-side, transparent 55%, #000 56%);
+      }
+      .leyenda {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        font-size: 0.8125rem;
+        display: grid;
+        gap: 4px;
+      }
+      .leyenda li {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      .leyenda i {
+        flex: none;
+        width: 12px;
+        height: 12px;
+        border: 1px solid var(--borde);
+      }
+      .ritmo {
+        display: flex;
+        align-items: flex-end;
+        gap: 6px;
+        height: 160px;
+        border-bottom: 1px solid var(--borde);
+        padding-top: 20px;
+      }
+      .ritmo div {
+        flex: 1 1 0;
+        max-width: 48px;
+        background: var(--tinta);
+        position: relative;
+        min-height: 2px;
+      }
+      .ritmo div span {
+        position: absolute;
+        top: -18px;
+        left: 0;
+        right: 0;
+        text-align: center;
+        font-size: 0.75rem;
+      }
+      .ritmo-fechas {
+        display: flex;
+        gap: 6px;
+        font-size: 0.6875rem;
+        color: var(--suave);
+      }
+      .ritmo-fechas span {
+        flex: 1 1 0;
+        max-width: 48px;
+        text-align: center;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Panel del proyecto</h1>
+      <p class="nota">
+        Interno y temporal. Se recalcula con cada publicación a partir de lo que hay en <code>main</code>.
+        <span id="generado"></span>
+      </p>
+      <div id="panel"><p class="suave">Cargando datos…</p></div>
+
+      <h2>Enlaces de trabajo</h2>
+      <ul class="datos">
+        <li><a href="https://github.com/users/ryt0n18/projects/1">Tablero de tareas</a></li>
+        <li><a href="https://github.com/ryt0n18/osintbook/pulls">Propuestas abiertas</a></li>
+        <li><a href="https://github.com/ryt0n18/osintbook/issues?q=is%3Aissue+is%3Aopen+%22Decidir+si+entran%22">Herramientas en duda («Decidir si entran»)</a></li>
+        <li><a href="https://github.com/ryt0n18/osintbook/actions">Revisor automático (CI)</a></li>
+        <li><a href="/es/herramientas/">Listado de fichas de la web</a></li>
+      </ul>
+    </main>
+
+    <script>
+      const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+      const pct = (n, de) => (de ? Math.round((n / de) * 100) : 0);
+      const barra = (p, etiqueta) =>
+        `<div class="barra" role="img" aria-label="${esc(etiqueta)}"><span style="width:${Math.min(p, 100)}%"></span></div>`;
+      const lista = (nombres) => (nombres.length ? nombres.map(esc).join(", ") : "ninguna");
+      const datos = (pares) => `<ul class="datos">${pares.map(([k, n]) => `<li>${esc(k)}: ${n}</li>`).join("")}</ul>`;
+
+      // Tonos del monocromo para los sectores (del más fuerte al más suave).
+      const TONOS = ["var(--tinta)", "var(--suave)", "#5c5c5c", "var(--tenue)", "#161616"];
+      const tarta = (titulo, pares) => {
+        const total = pares.reduce((n, [, v]) => n + v, 0) || 1;
+        let acum = 0;
+        const sectores = pares
+          .map(([, v], i) => {
+            const desde = (acum / total) * 100;
+            acum += v;
+            return `${TONOS[i % TONOS.length]} ${desde}% ${(acum / total) * 100}%`;
+          })
+          .join(", ");
+        return `<div class="tarjeta"><h3>${esc(titulo)}</h3>
+          <div class="tarta" style="--sectores: conic-gradient(${sectores})" role="img" aria-label="${esc(titulo)}"></div>
+          <ul class="leyenda">${pares
+            .map(([k, v], i) => `<li><i style="background:${TONOS[i % TONOS.length]}"></i>${esc(k)}: ${v} (${pct(v, total)} %)</li>`)
+            .join("")}</ul></div>`;
+      };
+      const barras = (pares) => {
+        const max = pares[0]?.[1] ?? 1;
+        return `<ul class="barras">${pares
+          .map(([k, n]) => `<li><span>${esc(k)}</span>${barra(pct(n, max), k)}<span class="num">${n}</span></li>`)
+          .join("")}</ul>`;
+      };
+
+      fetch("/panel.json")
+        .then((r) => r.json())
+        .then((d) => {
+          document.getElementById("generado").textContent =
+            "Datos del " + new Date(d.generado).toLocaleString("es-ES", { dateStyle: "long", timeStyle: "short" }) + ".";
+          const hechas = d.criba.candidatas - d.criba.pendientes;
+          const pObjetivo = Math.min(pct(d.total, d.objetivo), 100);
+          const maxDia = Math.max(...d.porDia.map(([, n]) => n), 1);
+          document.getElementById("panel").innerHTML = `
+            <h2>Resumen</h2>
+            <div class="graficos">
+              <div class="tarjeta">
+                <h3>Objetivo: ${d.objetivo} fichas</h3>
+                <div class="anillo" style="--p:${pObjetivo}" role="img" aria-label="${pObjetivo} % del objetivo"><strong>${pObjetivo}%</strong></div>
+                <p class="suave">${d.total} hechas · faltan ${Math.max(d.objetivo - d.total, 0)}</p>
+              </div>
+              <div class="tarjeta">
+                <h3>Criba de OSINT Framework</h3>
+                <div class="anillo" style="--p:${pct(hechas, d.criba.candidatas)}" role="img" aria-label="Candidatas fichadas"><strong>${pct(hechas, d.criba.candidatas)}%</strong></div>
+                <p class="suave">${hechas} de ${d.criba.candidatas} candidatas fichadas · quedan ${d.criba.pendientes}</p>
+              </div>
+              <div class="tarjeta">
+                <h3>En cifras</h3>
+                <div class="cifras">
+                  <div class="cifra"><strong>${d.total}</strong><span>fichas</span></div>
+                  <div class="cifra"><strong>${d.tutoriales}</strong><span>tutoriales</span></div>
+                  <div class="cifra"><strong>${pct(d.codigoAbierto, d.total)}%</strong><span>código abierto</span></div>
+                  <div class="cifra"><strong>${pct(d.piden.cuenta, d.total)}%</strong><span>piden cuenta</span></div>
+                </div>
+                <p class="suave">Texto en español e inglés: ${d.total - d.incompletas.length} de ${d.total}${d.incompletas.length ? " (incompletas: " + lista(d.incompletas) + ")" : ""}.
+                Guías: ${d.contenido.guias} · Glosario: ${d.contenido.glosario} · Novedades: ${d.contenido.novedades}.</p>
+              </div>
+            </div>
+
+            <h2>Ritmo</h2>
+            <p class="nota">Fichas por día de comprobación (el día en que se hicieron o se revisaron por última vez).</p>
+            <div class="ritmo" role="img" aria-label="Fichas por día">${d.porDia
+              .map(([dia, n]) => `<div style="height:${pct(n, maxDia)}%" title="${esc(dia)}: ${n}"><span>${n}</span></div>`)
+              .join("")}</div>
+            <div class="ritmo-fechas">${d.porDia.map(([dia]) => `<span>${esc(dia.slice(5))}</span>`).join("")}</div>
+
+            <h2>Reparto de las fichas</h2>
+            <div class="graficos">
+              ${tarta("Estado", d.reparto.estado)}
+              ${tarta("Precio", d.reparto.precio)}
+              ${tarta("Nivel", d.reparto.nivel)}
+            </div>
+            <div class="graficos">
+              <div class="tarjeta"><h3>Por categoría</h3>${barras(d.reparto.categoria)}</div>
+              <div class="tarjeta"><h3>Por plataforma</h3>${barras(d.reparto.plataforma)}</div>
+            </div>
+
+            <h2>Qué queda por fichar</h2>
+            <p class="nota">Candidatas de la criba de OSINT Framework que aún no tienen ficha. El cruce es por nombre y web, así que es
+            aproximado: alguna puede estar hecha con otro nombre o haberse descartado al investigarla.</p>
+            ${
+              d.criba.disponible
+                ? `<div class="tarjeta">${barras(d.criba.porPrioridad.map((p) => ["Prioridad " + p.prioridad, p.pendientes.length]))}</div>` +
+                  d.criba.porPrioridad
+                    .map(
+                      (p) => `<details ${p.prioridad === "alta" ? "open" : ""}>
+                        <summary>Prioridad ${esc(p.prioridad)}: ${p.pendientes.length} pendientes de ${p.total}</summary>
+                        <p class="nombres">${p.pendientes.map(esc).join(" · ") || "Ninguna."}</p></details>`,
+                    )
+                    .join("")
+                : "<p>No está el archivo de la criba.</p>"
+            }
+            ${d.criba.enDuda.length ? `<p class="datos"><strong>En duda</strong> (no se publican hasta decidirlo): ${lista(d.criba.enDuda)}.</p>` : ""}
+
+            <h2>Calidad y mantenimiento</h2>
+            <div class="graficos">
+              ${tarta("Tutoriales", [
+                ["con tutorial en español", d.total - d.calidad.sinTutorialEs],
+                ["solo en otros idiomas", d.calidad.sinTutorialEs - d.calidad.sinTutoriales.length],
+                ["sin ningún tutorial", d.calidad.sinTutoriales.length],
+              ])}
+              <div class="tarjeta">
+                <h3>Avisos</h3>
+                <ul class="datos">
+                  <li>Sin ningún tutorial: ${lista(d.calidad.sinTutoriales)}</li>
+                  <li>Comprobadas hace más de 90 días: ${d.calidad.porComprobar.length}${d.calidad.porComprobar.length ? " (" + lista(d.calidad.porComprobar) + ")" : ""}${
+                    d.calidad.masAntigua ? `. La más antigua: ${esc(d.calidad.masAntigua.nombre)}, ${esc(d.calidad.masAntigua.fecha)}.` : ""
+                  }</li>
+                  <li>Sin mantener o desaparecidas: ${
+                    d.calidad.noActivas.length ? d.calidad.noActivas.map((h) => `${esc(h.nombre)} (${esc(h.estado)})`).join(", ") : "ninguna"
+                  }</li>
+                  <li>Webs que el revisor de enlaces no comprueba porque bloquean a robots: ${d.calidad.ignorados}</li>
+                </ul>
+              </div>
+            </div>`;
+        })
+        .catch(() => {
+          document.getElementById("panel").innerHTML = '<p class="suave">No se han podido cargar los datos (/panel.json).</p>';
+        });
+    </script>
+  </body>
+</html>

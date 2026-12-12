@@ -1,0 +1,23 @@
+nombre: Domain Dossier
+web: https://centralops.net/co/DomainDossier.aspx
+categorias: [dominios-dns, ip-infraestructura]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "CentralOps.net: página principal de las herramientas"
+    url: https://centralops.net/co/
+    idioma: en
+    tipo: texto
+    autor: CentralOps.net
+relacionadas: [robtex, viewdns-info, dnsdumpster]
+alternativas: [robtex]
