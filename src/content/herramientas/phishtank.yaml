@@ -1,0 +1,21 @@
+nombre: PhishTank
+web: https://www.phishtank.com
+categorias: [inteligencia-amenazas]
+plataformas: [web, cli]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "How to Check if a Link Is Phishing with PhishTank"
+    url: https://itigic.com/check-if-a-link-is-phishing-with-phishtank-totally-free/
+    idioma: en
+    tipo: texto
+    autor: Itigic
+relacionadas: [urlscan-io, virustotal]
+alternativas: [virustotal, urlvoid]

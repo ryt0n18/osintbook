@@ -1,0 +1,21 @@
+nombre: MetaDefender Cloud
+web: https://metadefender.com
+categorias: [inteligencia-amenazas]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Retrieving scan reports using a data hash (API v4)"
+    url: https://www.opswat.com/docs/mdcloud/metadefender-cloud-api-v4/hash-lookup
+    idioma: en
+    tipo: texto
+    autor: OPSWAT
+relacionadas: [virustotal, intelowl]
+alternativas: [virustotal]
