@@ -89,3 +89,6 @@
 ^https://blockscan\.com/?$
 ^https://whois\.domaintools\.com/?$
 ^https://www\.stationx\.net/how-to-use-maltego/?$
+
+# searchftps.net responde 403 a robots y a comprobaciones automáticas; no se pudo verificar desde herramientas automáticas (2026-12-12).
+^https://www\.searchftps\.net/?$

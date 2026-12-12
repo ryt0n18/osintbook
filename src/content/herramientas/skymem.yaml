@@ -1,0 +1,18 @@
+nombre: Skymem
+web: https://www.skymem.info/
+categorias: [correos]
+plataformas: [web]
+precio: pago
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales: []
+relacionadas: [hunter, have-i-been-pwned]
+alternativas: [hunter]

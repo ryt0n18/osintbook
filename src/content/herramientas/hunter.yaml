@@ -1,0 +1,23 @@
+nombre: Hunter
+web: https://hunter.io/
+categorias: [correos, empresas-finanzas]
+plataformas: [web, extension]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "How to use Domain Search in Hunter"
+    url: https://help.hunter.io/en/articles/1830792-domain-search-find-emails-from-companies
+    idioma: en
+    tipo: texto
+    autor: Hunter (centro de ayuda)
+relacionadas: [have-i-been-pwned, holehe]
+alternativas: [skymem]

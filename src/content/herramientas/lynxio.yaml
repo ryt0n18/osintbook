@@ -1,0 +1,18 @@
+nombre: Lynxio OSINT
+web: https://lynxio.io/
+categorias: [correos, empresas-finanzas]
+plataformas: [web]
+precio: pago
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: intermedio
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales: []
+relacionadas: [maltego]
+alternativas: []
