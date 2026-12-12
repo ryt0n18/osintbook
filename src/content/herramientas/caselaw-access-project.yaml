@@ -1,0 +1,31 @@
+nombre: Caselaw Access Project
+web: https://case.law
+repo: https://github.com/harvard-lil/capstone
+categorias: [gobierno-registros]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: US
+estado: sin-mantener
+ultima_version: "2024-09-10"
+comprobada: 2026-12-12
+descargas:
+  - plataforma: web
+    url: https://static.case.law/
+tutoriales:
+  - titulo: "Caselaw Access Project"
+    url: https://lil.law.harvard.edu/our-work/caselaw-access-project
+    idioma: en
+    tipo: texto
+    autor: Harvard Law School Library Innovation Lab
+  - titulo: "Transitions for the Caselaw Access Project"
+    url: https://lil.law.harvard.edu/blog/2024/03/26/transitions-for-the-caselaw-access-project
+    idioma: en
+    tipo: texto
+    autor: Harvard Law School Library Innovation Lab
+relacionadas: [courtlistener]
+alternativas: [courtlistener, pacer]

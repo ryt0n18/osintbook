@@ -41,6 +41,13 @@
 # base-search.net: protección contra robots (Anubis), responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://www\.base-search\.net/.*$
 
+
+# courtlistener.com: responde 403 a cualquier cliente automático en la raíz. Funciona en el navegador (2026-12-12).
+^https://www\.courtlistener\.com/?$
+
+# opensecrets.org: responde 403 a cualquier cliente automático (raíz y descargas). Funciona en el navegador (2026-12-12).
+^https://www\.opensecrets\.org/?$
+^https://www\.opensecrets\.org/bulk-data/?$
 # etherscan.io: protección contra robots, responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://etherscan\.io/.*$
 
