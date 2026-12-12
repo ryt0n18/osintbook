@@ -1,0 +1,27 @@
+nombre: KartaView
+web: https://kartaview.org/
+repo: https://github.com/kartaview/openstreetcam.org
+categorias: [geolocalizacion, mapas-satelite]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "KartaView"
+    url: https://wiki.openstreetmap.org/wiki/KartaView
+    idioma: en
+    tipo: texto
+    autor: "Comunidad de OpenStreetMap (wiki)"
+  - titulo: "Photo mapping"
+    url: https://wiki.openstreetmap.org/wiki/Photo_mapping
+    idioma: en
+    tipo: texto
+    autor: "Comunidad de OpenStreetMap (wiki)"
+relacionadas: [openstreetmap, instant-street-view]
+alternativas: [instant-street-view]

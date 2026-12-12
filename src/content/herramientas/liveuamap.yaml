@@ -1,0 +1,20 @@
+nombre: Liveuamap
+web: https://liveuamap.com/
+categorias: [noticias-desinformacion, mapas-satelite]
+plataformas: [web, ios]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas:
+  - plataforma: ios
+    url: https://apps.apple.com/gb/app/liveuamap/id1003808504
+tutoriales: []
+relacionadas: [zoom-earth, google-earth]
+alternativas: []

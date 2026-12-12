@@ -1,0 +1,26 @@
+nombre: Wayback Imagery
+web: https://livingatlas.arcgis.com/wayback/
+categorias: [mapas-satelite, archivo-web]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Using World Imagery Wayback"
+    url: https://community.esri.com/discussion/887220/using-world-imagery-wayback
+    idioma: en
+    tipo: texto
+    autor: "Bern Szukalski (Esri Community)"
+  - titulo: "Two World Imagery Wayback blog tutorials updated"
+    url: https://community.esri.com/t5/arcgis-living-atlas-blog/two-world-imagery-wayback-blog-tutorials-updated/ba-p/1147248
+    idioma: en
+    tipo: texto
+    autor: "Esri (ArcGIS Living Atlas, blog)"
+relacionadas: [wayback-machine, google-earth, zoom-earth]
+alternativas: [google-earth]
