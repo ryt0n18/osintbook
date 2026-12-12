@@ -1,0 +1,1172 @@
+id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,http,estrellas,ultimo_cambio_repo,archivado,investigacion_previa
+0,WhatsMyName Web,candidata,alta,personas-usuarios,,https://whatsmyname.app/,Username > Username Search Engines,200,,,,si
+1,WhatsMyName,duplicada,,personas-usuarios,Misma herramienta que el id 0,https://github.com/WebBreacher/WhatsMyName,Username > Username Search Engines,200,3084,2026-11-09,sí,si
+2,Sylva Identity Discovery,candidata,baja,personas-usuarios,,https://sylva.pfeister.dev/,Username > Username Search Engines,200,,,,
+3,Sherlock,publicada,,personas-usuarios,Ficha: sherlock,https://github.com/sherlock-project/sherlock,Username > Username Search Engines,200,122505,2026-12-12,,si
+4,Namechk,candidata,media,personas-usuarios,,https://namechk.com/,Username > Username Search Engines,200,,,,si
+5,Thats Them,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://thatsthem.com/,Username > Username Search Engines,200,,,,no
+6,NameCheckup,candidata,baja,personas-usuarios,,https://namecheckup.com/,Username > Username Search Engines,200,,,,
+7,FootprintIQ,revisar,,personas-usuarios,"Busca usuarios, correos y teléfonos de terceros",https://footprintiq.app,Username > Username Search Engines,200,,,,
+8,GitFive,candidata,media,personas-usuarios,,https://github.com/mxrch/GitFive,Username > Username Search Engines,200,1050,2025-10-04,,si
+9,Sherlock,publicada,,personas-usuarios,Ficha: sherlock,https://github.com/sherlock-project/sherlock,Username > Username Search Engines,200,122505,2026-12-12,,si
+10,Names Directory,revisar,,personas-usuarios,Base de datos de nombres de personas,https://namesdir.com/,Username > Username Search Engines,200,,,,
+11,Lullar,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://com.lullar.com,Username > Username Search Engines,200,,,,
+12,Amazon Usernames,no-herramienta,,personas-usuarios,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/search?q=site:amazon.com+%3Cusername%3E,Username > Specific Sites,200,,,,
+13,Github User,no-herramienta,,personas-usuarios,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://api.github.com/users/%3Cusername%3E/events/public,Username > Specific Sites,404,,,,
+14,Tinder Usernames,descartada,,personas-usuarios,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://www.gotinder.com/@%3Cusername%3E,Username > Specific Sites,200,,,,
+15,Keybase,candidata,baja,personas-usuarios,,https://keybase.io/,Username > Specific Sites,200,,,,
+16,MIT PGP Key Server,candidata,baja,personas-usuarios,,https://pgp.mit.edu/,Username > Specific Sites,200,,,,si
+17,ProtonMail users,no-herramienta,,personas-usuarios,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://api.protonmail.ch/pks/lookup?op=index&search=<username>@protonmail.com,Username > Specific Sites,200,,,,
+18,ProtonMail Domains,no-herramienta,,personas-usuarios,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://api.protonmail.ch/pks/lookup?op=index&search=<email_address>,Username > Specific Sites,200,,,,
+19,Sylva Identity Discovery,duplicada,,correos,Mismo enlace que el id 2,https://sylva.pfeister.dev/,Email Address > Email Search,200,,,,
+20,ThatsThem,descartada,,correos,Buscador de personas o venta de datos personales,https://thatsthem.com/reverse-email-lookup,Email Address > Email Search,403,,,,no
+21,Hunter,candidata,alta,correos,,https://hunter.io/,Email Address > Email Search,200,,,,si
+22,Email to Address,revisar,,correos,Enriquecimiento comercial de datos personales,https://www.melissa.com/,Email Address > Email Search,200,,,,
+23,VoilaNorbert,candidata,baja,correos,,https://www.voilanorbert.com/,Email Address > Email Search,200,,,,si
+24,GHunt,revisar,,correos,Investiga cuentas de Google de terceros,https://github.com/mxrch/GHunt,Email Address > Email Search,200,20016,2026-04-10,,revisar
+25,OSINT Industries,descartada,,correos,Buscador de personas o venta de datos personales,https://www.osint.industries/,Email Address > Email Search,200,,,,no
+26,theHarvester,candidata,alta,correos,,https://github.com/laramies/theHarvester,Email Address > Email Search,200,18608,2026-12-11,,si
+27,Infoga,muerta,,correos,"No responde, cerró o está obsoleta (HTTP 404)",https://github.com/m4ll0k/infoga,Email Address > Email Search,404,,,,si
+28,Skymem,revisar,,correos,Busca correos personales por nombre,https://www.skymem.info/,Email Address > Email Search,200,,,,si
+29,Epieos Email Tool,revisar,,correos,Búsqueda inversa de correos de terceros,https://tools.epieos.com/email.php,Email Address > Email Search,403,,,,si
+30,breach.vip,descartada,,correos,Buscador o archivo de datos filtrados de terceros,https://breach.vip/,Email Address > Email Search,403,,,,
+31,Holehe,revisar,,correos,Comprueba en qué webs está registrado el correo de un tercero,https://github.com/megadose/holehe,Email Address > Email Search,200,15983,2024-09-10,,revisar
+32,Email Format,candidata,baja,correos,,https://www.email-format.com/,Email Address > Common Email Formats,200,,,,si
+33,Email Permutator,muerta,,correos,"No responde, cerró o está obsoleta (sin respuesta)",https://metricsparrow.com/toolkit/email-permutator/,Email Address > Common Email Formats,0,,,,
+34,Reacher Github,candidata,media,correos,,https://github.com/reacherhq/check-if-email-exists,Email Address > Email Verification,200,10614,2026-11-26,,si
+35,Reacher Demo,duplicada,,correos,Misma herramienta que el id 34,https://reacher.email,Email Address > Email Verification,200,,,,si
+36,MailScrap,candidata,baja,correos,,https://mailscrap.com/,Email Address > Email Verification,200,,,,
+37,Read Notify,descartada,,correos,Rastreo oculto de cuándo y dónde abre alguien un correo,https://www.readnotify.com/,Email Address > Email Verification,200,,,,
+38,Email Reputation,candidata,media,correos,,https://emailrep.io/,Email Address > Email Verification,200,,,,si
+39,MailboxValidator,candidata,baja,correos,,https://www.mailboxvalidator.com/demo,Email Address > Email Verification,200,,,,
+40,VerifyEmail (R$),candidata,baja,correos,,https://emailable.com/,Email Address > Email Verification,200,,,,
+41,Disposable Email Domains,no-herramienta,,correos,"Lista, conjunto de datos o directorio de enlaces",https://github.com/disposable-email-domains/disposable-email-domains,Email Address > Email Verification,200,5846,2026-12-11,,
+42,Disposable Emails Registry,no-herramienta,,correos,"Lista, conjunto de datos o directorio de enlaces",https://disposable-emails.github.io/,Email Address > Email Verification,200,,,,
+43,Burner Email Providers,no-herramienta,,correos,"Lista, conjunto de datos o directorio de enlaces",https://github.com/wesbos/burner-email-providers,Email Address > Email Verification,200,1209,2026-07-20,,
+44,Have I been pwned?,publicada,,correos,Ficha: have-i-been-pwned,https://haveibeenpwned.com/,Email Address > Breach Data,200,,,,si
+45,Hudson Rock,revisar,,correos,Busca equipos infectados por infostealers,https://www.hudsonrock.com/threat-intelligence-cybercrime-tools,Email Address > Breach Data,200,,,,revisar
+46,DeHashed,descartada,,correos,Buscador o archivo de datos filtrados de terceros,https://dehashed.com/,Email Address > Breach Data,200,,,,no
+47,Vigilante.pw,descartada,,correos,Buscador o archivo de datos filtrados de terceros,https://www.vigilante.pw/,Email Address > Breach Data,200,,,,no
+48,MxToolbox,candidata,alta,correos,,https://mxtoolbox.com/,Email Address > Mail Blacklists,200,,,,si
+49,Domain Dossier,candidata,media,dominios-dns,,https://centralops.net/co/DomainDossier.aspx,Domain Name > Whois Records,200,,,,si
+50,domainIQ,candidata,baja,dominios-dns,,https://www.domainiq.com/,Domain Name > Whois Records,200,,,,
+51,DomainTools Whois,candidata,alta,dominios-dns,,https://whois.domaintools.com/,Domain Name > Whois Records,200,,,,si
+52,SWITCH Internet Domains Whois (.ch),no-herramienta,,dominios-dns,"Documentación, guía o informe, no una herramienta",https://www.nic.ch/whois/,Domain Name > Whois Records,200,,,,
+53,Whoisology,candidata,baja,dominios-dns,,https://whoisology.com/#advanced,Domain Name > Whois Records,403,,,,si
+54,Whois ARIN,candidata,baja,dominios-dns,,https://whois.arin.net/ui/advanced.jsp,Domain Name > Whois Records,200,,,,si
+55,DNSstuff,candidata,baja,dominios-dns,,https://www.dnsstuff.com/freetools,Domain Name > Whois Records,200,,,,
+56,Robtex,candidata,media,dominios-dns,,https://robtex.com/,Domain Name > Whois Records,200,,,,si
+57,Domaincrawler.com,candidata,baja,dominios-dns,,https://domaincrawler.com/,Domain Name > Whois Records,200,,,,
+58,MarkMonitor Whois Search,no-herramienta,,dominios-dns,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://domains.markmonitor.com/whois/,Domain Name > Whois Records,200,,,,
+59,easyWhois,candidata,baja,dominios-dns,,https://www.easywhois.com/,Domain Name > Whois Records,200,,,,
+60,Website Informer,candidata,baja,dominios-dns,,https://website.informer.com/,Domain Name > Whois Records,200,,,,
+61,Who.is,candidata,baja,dominios-dns,,https://who.is/,Domain Name > Whois Records,200,,,,si
+62,Whois AMPed,muerta,,dominios-dns,"No responde, cerró o está obsoleta (sin respuesta)",https://whoisamped.com/,Domain Name > Whois Records,0,,,,
+63,ViewDNS.info,candidata,alta,dominios-dns,,https://viewdns.info/,Domain Name > Whois Records,200,,,,si
+64,Daily DNS Changes,candidata,baja,dominios-dns,,https://dailychanges.domaintools.com/,Domain Name > Whois Records,200,,,,
+65,IP2WHOIS,candidata,baja,dominios-dns,,https://www.ip2whois.com,Domain Name > Whois Records,200,,,,
+66,Netlas.io,candidata,media,dominios-dns,,https://app.netlas.io/whois_domains/,Domain Name > Whois Records,403,,,,si
+67,SynapsInt,candidata,baja,dominios-dns,,https://synapsint.com,Domain Name > Subdomains,200,,,,si
+68,Aquatone,candidata,baja,dominios-dns,,https://github.com/michenriksen/aquatone,Domain Name > Subdomains,200,5959,2022-05-22,sí,
+69,FindSubDomains,candidata,baja,dominios-dns,,https://findsubdomains.com/,Domain Name > Subdomains,301,,,,si
+70,Google Subdomains,no-herramienta,,dominios-dns,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/?gws_rd=ssl#q=site:%3Cdomain.com%3E,Domain Name > Subdomains,200,,,,si
+71,Recon-ng,candidata,alta,dominios-dns,,https://github.com/lanmaster53/recon-ng,Domain Name > Subdomains,200,6100,2026-10-05,,si
+72,XRay,candidata,baja,dominios-dns,,https://github.com/evilsocket/xray,Domain Name > Subdomains,200,2345,2024-07-10,sí,
+73,DNS Recon,candidata,media,dominios-dns,,https://github.com/darkoperator/dnsrecon,Domain Name > Subdomains,200,3102,2026-12-09,,si
+74,Gobuster,no-herramienta,,dominios-dns,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/OJ/gobuster,Domain Name > Subdomains,200,14405,2026-12-10,,si
+75,Fierce Domain Scanner,candidata,baja,dominios-dns,,https://github.com/davidpepper/fierce-domain-scanner,Domain Name > Subdomains,200,304,2019-07-18,,
+76,Bluto,candidata,baja,dominios-dns,,https://github.com/darryllane/Bluto,Domain Name > Subdomains,200,673,2022-09-24,,
+77,OWASP Maryam,candidata,baja,dominios-dns,,https://github.com/saeeddhqan/Maryam,Domain Name > Subdomains,200,1236,2024-09-19,sí,si
+78,theHarvester,duplicada,,dominios-dns,Mismo enlace que el id 26,https://github.com/laramies/theHarvester,Domain Name > Subdomains,200,18608,2026-12-11,,si
+79,Pentest-tools.com Subdomains,candidata,baja,dominios-dns,,https://pentest-tools.com/information-gathering/find-subdomains-of-domain,Domain Name > Subdomains,200,,,,si
+80,SecLists DNS Subdomains,no-herramienta,,dominios-dns,"Lista, conjunto de datos o directorio de enlaces",https://github.com/danielmiessler/SecLists/tree/master/Discovery/DNS,Domain Name > Subdomains,200,75273,2026-12-12,,
+81,dnspop,no-herramienta,,dominios-dns,Abandonada hace años y poco usada,https://github.com/bitquark/dnspop,Domain Name > Subdomains,200,449,2016-03-10,,
+82,gdns,no-herramienta,,dominios-dns,Abandonada hace años y poco usada,https://github.com/hrbrmstr/gdns,Domain Name > Subdomains,200,24,2020-05-15,,
+83,Sublist3r,candidata,media,dominios-dns,,https://github.com/aboul3la/Sublist3r,Domain Name > Subdomains,200,11107,2024-08-02,,si
+84,AltDNS,candidata,baja,dominios-dns,,https://github.com/infosec-au/altdns,Domain Name > Subdomains,200,2512,2025-01-09,,
+85,Netlas.io,duplicada,,dominios-dns,Misma herramienta que el id 66,https://app.netlas.io/domains/,Domain Name > Subdomains,403,,,,si
+86,Shodan,publicada,,dominios-dns,Ficha: shodan,https://www.shodan.io/,Domain Name > Discovery,200,,,,si
+87,Netlas.io,duplicada,,dominios-dns,Misma herramienta que el id 66,https://app.netlas.io/,Domain Name > Discovery,403,,,,si
+88,Kraken,no-herramienta,,dominios-dns,Abandonada hace años y poco usada,https://github.com/Sw4mpf0x/Kraken,Domain Name > Discovery,200,104,2019-08-14,,
+89,Online Nikto scanner,no-herramienta,,dominios-dns,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://nikto.online/,Domain Name > Discovery,200,,,,
+90,urlscan.io,publicada,,dominios-dns,Ficha: urlscan-io,https://urlscan.io/search/#*,Domain Name > Discovery,200,,,,si
+91,Daily DNS Changes,duplicada,,dominios-dns,Mismo enlace que el id 64,https://dailychanges.domaintools.com/,Domain Name > Discovery,200,,,,
+92,Redirect Detective,candidata,baja,dominios-dns,,https://redirectdetective.com/,Domain Name > Discovery,200,,,,si
+93,Sitediff,no-herramienta,,dominios-dns,Abandonada hace años y poco usada,https://github.com/digininja/sitediff,Domain Name > Discovery,200,39,2017-05-16,,
+94,BuiltWith,candidata,alta,dominios-dns,,https://builtwith.com/,Domain Name > Discovery,200,,,,si
+95,Wappalyzer,candidata,alta,dominios-dns,,https://www.wappalyzer.com/,Domain Name > Discovery,200,,,,si
+96,AnalyzeID,candidata,baja,dominios-dns,,https://analyzeid.com/,Domain Name > Discovery,200,,,,si
+97,Criminal IP Search,candidata,media,dominios-dns,,https://www.criminalip.io/,Domain Name > Discovery,200,,,,si
+98,urlDNA,candidata,baja,dominios-dns,,https://urldna.io,Domain Name > Discovery,200,,,,si
+99,ZoomEye.ai,candidata,media,dominios-dns,,https://www.zoomeye.org/,Domain Name > Discovery,200,,,,si
+100,Shodan,publicada,,dominios-dns,Ficha: shodan,https://www.shodan.io/,Domain Name > Certificate Search,200,,,,si
+101,Google's Certificate Transparency,no-herramienta,,dominios-dns,"Documentación, guía o informe, no una herramienta",https://www.certificate-transparency.org/known-logs,Domain Name > Certificate Search,200,,,,
+102,Spyse,muerta,,dominios-dns,"No responde, cerró o está obsoleta (sin respuesta)",https://spyse.com/search/certificate,Domain Name > Certificate Search,0,,,,si
+103,Censys,candidata,alta,dominios-dns,,https://censys.io/,Domain Name > Certificate Search,200,,,,si
+104,crt.sh - Certificate Search,publicada,,dominios-dns,Ficha: crt-sh,https://crt.sh/?,Domain Name > Certificate Search,200,,,,si
+105,CertKit - Certificate Transparency Log Search,candidata,baja,dominios-dns,,https://www.certkit.io/tools/ct-logs/,Domain Name > Certificate Search,200,,,,si
+106,certgraph,candidata,baja,dominios-dns,,https://github.com/lanrat/certgraph,Domain Name > Certificate Search,200,384,2026-11-28,,
+107,Netlas.io,duplicada,,dominios-dns,Misma herramienta que el id 66,https://app.netlas.io/certs/,Domain Name > Certificate Search,403,,,,si
+108,Mnemonic,candidata,baja,dominios-dns,,https://passivedns.mnemonic.no/,Domain Name > PassiveDNS,200,,,,si
+109,DNS Dumpster,candidata,alta,dominios-dns,,https://dnsdumpster.com/,Domain Name > PassiveDNS,200,,,,si
+110,Deteque,candidata,baja,dominios-dns,,https://www.deteque.com/,Domain Name > PassiveDNS,200,,,,
+111,UrlQuery.net,candidata,baja,inteligencia-amenazas,,https://urlquery.net/,Domain Name > Reputation,200,,,,
+112,URL Void,candidata,media,inteligencia-amenazas,,https://www.urlvoid.com/,Domain Name > Reputation,200,,,,si
+113,FortiGuard Reputation Service,candidata,baja,inteligencia-amenazas,,https://fortiguard.com/iprep,Domain Name > Reputation,200,,,,si
+114,Trend Micro Site Safety Center,candidata,baja,inteligencia-amenazas,,https://global.sitesafety.trendmicro.com/,Domain Name > Reputation,200,,,,
+115,WatchGuard ReputationAuthority,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.reputationauthority.org/,Domain Name > Reputation,0,,,,
+116,Sucuri SiteCheck,candidata,media,inteligencia-amenazas,,https://sitecheck.sucuri.net/,Domain Name > Reputation,200,,,,
+117,ThreatMiner.org,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (HTTP 522)",https://www.threatminer.org/,Domain Name > Reputation,522,,,,si
+118,BlueCoat WebPulse,candidata,baja,inteligencia-amenazas,,https://sitereview.bluecoat.com/sitereview.jsp,Domain Name > Reputation,200,,,,
+119,Zscaler Zulu URL Risk Analyzer,candidata,baja,inteligencia-amenazas,,https://zulu.zscaler.com/,Domain Name > Reputation,200,,,,
+120,Joe Sandbox Url Analyzer,duplicada,,inteligencia-amenazas,Misma herramienta que el id 1014,https://www.url-analyzer.net/,Domain Name > Reputation,403,,,,si
+121,Deepviz Domain Search,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://search.deepviz.com/,Domain Name > Reputation,0,,,,
+122,AVG Threat Labs,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (HTTP 200)",https://www.avg.com/en/signal/website-safety,Domain Name > Reputation,200,,,,
+123,Webroot BrightCloud URL/IP Lookup,candidata,baja,inteligencia-amenazas,,https://www.brightcloud.com/tools/url-ip-lookup.php,Domain Name > Reputation,200,,,,
+124,vURL Online,candidata,baja,inteligencia-amenazas,,https://vurldissect.co.uk/,Domain Name > Reputation,200,,,,
+125,AlienVault Open Threat Exchange,candidata,alta,inteligencia-amenazas,,https://otx.alienvault.com/browse/pulses/,Domain Name > Reputation,200,,,,si
+126,Malware Domain List,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.malwaredomainlist.com/mdl.php,Domain Name > Reputation,0,,,,
+127,Web Inspector Online Scan,candidata,baja,inteligencia-amenazas,,https://www.webinspector.com/website-malware-scanner/,Domain Name > Reputation,200,,,,
+128,Google Safe Browsing API,no-herramienta,,inteligencia-amenazas,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://developers.google.com/safe-browsing/?csw=1,Domain Name > Reputation,0,,,,
+129,Cisco Talos,candidata,media,inteligencia-amenazas,,https://talosintelligence.com/,Domain Name > Reputation,200,,,,si
+130,Threatexpert.com Malicious URLs,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (HTTP 200)",https://www.networksec.org/grabbho/block.txt,Domain Name > Domain Blacklists,200,,,,
+131,Zeus C2 Tracker,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist,Domain Name > Domain Blacklists,0,,,,
+132,Malware Domains Blacklist,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (HTTP 404)",https://mirror1.malwaredomains.com/files/domains.txt,Domain Name > Domain Blacklists,404,,,,
+133,Blackweb,no-herramienta,,inteligencia-amenazas,"Lista, conjunto de datos o directorio de enlaces",https://github.com/maravento/blackweb,Domain Name > Domain Blacklists,200,405,2026-11-28,,
+134,Critical Stack Intel,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://intel.criticalstack.com/,Domain Name > Domain Blacklists,0,,,,
+135,DNS Sinkhole,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://malc0de.com/bl/,Domain Name > Domain Blacklists,0,,,,
+136,DNS-BH Malware Domain Blocklist,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (HTTP 404)",https://www.malwaredomains.com/wordpress/?page_id=66,Domain Name > Domain Blacklists,404,,,,
+137,Malware Domain List,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.malwaredomainlist.com/hostslist/hosts.txt,Domain Name > Domain Blacklists,0,,,,
+138,MalwareURL,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.malwareurl.com/index.php,Domain Name > Domain Blacklists,0,,,,
+139,scumware.org,no-herramienta,,inteligencia-amenazas,"Lista, conjunto de datos o directorio de enlaces",https://www.scumware.org/,Domain Name > Domain Blacklists,200,,,,
+140,ZeuS Tracker,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://zeustracker.abuse.ch/blocklist.php,Domain Name > Domain Blacklists,0,,,,
+141,Shadowserver Foundation,candidata,media,inteligencia-amenazas,,https://www.shadowserver.org/,Domain Name > Domain Blacklists,200,,,,
+142,Email Domain Validation,duplicada,,inteligencia-amenazas,Misma herramienta que el id 39,https://www.mailboxvalidator.com/domain,Domain Name > Domain Blacklists,200,,,,
+143,DNS Twist,candidata,alta,dominios-dns,,https://github.com/elceef/dnstwist,Domain Name > Typosquatting,200,5809,2025-04-15,,si
+144,URLCrazy,candidata,baja,dominios-dns,,https://www.morningstarsecurity.com/research/urlcrazy,Domain Name > Typosquatting,200,,,,
+145,dnstwister,candidata,media,dominios-dns,,https://dnstwister.report/,Domain Name > Typosquatting,200,,,,si
+146,Catphish,no-herramienta,,dominios-dns,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/ring0lab/catphish,Domain Name > Typosquatting,200,636,2018-10-16,,
+147,BuiltWith,duplicada,,dominios-dns,Mismo enlace que el id 94,https://builtwith.com/,Domain Name > Analytics,200,,,,si
+148,SiteSleuth,muerta,,dominios-dns,"No responde, cerró o está obsoleta (sin respuesta)",https://www.sitesleuth.io/,Domain Name > Analytics,0,,,,
+149,Wappalyzer,duplicada,,dominios-dns,Mismo enlace que el id 95,https://www.wappalyzer.com/,Domain Name > Analytics,200,,,,si
+150,SEMrush,candidata,media,dominios-dns,,https://www.semrush.com/,Domain Name > Analytics,200,,,,si
+151,Moonsearch,muerta,,dominios-dns,"No responde, cerró o está obsoleta (sin respuesta)",https://moonsearch.com/,Domain Name > Analytics,0,,,,
+152,Ewhois,candidata,baja,dominios-dns,,https://www.ewhois.com/,Domain Name > Analytics,200,,,,
+153,StatsCrop,candidata,baja,dominios-dns,,https://www.statscrop.com/,Domain Name > Analytics,200,,,,
+154,Open Site Explorer,muerta,,dominios-dns,"No responde, cerró o está obsoleta (HTTP 200)",https://moz.com/link-explorer,Domain Name > Analytics,200,,,,
+155,SpyOnWeb,muerta,,dominios-dns,"No responde, cerró o está obsoleta (sin respuesta)",https://www.spyonweb.com/,Domain Name > Analytics,0,,,,
+156,Keyword Density,muerta,,dominios-dns,"No responde, cerró o está obsoleta (sin respuesta)",https://tools.seobook.com/general/keyword-density/,Domain Name > Analytics,0,,,,
+157,Alexa Site Statistics,muerta,,dominios-dns,"No responde, cerró o está obsoleta (HTTP 200)",https://alexa.amazon.com/about,Domain Name > Analytics,200,,,,
+158,Cisco Umbrella Popularity List,no-herramienta,,dominios-dns,"Lista, conjunto de datos o directorio de enlaces",https://s3-us-west-1.amazonaws.com/umbrella-static/index.html,Domain Name > Analytics,200,,,,
+159,Alexa Top 500 Global Sites,duplicada,,dominios-dns,Mismo enlace que el id 157,https://alexa.amazon.com/about,Domain Name > Analytics,200,,,,
+160,Sitedossier,muerta,,dominios-dns,"No responde, cerró o está obsoleta (sin respuesta)",https://www.sitedossier.com/,Domain Name > Analytics,0,,,,
+161,Visual Site Mapper,no-herramienta,,dominios-dns,Abandonada hace años y poco usada,https://github.com/alentum/sitemapper-nodejs,Domain Name > Analytics,200,65,2016-12-02,,
+162,ClearWebStats.com,candidata,baja,dominios-dns,,https://www.clearwebstats.com/,Domain Name > Analytics,200,,,,
+163,PubDB,muerta,,dominios-dns,"No responde, cerró o está obsoleta (HTTP 200)",https://pub-db.com/,Domain Name > Analytics,200,,,,
+164,SimilarWeb,candidata,media,dominios-dns,,https://www.similarweb.com/,Domain Name > Analytics,200,,,,si
+165,Siteliner,no-herramienta,,dominios-dns,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.siteliner.com/,Domain Name > Analytics,200,,,,
+166,WhatWeb,candidata,media,dominios-dns,,https://github.com/urbanadventurer/WhatWeb,Domain Name > Analytics,200,7072,2026-04-02,,
+167,Link Expander,muerta,,dominios-dns,"No responde, cerró o está obsoleta (sin respuesta)",https://www.linkexpander.com/,Domain Name > URL Expanders,0,,,,
+168,CheckShortURL,candidata,baja,dominios-dns,,https://checkshorturl.com/,Domain Name > URL Expanders,200,,,,
+169,URL Expander,muerta,,dominios-dns,"No responde, cerró o está obsoleta (sin respuesta)",https://urlex.org/,Domain Name > URL Expanders,0,,,,
+170,Where Does This Link Go?,candidata,baja,dominios-dns,,https://wheregoes.com/,Domain Name > URL Expanders,200,,,,
+171,KnowURL,muerta,,dominios-dns,"No responde, cerró o está obsoleta (HTTP 200)",https://www.knowurl.com/,Domain Name > URL Expanders,200,,,,
+172,VisualPing,candidata,media,archivo-web,,https://visualping.io/,Domain Name > Change Detection,200,,,,si
+173,Change Detection,candidata,media,archivo-web,,https://changedetection.io/,Domain Name > Change Detection,200,,,,si
+174,UPcheck,muerta,,archivo-web,"No responde, cerró o está obsoleta (HTTP 415)",https://upcheck.online/,Domain Name > Change Detection,415,,,,
+175,Follow That Page,candidata,baja,archivo-web,,https://www.followthatpage.com/,Domain Name > Change Detection,200,,,,
+176,Urlwatch,candidata,baja,archivo-web,,https://github.com/thp/urlwatch,Domain Name > Change Detection,200,3150,2026-11-25,,
+177,WatchThatPage,muerta,,archivo-web,"No responde, cerró o está obsoleta (sin respuesta)",https://watchthatpage.com/,Domain Name > Change Detection,0,,,,
+178,ChangeDetect,duplicada,,archivo-web,Mismo enlace que el id 173,https://changedetection.io/,Domain Name > Change Detection,200,,,,si
+179,Google Trends,candidata,media,noticias-desinformacion,,https://trends.google.com/trends/,Domain Name > Social Analysis,200,,,,si
+180,DNSSEC Analyzer,candidata,baja,dominios-dns,,https://dnssec-analyzer.verisignlabs.com/,Domain Name > DNSSEC,200,,,,
+181,DNSViz,candidata,baja,dominios-dns,,https://dnsviz.net/,Domain Name > DNSSEC,200,,,,si
+182,Sn1per,no-herramienta,,dominios-dns,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/1N3/Sn1per,Domain Name > Vulnerabilities > Scanners,200,11635,2026-11-23,,
+183,Online Nikto scanner,duplicada,,dominios-dns,Mismo enlace que el id 89,https://nikto.online/,Domain Name > Vulnerabilities > Scanners,200,,,,
+184,Web Data Exposure Scanner,no-herramienta,,dominios-dns,Abandonada hace años y poco usada,https://github.com/eduardoit/web-data-exposure-scanner,Domain Name > Vulnerabilities > Scanners,200,7,2026-03-15,,
+185,Zone-H.org,candidata,baja,dominios-dns,,https://zone-h.org/archive,Domain Name > Vulnerabilities > Disclosure Sites,200,,,,
+186,RobotsDisallowed,no-herramienta,,dominios-dns,"Lista, conjunto de datos o directorio de enlaces",https://github.com/danielmiessler/RobotsDisallowed,Domain Name > Vulnerabilities,200,1498,2022-08-22,,
+187,Belati,candidata,baja,dominios-dns,,https://github.com/aancw/Belati,Domain Name > Tools,200,569,2021-06-10,sí,
+188,Burp Suite,no-herramienta,,dominios-dns,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://portswigger.net/burp,Domain Name > Tools,200,,,,
+189,EyeWitness,candidata,baja,dominios-dns,,https://github.com/ChrisTruncer/EyeWitness,Domain Name > Tools,200,67,2024-05-31,,
+190,Hunting-New-Registered-Domains,candidata,baja,dominios-dns,,https://github.com/gfek/Hunting-New-Registered-Domains,Domain Name > Tools,200,226,2022-12-08,,
+191,International Domain Name Conversion Tool,muerta,,dominios-dns,"No responde, cerró o está obsoleta (sin respuesta)",https://mct.verisign-grs.com/,Domain Name > Tools,0,,,,
+192,Online Nikto scanner,duplicada,,dominios-dns,Mismo enlace que el id 89,https://nikto.online/,Domain Name > Tools,200,,,,
+193,Windows Defender Security Intelligence (WDSI),no-herramienta,,dominios-dns,"Formulario para denunciar webs, no una herramienta",https://www.microsoft.com/en-us/wdsi,Domain Name > Report Malicious Sites,200,,,,
+194,Google Safe Browsing,no-herramienta,,dominios-dns,"Formulario para denunciar webs, no una herramienta",https://safebrowsing.google.com/,Domain Name > Report Malicious Sites,200,,,,
+195,AWSBucketDump,descartada,,ip-infraestructura,"Sirve para entrar sin permiso (contenido de buckets ajenos, diccionarios de contraseñas personales)",https://github.com/jordanpotti/AWSBucketDump,Cloud Infrastructure > AWS Enumeration,200,1469,2024-04-10,,
+196,cloud_enum,candidata,media,ip-infraestructura,,https://github.com/initstring/cloud_enum,Cloud Infrastructure > AWS Enumeration,200,2180,2026-10-04,,si
+197,Subfinder,candidata,alta,ip-infraestructura,,https://github.com/projectdiscovery/subfinder,Cloud Infrastructure > AWS Enumeration,200,14963,2026-12-11,,si
+198,AADInternals,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/Gerenios/AADInternals,Cloud Infrastructure > Azure/GCP Discovery,200,1712,2025-09-30,,
+199,GCPBucketBrute,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/RhinoSecurityLabs/GCPBucketBrute,Cloud Infrastructure > Azure/GCP Discovery,200,578,2023-05-26,,
+200,MicroBurst,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/NetSPI/MicroBurst,Cloud Infrastructure > Azure/GCP Discovery,200,2476,2026-06-29,,
+201,ROADtools,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/dirkjanm/roadtools,Cloud Infrastructure > Azure/GCP Discovery,200,2809,2026-12-07,,
+202,Stormspotter,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/Azure/Stormspotter,Cloud Infrastructure > Azure/GCP Discovery,200,1739,2024-01-08,,
+203,BucketLoot,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/redhuntlabs/BucketLoot,Cloud Infrastructure > S3/Blob Storage,200,448,2025-12-30,,
+204,goblob,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/Macmod/goblob,Cloud Infrastructure > S3/Blob Storage,200,125,2023-03-25,,
+205,lazys3,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/nahamsec/lazys3,Cloud Infrastructure > S3/Blob Storage,200,634,2024-02-01,,
+206,Public Buckets,revisar,,ip-infraestructura,Muestra archivos expuestos de terceros,https://buckets.grayhatwarfare.com/,Cloud Infrastructure > S3/Blob Storage,200,,,,revisar
+207,S3Scanner,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/sa7mon/s3scanner,Cloud Infrastructure > S3/Blob Storage,200,3190,2026-08-03,,
+208,Checkov,no-herramienta,,ip-infraestructura,"Auditoría de seguridad de la nube propia, no OSINT",https://github.com/bridgecrewio/checkov,Cloud Infrastructure > Cloud Configuration Analysis,200,9218,2026-12-02,,
+209,Cloud Custodian,no-herramienta,,ip-infraestructura,"Auditoría de seguridad de la nube propia, no OSINT",https://github.com/cloud-custodian/cloud-custodian,Cloud Infrastructure > Cloud Configuration Analysis,200,6128,2026-12-08,,
+210,Prowler,no-herramienta,,ip-infraestructura,"Auditoría de seguridad de la nube propia, no OSINT",https://github.com/prowler-cloud/prowler,Cloud Infrastructure > Cloud Configuration Analysis,200,15439,2026-12-11,,
+211,ScoutSuite,no-herramienta,,ip-infraestructura,"Auditoría de seguridad de la nube propia, no OSINT",https://github.com/nccgroup/ScoutSuite,Cloud Infrastructure > Cloud Configuration Analysis,200,7905,2025-09-23,,
+212,Steampipe,no-herramienta,,ip-infraestructura,"Auditoría de seguridad de la nube propia, no OSINT",https://github.com/turbot/steampipe,Cloud Infrastructure > Cloud Configuration Analysis,200,8039,2026-12-12,,
+213,Amass,candidata,alta,ip-infraestructura,,https://github.com/owasp-amass/amass,Cloud Infrastructure > SaaS Footprinting,200,15623,2026-12-12,,si
+214,dnsrecon,duplicada,,ip-infraestructura,Mismo enlace que el id 73,https://github.com/darkoperator/dnsrecon,Cloud Infrastructure > SaaS Footprinting,200,3102,2026-12-09,,si
+215,SpiderFoot,publicada,,ip-infraestructura,Ficha: spiderfoot,https://github.com/smicallef/spiderfoot,Cloud Infrastructure > SaaS Footprinting,200,25467,2026-04-13,,si
+216,Sublist3r,duplicada,,ip-infraestructura,Mismo enlace que el id 83,https://github.com/aboul3la/Sublist3r,Cloud Infrastructure > SaaS Footprinting,200,11107,2024-08-02,,si
+217,theHarvester,duplicada,,ip-infraestructura,Mismo enlace que el id 26,https://github.com/laramies/theHarvester,Cloud Infrastructure > SaaS Footprinting,200,18608,2026-12-11,,si
+218,MaxMind Demo,candidata,media,ip-infraestructura,,https://www.maxmind.com/en/home,IP & MAC Address > Geolocation,200,,,,si
+219,IPv4/IPv6 lists by country code,no-herramienta,,ip-infraestructura,"Lista, conjunto de datos o directorio de enlaces",https://github.com/ipverse/,IP & MAC Address > Geolocation,200,,,,
+220,IP2Location.com,candidata,media,ip-infraestructura,,https://www.ip2location.com/demo,IP & MAC Address > Geolocation,200,,,,si
+221,IP Fingerprints,candidata,baja,ip-infraestructura,,https://ipfingerprints.com/,IP & MAC Address > Geolocation,200,,,,
+222,DB-IP,candidata,baja,ip-infraestructura,,https://db-ip.com/,IP & MAC Address > Geolocation,200,,,,si
+223,IP Location Finder,candidata,baja,ip-infraestructura,,https://www.iplocation.net/,IP & MAC Address > Geolocation,200,,,,
+224,Info Sniper,revisar,,ip-infraestructura,Búsqueda inversa de correos y teléfonos de terceros,https://www.infosniper.net/,IP & MAC Address > Geolocation,200,,,,
+225,utrace,candidata,baja,ip-infraestructura,,https://en.utrace.de/,IP & MAC Address > Geolocation,200,,,,
+226,urlscan.io,publicada,,ip-infraestructura,Ficha: urlscan-io,https://urlscan.io/search/#*,IP & MAC Address > Host / Port Discovery,200,,,,si
+227,Spyse,muerta,,ip-infraestructura,"No responde, cerró o está obsoleta (sin respuesta)",https://spyse.com/search/ip,IP & MAC Address > Host / Port Discovery,0,,,,si
+228,Shodan,publicada,,ip-infraestructura,Ficha: shodan,https://www.shodan.io/,IP & MAC Address > Host / Port Discovery,200,,,,si
+229,Netlas.io,duplicada,,ip-infraestructura,Misma herramienta que el id 66,https://netlas.io/,IP & MAC Address > Host / Port Discovery,200,,,,si
+230,Portmap,candidata,baja,ip-infraestructura,,https://portmap.com/,IP & MAC Address > Host / Port Discovery,301,,,,si
+231,Scans.io,no-herramienta,,ip-infraestructura,"Lista, conjunto de datos o directorio de enlaces",https://scans.io/,IP & MAC Address > Host / Port Discovery,200,,,,
+232,Nmap,candidata,alta,ip-infraestructura,,https://nmap.org/download.html,IP & MAC Address > Host / Port Discovery,200,,,,si
+233,Online Port scanner,candidata,baja,ip-infraestructura,,https://portscanner.online/,IP & MAC Address > Host / Port Discovery,415,,,,
+234,Internet Census Search,muerta,,ip-infraestructura,"No responde, cerró o está obsoleta (sin respuesta)",https://www.exfiltrated.com/querystart.php,IP & MAC Address > Host / Port Discovery,0,,,,
+235,Criminal IP Search,duplicada,,ip-infraestructura,Mismo enlace que el id 97,https://www.criminalip.io/,IP & MAC Address > Host / Port Discovery,200,,,,si
+236,Scanless,candidata,baja,ip-infraestructura,,https://github.com/vesche/scanless,IP & MAC Address > Host / Port Discovery,200,1122,2023-08-07,sí,
+237,BinaryEdge,candidata,baja,ip-infraestructura,,https://www.binaryedge.io/,IP & MAC Address > Host / Port Discovery,200,,,,
+238,Masscan,candidata,media,ip-infraestructura,,https://github.com/robertdavidgraham/masscan,IP & MAC Address > Host / Port Discovery,200,26218,2026-10-05,,
+239,ASlookup.com,candidata,baja,ip-infraestructura,,https://aslookup.com/,IP & MAC Address > IPv4,301,,,,si
+240,Port scanner Online,duplicada,,ip-infraestructura,Mismo enlace que el id 233,https://portscanner.online/,IP & MAC Address > IPv4,415,,,,
+241,Onyphe,candidata,media,ip-infraestructura,,https://www.onyphe.io/,IP & MAC Address > IPv4,200,,,,si
+242,IPv4 CIDR Report,candidata,baja,ip-infraestructura,,https://www.cidr-report.org/as2.0/,IP & MAC Address > IPv4,200,,,,
+243,Reverse.report,muerta,,ip-infraestructura,"No responde, cerró o está obsoleta (sin respuesta)",https://reverse.report/,IP & MAC Address > IPv4,0,,,,
+244,Team Cymru IP to ASN,muerta,,ip-infraestructura,"No responde, cerró o está obsoleta (sin respuesta)",https://asn.cymru.com/,IP & MAC Address > IPv4,0,,,,
+245,IP to ASN DB,candidata,baja,ip-infraestructura,,https://iptoasn.com/,IP & MAC Address > IPv4,200,,,,
+246,Hacker Target - Reverse DNS,candidata,media,ip-infraestructura,,https://hackertarget.com/reverse-dns-lookup/,IP & MAC Address > IPv4,200,,,,si
+247,IPv6 CIDR Report,duplicada,,ip-infraestructura,Misma herramienta que el id 242,https://www.cidr-report.org/v6/as2.0/,IP & MAC Address > IPv6,200,,,,
+248,Hurricane Electric BGP Toolkit,candidata,alta,ip-infraestructura,,https://bgp.he.net/,IP & MAC Address > BGP,200,,,,si
+249,BGP Malicious Content Ranking,candidata,baja,ip-infraestructura,,https://bgpranking.circl.lu/,IP & MAC Address > BGP,200,,,,
+250,PeeringDB,candidata,baja,ip-infraestructura,,https://www.peeringdb.com/advanced_search,IP & MAC Address > BGP,200,,,,si
+251,BGP Tools,muerta,,ip-infraestructura,"No responde, cerró o está obsoleta (sin respuesta)",https://www.bgp4.as/tools,IP & MAC Address > BGP,0,,,,si
+252,IP Void,candidata,media,inteligencia-amenazas,,https://www.ipvoid.com/,IP & MAC Address > Reputation,200,,,,si
+253,ExoneraTor,candidata,baja,inteligencia-amenazas,,https://exonerator.torproject.org/,IP & MAC Address > Reputation,200,,,,si
+254,Grey Noise,candidata,media,inteligencia-amenazas,,https://viz.greynoise.io/,IP & MAC Address > Reputation,200,,,,si
+255,Blocklist.de,candidata,baja,inteligencia-amenazas,,https://www.blocklist.de/en/index.html,IP & MAC Address > Blacklists,200,,,,
+256,DShield API,candidata,baja,inteligencia-amenazas,,https://isc.sans.edu/api/,IP & MAC Address > Blacklists,200,,,,
+257,FireHOL IP Lists,no-herramienta,,inteligencia-amenazas,"Lista, conjunto de datos o directorio de enlaces",https://iplists.firehol.org/,IP & MAC Address > Blacklists,200,,,,
+258,Project Honey Pot,candidata,baja,inteligencia-amenazas,,https://www.projecthoneypot.org/list_of_ips.php,IP & MAC Address > Blacklists,200,,,,
+259,IP Fingerprints - Reverse IP Lookup,duplicada,,ip-infraestructura,Misma herramienta que el id 221,https://ipfingerprints.com/reverseip.php,IP & MAC Address > Neighbor Domains,200,,,,
+260,Bing IP Search,no-herramienta,,ip-infraestructura,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.bing.com/search?q=ip%3A8.8.8.8,IP & MAC Address > Neighbor Domains,200,,,,si
+261,TCP/IP Utils - Domain Neighbors,candidata,baja,ip-infraestructura,,https://dnslytics.com/,IP & MAC Address > Neighbor Domains,200,,,,si
+262,MyIPNeighbors,muerta,,ip-infraestructura,"No responde, cerró o está obsoleta (sin respuesta)",https://www.my-ip-neighbors.com/,IP & MAC Address > Neighbor Domains,0,,,,
+263,CloudFlare Watch,revisar,,ip-infraestructura,Desvela el servidor real tras Cloudflare,https://www.crimeflare.com/,IP & MAC Address > Protected by Cloud Services,200,,,,
+264,CloudFail,revisar,,ip-infraestructura,Desvela el servidor real tras Cloudflare,https://github.com/m0rtem/CloudFail,IP & MAC Address > Protected by Cloud Services,200,2700,2024-03-26,,
+265,WiGLE: Wireless Network Mapping,candidata,alta,wifi-radio,,https://wigle.net/,IP & MAC Address > Wireless Network Info,200,,,,si
+266,OpenCellid: Database of Cell Towers,candidata,baja,wifi-radio,,https://opencellid.org/,IP & MAC Address > Wireless Network Info,200,,,,si
+267,Wireshark,no-herramienta,,ip-infraestructura,Forense de equipos o de red: fuera del enfoque de OsintBook,https://www.wireshark.org/download.html,IP & MAC Address > Network Analysis Tools,200,,,,
+268,NetworkMiner,no-herramienta,,ip-infraestructura,Forense de equipos o de red: fuera del enfoque de OsintBook,https://www.netresec.com/?page=Networkminer,IP & MAC Address > Network Analysis Tools,200,,,,
+269,Packet Total,muerta,,ip-infraestructura,"No responde, cerró o está obsoleta (sin respuesta)",https://www.packettotal.com/,IP & MAC Address > Network Analysis Tools,0,,,,
+270,checkip,candidata,baja,ip-infraestructura,,https://github.com/jreisinger/checkip,IP & MAC Address > Network Analysis Tools,200,253,2026-09-21,,
+271,Ki.tc,descartada,,ip-infraestructura,Enlace trampa para sacar la IP de otra persona,https://ki.tc,IP & MAC Address > IP Loggers,0,,,,
+272,Grabify,descartada,,ip-infraestructura,Enlace trampa para sacar la IP de otra persona,https://grabify.link,IP & MAC Address > IP Loggers,200,,,,
+273,IP Logger,descartada,,ip-infraestructura,Enlace trampa para sacar la IP de otra persona,https://iplogger.com/,IP & MAC Address > IP Loggers,200,,,,
+274,Google Images,candidata,alta,imagenes-video,,https://images.google.com/,Images / Videos / Docs > Images > Search,200,,,,si
+275,Bing Images,candidata,media,imagenes-video,,https://www.bing.com/images,Images / Videos / Docs > Images > Search,200,,,,si
+276,FaceCheck Facial Recognition Search,descartada,,imagenes-video,Reconocimiento facial sobre personas,https://facecheck.id/,Images / Videos / Docs > Images > Search,200,,,,revisar
+277,Surfface Face & People Search Engine,descartada,,imagenes-video,Reconocimiento facial sobre personas,https://surfface.com/,Images / Videos / Docs > Images > Search,200,,,,revisar
+278,PimEyes Face Search Engine,descartada,,imagenes-video,Reconocimiento facial sobre personas,https://pimeyes.com/en,Images / Videos / Docs > Images > Search,200,,,,no
+279,Yandex Images,candidata,alta,imagenes-video,,https://yandex.com/images/,Images / Videos / Docs > Images > Search,200,,,,si
+280,Baidu Images,candidata,baja,imagenes-video,,https://image.baidu.com/,Images / Videos / Docs > Images > Search,200,,,,si
+281,Twitter Image Search,no-herramienta,,imagenes-video,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://twitter.com/search?q=%3Csearchterm%3E&src=typd&vertical=default&f=images,Images / Videos / Docs > Images > Search,200,,,,si
+282,Imgur Search,no-herramienta,,imagenes-video,"Red social, tienda o plataforma general, no una herramienta OSINT",https://imgur.com/search,Images / Videos / Docs > Images > Search,200,,,,
+283,Photobucket,no-herramienta,,imagenes-video,"Red social, tienda o plataforma general, no una herramienta OSINT",https://photobucket.com/,Images / Videos / Docs > Images > Search,200,,,,
+284,7Photos.net,muerta,,imagenes-video,"No responde, cerró o está obsoleta (HTTP 200)",https://7photos.net/,Images / Videos / Docs > Images > Search,200,,,,
+285,Current Location,revisar,,imagenes-video,Fotos geolocalizadas de terceros,https://current-location.com/,Images / Videos / Docs > Images > Search,200,,,,
+286,Lenso.ai,revisar,,imagenes-video,Incluye búsqueda por cara,https://lenso.ai/,Images / Videos / Docs > Images > Search,200,,,,revisar
+287,CC Search,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://search.creativecommons.org/,Images / Videos / Docs > Images > Search,200,,,,
+288,CamFind App,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://camfindapp.com/,Images / Videos / Docs > Images > Search,200,,,,
+289,RevEye Reverse Image Search,candidata,baja,imagenes-video,,https://github.com/steven2358/reveye,Images / Videos / Docs > Images > Search,200,100,2024-08-31,,
+290,SmugMug Search,no-herramienta,,imagenes-video,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.smugmug.com/,Images / Videos / Docs > Images > Search,200,,,,
+291,ImageNet,muerta,,imagenes-video,"No responde, cerró o está obsoleta (sin respuesta)",https://image-net.org/,Images / Videos / Docs > Images > Search,0,,,,
+292,Places2,no-herramienta,,imagenes-video,"Lista, conjunto de datos o directorio de enlaces",http://places2.csail.mit.edu/,Images / Videos / Docs > Images > Search,200,,,,
+293,Image Identification Project,candidata,baja,imagenes-video,,https://www.imageidentify.com/,Images / Videos / Docs > Images > Search,200,,,,si
+294,SauceNAO,candidata,media,imagenes-video,,https://saucenao.com/,Images / Videos / Docs > Images > Search,200,,,,
+295,Picarta,candidata,media,geolocalizacion,,https://picarta.ai/,Images / Videos / Docs > Images > Search,200,,,,si
+296,FaceSeek Face Search Engine,descartada,,imagenes-video,Reconocimiento facial sobre personas,https://www.faceseek.online/,Images / Videos / Docs > Images > Search,200,,,,no
+297,Webstigram,muerta,,imagenes-video,"No responde, cerró o está obsoleta (HTTP 200)",https://websta.me/search-engine-optimization/,Images / Videos / Docs > Images > Instagram,200,,,,
+298,Instagram,no-herramienta,,imagenes-video,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.instagram.com/,Images / Videos / Docs > Images > Instagram,200,,,,
+299,Mini Instagram,no-herramienta,,imagenes-video,Enlace a una web de descargas de terceros (prohibido por §8),https://mini-for-instagram.en.softonic.com/,Images / Videos / Docs > Images > Instagram,412,,,,
+300,Imgrab,candidata,baja,imagenes-video,,https://www.imgrab.com/,Images / Videos / Docs > Images > Instagram,200,,,,
+301,Tofo.me,muerta,,imagenes-video,"No responde, cerró o está obsoleta (sin respuesta)",https://tofo.me/,Images / Videos / Docs > Images > Instagram,0,,,,
+302,Flickr,no-herramienta,,imagenes-video,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.flickr.com/,Images / Videos / Docs > Images > Flickr,200,,,,si
+303,Flickr Map,no-herramienta,,imagenes-video,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.flickr.com/map/,Images / Videos / Docs > Images > Flickr,200,,,,si
+304,My Pics Map,muerta,,imagenes-video,"No responde, cerró o está obsoleta (HTTP 200)",https://www.mypicsmap.com/,Images / Videos / Docs > Images > Flickr,200,,,,
+305,idGettr,candidata,baja,imagenes-video,,https://www.webfx.com/tools/idgettr/,Images / Videos / Docs > Images > Flickr,200,,,,
+306,Flickr Hive Mind,candidata,baja,imagenes-video,,https://flickrhivemind.net/,Images / Videos / Docs > Images > Flickr,200,,,,
+307,ExifEditor,candidata,baja,imagenes-video,,https://exifeditor.io,Images / Videos / Docs > Images > Metadata,200,,,,si
+308,ExifTool,publicada,,imagenes-video,Ficha: exiftool,https://exiftool.org/,Images / Videos / Docs > Images > Metadata,200,,,,si
+309,ExifViewer,candidata,baja,imagenes-video,,https://www.exifviewer.org/,Images / Videos / Docs > Images > Metadata,200,,,,
+310,FOCA,candidata,media,imagenes-video,,https://github.com/ElevenPaths/FOCA,Images / Videos / Docs > Images > Metadata,200,3695,2022-12-08,,si
+311,GeoSetter,candidata,baja,imagenes-video,,https://geosetter.de/en/main-en/,Images / Videos / Docs > Images > Metadata,200,,,,
+312,Jeffrey's Exif Viewer,muerta,,imagenes-video,"No responde, cerró o está obsoleta (HTTP 200)",https://regex.info/blog/,Images / Videos / Docs > Images > Metadata,200,,,,
+313,JPEGsnoop,candidata,baja,imagenes-video,,https://www.impulseadventure.com/photo/jpeg-snoop.html,Images / Videos / Docs > Images > Metadata,200,,,,
+314,Metapicz,muerta,,imagenes-video,"No responde, cerró o está obsoleta (sin respuesta)",https://metapicz.com/#landing,Images / Videos / Docs > Images > Metadata,0,,,,
+315,Search by Exif,muerta,,imagenes-video,"No responde, cerró o está obsoleta (HTTP 522)",https://exif.osint-tool.com,Images / Videos / Docs > Images > Metadata,522,,,,
+316,xeuledoc - Fetch metadata about any public Google document,candidata,baja,imagenes-video,,https://github.com/Malfrats/xeuledoc,Images / Videos / Docs > Images > Metadata,200,1043,2023-11-14,,
+317,Exiv2,candidata,baja,imagenes-video,,https://exiv2.org/,Images / Videos / Docs > Images > Metadata,200,,,,
+318,MediaInfo,candidata,baja,imagenes-video,,https://mediaarea.net/en/MediaInfo,Images / Videos / Docs > Images > Metadata,200,,,,
+319,Apache Tika,candidata,baja,imagenes-video,,https://tika.apache.org/,Images / Videos / Docs > Images > Metadata,200,,,,
+320,oletools,candidata,baja,imagenes-video,,https://github.com/decalage2/oletools,Images / Videos / Docs > Images > Metadata,200,3465,2026-02-14,,
+321,Hachoir,candidata,baja,imagenes-video,,https://hachoir.readthedocs.io/,Images / Videos / Docs > Images > Metadata,200,,,,
+322,C2PA Verify,candidata,media,imagenes-video,,https://c2paviewer.com/,Images / Videos / Docs > Images > Metadata,200,,,,
+323,Metadata2Go,candidata,baja,imagenes-video,,https://www.metadata2go.com/,Images / Videos / Docs > Images > Metadata,200,,,,si
+324,Ghiro,muerta,,imagenes-video,"No responde, cerró o está obsoleta (sin respuesta)",https://getghiro.org/,Images / Videos / Docs > Images > Forensics,0,,,,
+325,Forensically,candidata,alta,imagenes-video,,https://29a.ch/photo-forensics/,Images / Videos / Docs > Images > Forensics,200,,,,si
+326,i2OCR,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.i2ocr.com/,Images / Videos / Docs > Images > OCR,200,,,,
+327,New OCR,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.newocr.com/,Images / Videos / Docs > Images > OCR,200,,,,
+328,Online OCR,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.onlineocr.net/,Images / Videos / Docs > Images > OCR,200,,,,
+329,Creepy,no-herramienta,,imagenes-video,Abandonada hace años y poco usada,https://github.com/ilektrojohn/creepy,Images / Videos / Docs > Images > Tools,200,1513,2016-01-07,,
+330,Google Videos,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.google.com/videohp,Images / Videos / Docs > Videos > Search,200,,,,
+331,Bing Videos,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.bing.com/videos,Images / Videos / Docs > Videos > Search,200,,,,si
+332,Internet Archive Videos,no-herramienta,,imagenes-video,"Red social, tienda o plataforma general, no una herramienta OSINT",https://archive.org/details/movies,Images / Videos / Docs > Videos > Search,200,,,,
+333,Vines,no-herramienta,,imagenes-video,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/search?q=site:vine.co+%3Csearchterm%3E,Images / Videos / Docs > Videos > Search,200,,,,
+334,Dogpile,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.dogpile.com/,Images / Videos / Docs > Videos > Search,202,,,,si
+335,Geo Search Tool,candidata,baja,imagenes-video,,https://youtube.github.io/geo-search-tool/,Images / Videos / Docs > Videos > Search,200,,,,si
+336,blinkx Video Search,muerta,,imagenes-video,"No responde, cerró o está obsoleta (HTTP 200)",https://blinkx.com/,Images / Videos / Docs > Videos > Search,200,,,,
+337,Facebook Live Map,muerta,,imagenes-video,"No responde, cerró o está obsoleta (HTTP 400)",https://facebook.com/live,Images / Videos / Docs > Videos > Search,400,,,,si
+338,LiveLeak,muerta,,imagenes-video,"No responde, cerró o está obsoleta (HTTP 200)",https://www.liveleak.com/,Images / Videos / Docs > Videos > Search,200,,,,
+339,Metatube,candidata,baja,imagenes-video,,https://github.com/JVT038/MetaTube,Images / Videos / Docs > Videos > Search,200,377,2026-11-13,,
+340,Yahoo Video Search,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://video.search.yahoo.com/,Images / Videos / Docs > Videos > Search,200,,,,
+341,Search YouTube by Location,candidata,media,geolocalizacion,,https://mattw.io/youtube-geofind/,Images / Videos / Docs > Videos > Search,200,,,,si
+342,Print YouTube StoryBoard Instructions,no-herramienta,,imagenes-video,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://www.labnol.org/internet/print-youtube-video/28217,Images / Videos / Docs > Videos > Analyze / Record,200,,,,
+343,Print Storyboard from Youtube,muerta,,imagenes-video,"No responde, cerró o está obsoleta (sin respuesta)","javascript:(function(){a=ytplayer.config.args.storyboard_spec;if(!a){alert(""Sorry we cannot process this YouTube video. Could you please try another one"");exit();}b=a.split(""|"");base=b[0].split(""$"")[0]+""2/M"";c=b[3].split(""%23"");sigh=c[c.length-1];var imgs="""";t=ytplayer.config.args.length_seconds;n=Math.ceil(c[2]/(c[3]*c[4]));for(i=0;i<n;i++){imgs+=""<PICTURE='""+base+i+"".jpg%3Fsigh=""+sigh+""'><br/>"";}var title=ytplayer.config.args.title;msg=""<body style='background-color:#444;color:#eee;margin:20px%20auto;width:90%;text-align:center'%3E%3Ch2%3ETITLE%3C/h2%3E%3Cdiv%3EIMAGES%3C/div%3E%3Cbr/%3E%3Cem%3E%3Ca%20href='http://labnol.org/?p=28217'%20style='text-decoration:none;color:#fff;font-style:bold'%3EPrinted%20using%20the%20YouTube%20bookmarklet.%3C/a%3E%3C/em%3E%3C/body%3E%22;msg=msg.replace(%22TITLE%22,title).replace(%22IMAGES%22,imgs).replace(/PICTURE/g,%22img%20src%22);var%20labnol=window.open();labnol.document.open();labnol.document.write(msg);labnol.document.close();})();",Images / Videos / Docs > Videos > Analyze / Record,0,,,,
+344,Frame by Frame for YouTube,candidata,baja,imagenes-video,,https://chrome.google.com/webstore/detail/frame-by-frame-for-youtub/elkadbdicdciddfkdpmaolomehalghio?hl=en-GB,Images / Videos / Docs > Videos > Analyze / Record,200,,,,
+345,TubeChop,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://tubechop.com/,Images / Videos / Docs > Videos > Analyze / Record,200,,,,
+346,YouTube Data Tools,candidata,baja,imagenes-video,,https://tools.digitalmethods.net/netvizz/youtube/,Images / Videos / Docs > Videos > Analyze / Record,200,,,,
+347,Hooktube,muerta,,imagenes-video,"No responde, cerró o está obsoleta (HTTP 403)",https://hooktube.com/,Images / Videos / Docs > Videos > Analyze / Record,403,,,,
+348,yasiv-youtube,no-herramienta,,imagenes-video,Abandonada hace años y poco usada,https://yasiv.com/youtube/,Images / Videos / Docs > Videos > Analyze / Record,200,,,,
+349,SeeAllTheThings,no-herramienta,,imagenes-video,Abandonada hace años y poco usada,https://github.com/baywolf88/seeallthethings,Images / Videos / Docs > Webcams,200,129,2018-01-30,,
+350,Insecam,descartada,,imagenes-video,Acceso a cámaras ajenas mal configuradas,https://insecam.org/,Images / Videos / Docs > Webcams,0,,,,no
+351,EarthCam,candidata,baja,imagenes-video,,https://www.earthcam.com/,Images / Videos / Docs > Webcams,200,,,,si
+352,GoogleDocs,no-herramienta,,documentos-metadatos,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/?q=site:docs.google.com+%3Csearchterm%3E,Images / Videos / Docs > Documents > Search > Common GoogleDorks,200,,,,si
+353,GoogleDrive,no-herramienta,,documentos-metadatos,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/?q=site:drive.google.com+%3Csearchterm%3E,Images / Videos / Docs > Documents > Search > Common GoogleDorks,200,,,,si
+354,Dropbox,no-herramienta,,documentos-metadatos,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/?q=site:dl.dropbox.com+%3Csearchterm%3E,Images / Videos / Docs > Documents > Search > Common GoogleDorks,200,,,,si
+355,Amazon AWS,no-herramienta,,documentos-metadatos,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/search?q=site:s3.amazonaws.com+%3Csearchterm%3E,Images / Videos / Docs > Documents > Search > Common GoogleDorks,200,,,,
+356,OneDrive,no-herramienta,,documentos-metadatos,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/search?safe=off&q=site:onedrive.live.com+%3Csearchterm%3E,Images / Videos / Docs > Documents > Search > Common GoogleDorks,200,,,,
+357,Cryptome,no-herramienta,,documentos-metadatos,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/search?q=site:cryptome.org+%3Csearchterm%3E,Images / Videos / Docs > Documents > Search > Common GoogleDorks,200,,,,revisar
+358,Scribd,no-herramienta,,documentos-metadatos,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.scribd.com/,Images / Videos / Docs > Documents > Search,200,,,,
+359,WikiLeaks Search,revisar,,documentos-metadatos,Documentos filtrados,https://search.wikileaks.org/advanced,Images / Videos / Docs > Documents > Search,200,,,,
+360,RECAP Court Doc Repo,muerta,,documentos-metadatos,"No responde, cerró o está obsoleta (sin respuesta)",https://archive.recapthelaw.org/,Images / Videos / Docs > Documents > Search,0,,,,
+361,filessoo.com,no-herramienta,,documentos-metadatos,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://filessoo.com/,Images / Videos / Docs > Documents > Search,200,,,,
+362,Leaked Cables,duplicada,,documentos-metadatos,Misma herramienta que el id 359,https://search.wikileaks.org/plusd/,Images / Videos / Docs > Documents > Search,200,,,,
+363,Pastebin OSINT Harvester,no-herramienta,,documentos-metadatos,Abandonada hace años y poco usada,https://github.com/needmorecowbell/sniff-paste,Images / Videos / Docs > Documents > Paste Sites,200,338,2019-04-27,,
+364,What The Font,candidata,baja,imagenes-video,,https://www.myfonts.com/pages/whatthefont,Images / Videos / Docs > Fonts,200,,,,
+365,Font Squirrel,candidata,baja,imagenes-video,,https://www.fontsquirrel.com/matcherator,Images / Videos / Docs > Fonts,403,,,,
+366,IdentiFont,muerta,,imagenes-video,"No responde, cerró o está obsoleta (sin respuesta)",https://www.identifont.com/index.html,Images / Videos / Docs > Fonts,0,,,,
+367,What Font Is,candidata,baja,imagenes-video,,https://www.whatfontis.com/,Images / Videos / Docs > Fonts,200,,,,
+368,FB Email Search,no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://www.facebook.com/public?query=email@gmail.com&nomc=0,Social Networks > Facebook > Search,400,,,,si
+369,Recover FB Account,no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://www.facebook.com/login/identify?ctx=recover,Social Networks > Facebook > Search,400,,,,si
+370,Facebook Photos by ID,no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://www.facebook.com/photo.php?fbid=PHOTO-ID-HERE,Social Networks > Facebook > Search,404,,,,si
+371,FB Lookup ID,candidata,baja,redes-sociales,,https://lookup-id.com/,Social Networks > Facebook > Search,200,,,,si
+372,FB Identify (Requires Logout),no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://www.facebook.com/login/identify,Social Networks > Facebook > Search,400,,,,si
+373,Fedifinder,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 410)",https://fedifinder.glitch.me/,Social Networks > Fediverse/Mastodon,410,,,,
+374,Fediverse Observer,candidata,baja,redes-sociales,,https://fediverse.observer/,Social Networks > Fediverse/Mastodon,200,,,,
+375,Fediverse_OSINT,no-herramienta,,redes-sociales,Abandonada hace años y poco usada,https://github.com/cyfinoid/fediverse_osint,Social Networks > Fediverse/Mastodon,200,6,2022-12-27,,
+376,Masto,candidata,baja,redes-sociales,,https://github.com/C3n7ral051nt4g3ncy/Masto,Social Networks > Fediverse/Mastodon,200,276,2025-04-21,,si
+377,Inflact Instagram Viewer (Anonymous),revisar,,redes-sociales,Ver historias de Instagram sin que el dueño lo sepa,https://inflact.com/instagram-viewer/profile/,Social Networks > Instagram,200,,,,
+378,Osintgram,revisar,,redes-sociales,Extrae datos de cuentas de Instagram de terceros,https://github.com/Datalux/Osintgram,Social Networks > Instagram,200,16146,2026-10-30,,revisar
+379,Twitter Advanced Search,no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://twitter.com/search-advanced,Social Networks > Twitter > Search,200,,,,si
+380,Twitter Location Search,no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://twitter.com/search?q=geocode%3A36.1143855%2C-115.1727518%2C1km&src=typd,Social Networks > Twitter > Search,200,,,,si
+381,Twitter Date Search,no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://twitter.com/search?q=SearchTerm%20since:2016-03-01%20until:2016-03-02,Social Networks > Twitter > Search,200,,,,si
+382,Followerwonk,candidata,baja,redes-sociales,,https://followerwonk.com/,Social Networks > Twitter > Search,200,,,,si
+383,Twopcharts,muerta,,redes-sociales,"No responde, cerró o está obsoleta (sin respuesta)",https://twopcharts.com/,Social Networks > Twitter > Search,0,,,,
+384,TweeterID,candidata,baja,redes-sociales,,https://tweeterid.com/,Social Networks > Twitter > Search,200,,,,si
+385,Tweepsect,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 200)",https://tweepsect.com/,Social Networks > Twitter > Analytics > Profile,200,,,,
+386,Twitonomy,candidata,baja,redes-sociales,,https://www.twitonomy.com/,Social Networks > Twitter > Analytics > Profile,200,,,,si
+387,Foller.me Analytics,candidata,baja,redes-sociales,,https://foller.me/,Social Networks > Twitter > Analytics > Profile,200,,,,si
+388,X0rz Tweets_analyzer,candidata,baja,redes-sociales,,https://github.com/x0rz/tweets_analyzer,Social Networks > Twitter > Analytics > Profile,200,2980,2023-11-14,,
+389,RiteTag,no-herramienta,,redes-sociales,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://ritetag.com/,Social Networks > Twitter > Analytics > Hashtag,200,,,,
+390,TAGSExplorer,candidata,baja,redes-sociales,,https://tags.hawksey.info/tagsexplorer/,Social Networks > Twitter > Analytics > Hashtag,403,,,,
+391,Tweet Metadata,no-herramienta,,redes-sociales,"Documentación, guía o informe, no una herramienta",https://www.wsj.com/public/resources/documents/TweetMetadata.pdf,Social Networks > Twitter > Analytics,200,,,,
+392,Birdwatcher,no-herramienta,,redes-sociales,Abandonada hace años y poco usada,https://github.com/michenriksen/birdwatcher,Social Networks > Twitter > Analytics,200,417,2020-10-18,,
+393,Tinfoleak Web,revisar,,redes-sociales,"Perfila cuentas de X, incluida su ubicación",https://tinfoleak.com/,Social Networks > Twitter > Analytics,200,,,,
+394,Tinfoleak.py,revisar,,redes-sociales,"Perfila cuentas de X, incluida su ubicación",https://github.com/vaguileradiaz/tinfoleak,Social Networks > Twitter > Analytics,200,1988,2019-02-06,,revisar
+395,DMI-TCAT,no-herramienta,,redes-sociales,Abandonada hace años y poco usada,https://github.com/digitalmethodsinitiative/dmi-tcat,Social Networks > Twitter > Analytics,200,371,2024-11-06,sí,
+396,Twint,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/twintproject/twint,Social Networks > Twitter > Analytics,200,16409,2023-02-23,sí,si
+397,GeoSocial Footprint,muerta,,redes-sociales,"No responde, cerró o está obsoleta (sin respuesta)",https://geosocialfootprint.com/,Social Networks > Twitter > Location / Mapping,0,,,,
+398,One Million Tweet Map,muerta,,redes-sociales,"No responde, cerró o está obsoleta (sin respuesta)",https://onemilliontweetmap.com/,Social Networks > Twitter > Location / Mapping,0,,,,
+399,Creepy,duplicada,,redes-sociales,Mismo enlace que el id 329,https://github.com/ilektrojohn/creepy,Social Networks > Twitter > Location / Mapping,200,1513,2016-01-07,,
+400,Fedica,no-herramienta,,redes-sociales,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://fedica.com/,Social Networks > Twitter > Location / Mapping,200,,,,
+401,All My Tweets,candidata,baja,redes-sociales,,https://www.allmytweets.net/,Social Networks > Twitter > Archive / Deleted Tweets,200,,,,
+402,Spoonbill,candidata,baja,redes-sociales,,https://spoonbill.io/,Social Networks > Twitter > Archive / Deleted Tweets,200,,,,
+403,TweetVacuum,no-herramienta,,redes-sociales,Abandonada hace años y poco usada,https://github.com/UberKitten/TweetVacuum,Social Networks > Twitter > Archive / Deleted Tweets,200,34,2023-09-03,sí,
+404,Reddit Metis,candidata,baja,redes-sociales,,https://redditmetis.com/,Social Networks > Reddit,200,,,,si
+405,Reddit Archive,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 404)",https://www.redditarchive.com/,Social Networks > Reddit,404,,,,
+406,subreddits,candidata,baja,redes-sociales,,https://subreddits.org/,Social Networks > Reddit,200,,,,
+407,Reddit Comment History,candidata,baja,redes-sociales,,https://roadtolarissa.com/javascript/reddit-comment-visualizer/,Social Networks > Reddit,200,,,,
+408,LinkedInt - LinkedIn Recon Tool,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/vysecurity/LinkedInt,Social Networks > LinkedIn,200,1214,2023-03-06,sí,
+409,ScrapedIn,revisar,,redes-sociales,Extrae datos de empleados de LinkedIn,https://github.com/dchrastil/ScrapedIn,Social Networks > LinkedIn,200,1247,2024-04-11,,
+410,InSpy,revisar,,redes-sociales,Extrae datos de empleados de LinkedIn,https://github.com/jobroche/InSpy,Social Networks > LinkedIn,200,581,2023-07-11,,
+411,raven,no-herramienta,,redes-sociales,Abandonada hace años y poco usada,https://github.com/0x09AL/raven,Social Networks > LinkedIn,200,800,2020-05-18,,
+412,TikTok,no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://www.tiktok.com/@username,Social Networks > TikTok,200,,,,
+413,TikTok-OSINT,candidata,baja,redes-sociales,,https://github.com/Omicron166/TikTok-OSINT,Social Networks > TikTok,200,124,2022-10-30,,
+414,TTAnon,revisar,,redes-sociales,Ver perfiles de TikTok sin que el dueño lo sepa,https://ttanon.com/,Social Networks > TikTok,403,,,,
+415,Unfurl,candidata,media,redes-sociales,,https://github.com/obsidianforensics/unfurl,Social Networks > TikTok,200,792,2026-12-09,,
+416,yt-dlp,publicada,,redes-sociales,Ficha: yt-dlp,https://github.com/yt-dlp/yt-dlp,Social Networks > TikTok,200,214857,2026-12-12,,si
+417,Treeverse,candidata,baja,redes-sociales,,https://treeverse.app/,Social Networks > Bluesky,200,,,,
+418,Bellingcat Meta Content Library,no-herramienta,,redes-sociales,"Documentación, guía o informe, no una herramienta",https://bellingcat.gitbook.io/toolkit/more/all-tools/meta-content-library,Social Networks > Threads,200,,,,si
+419,Threads Dashboard,no-herramienta,,redes-sociales,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.threadsdashboard.com/,Social Networks > Threads,200,,,,
+420,Threads-Scraper,candidata,baja,redes-sociales,,https://github.com/Zeeshanahmad4/Threads-Scraper,Social Networks > Threads,200,150,2026-08-21,,
+421,ThreadsRecon,candidata,baja,redes-sociales,,https://github.com/offseq/threadsrecon,Social Networks > Threads,200,20,2025-04-09,,
+422,SteamOSINT,candidata,baja,redes-sociales,,https://github.com/Frontline-Femmes/Steam-OSINT,"Social Networks > Steam, Discord & Gaming Networks",200,34,2025-03-09,,
+423,Ask FM,muerta,,redes-sociales,"No responde, cerró o está obsoleta (sin respuesta)",https://ask.fm/%3Cusername%3E,Social Networks > Other Social Networks,0,,,,
+424,Myspace,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://myspace.com/,Social Networks > Other Social Networks,200,,,,
+425,Tumblr,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.tumblr.com/tagged/search,Social Networks > Other Social Networks,200,,,,
+426,BlackPlanet.com - Member Find,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 404)",https://www.blackplanet.com/user_search/index.html,Social Networks > Other Social Networks,404,,,,
+427,MiGente (Latino),muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 200)",https://migente.com/wp-login.php?redirect_to=https%3A%2F%2Fmigente.com%2Fuser_search%2Findex.html&bp-auth=1&action=bpnoaccess,Social Networks > Other Social Networks,200,,,,
+428,Asian Avenue,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 200)",https://blackplanet.com/,Social Networks > Other Social Networks,200,,,,
+429,Orkut (Brazil),muerta,,redes-sociales,"No responde, cerró o está obsoleta (sin respuesta)",https://orkut.google.com/,Social Networks > Other Social Networks,0,,,,
+430,Odnoklassniki,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://ok.ru/,Social Networks > Other Social Networks,200,,,,
+431,VK,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://vk.com/,Social Networks > Other Social Networks,200,,,,
+432,Delicious,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 200)",https://del.icio.us/,Social Networks > Other Social Networks,200,,,,
+433,TheHoodUp (NSFW),muerta,,redes-sociales,"No responde, cerró o está obsoleta (sin respuesta)",https://thehoodup.com/board/,Social Networks > Other Social Networks,0,,,,
+434,Share Secret Feedback,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://secreto.site/en/%3Cuser_id%3E,Social Networks > Other Social Networks,200,,,,
+435,Social Searcher,candidata,media,redes-sociales,,https://www.social-searcher.com/,Social Networks > Search,200,,,,si
+436,Google Social Search,no-herramienta,,redes-sociales,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.social-searcher.com/google-social-search/,Social Networks > Search,200,,,,si
+437,Talkwalker Social Media Search,candidata,baja,redes-sociales,,https://www.talkwalker.com/social-media-analytics-search,Social Networks > Search,200,,,,si
+438,PinGroupie,candidata,baja,redes-sociales,,https://pingroupie.com/,Social Networks > Search,200,,,,
+439,Comms Analyzer Toolbox,no-herramienta,,redes-sociales,Forense de equipos o de red: fuera del enfoque de OsintBook,https://github.com/bitsofinfo/comms-analyzer-toolbox,Instant Messaging > Chat Archive Analysis,200,101,2022-11-30,,
+440,Disboard,candidata,baja,redes-sociales,,https://disboard.org/,Instant Messaging > Discord,200,,,,si
+441,DiscordOSINT,no-herramienta,,redes-sociales,"Lista, conjunto de datos o directorio de enlaces",https://github.com/husseinmuhaisen/DiscordOSINT,Instant Messaging > Discord,200,615,2024-08-08,,
+442,Awesome OSINT,no-herramienta,,redes-sociales,"Lista, conjunto de datos o directorio de enlaces",https://github.com/jivoi/awesome-osint,Instant Messaging > Resources,200,31789,2026-12-10,,si
+443,OSINT Industries,duplicada,,redes-sociales,Mismo enlace que el id 25,https://www.osint.industries/,Instant Messaging > Signal / Phone Lookup,200,,,,no
+444,SlackPirate,no-herramienta,,redes-sociales,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/emtunc/SlackPirate,Instant Messaging > Slack,200,776,2025-01-31,,
+445,slack-intelbot,no-herramienta,,redes-sociales,Abandonada hace años y poco usada,https://github.com/pun1sh3r/slack-intelbot,Instant Messaging > Slack,200,4,2022-12-08,,
+446,slack-web-scraper,no-herramienta,,redes-sociales,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://github.com/iulspop/slack-web-scraper,Instant Messaging > Slack,200,80,2024-09-25,sí,
+447,Google CSE for Telegram links,candidata,baja,redes-sociales,,https://cse.google.com/cse?cx=006368593537057042503:efxu7xprihg,Instant Messaging > Telegram,200,,,,si
+448,Telegago,candidata,baja,redes-sociales,,https://tools.osintnewsletter.com/osint-tools/telegago-telegram,Instant Messaging > Telegram,200,,,,si
+449,Telegram-OSINT,no-herramienta,,redes-sociales,"Lista, conjunto de datos o directorio de enlaces",https://github.com/The-Osint-Toolbox/Telegram-OSINT,Instant Messaging > Telegram,200,2111,2026-11-14,,
+450,TGStat,candidata,media,redes-sociales,,https://tgstat.com/,Instant Messaging > Telegram,403,,,,si
+451,Tosint,candidata,baja,redes-sociales,,https://github.com/drego85/tosint,Instant Messaging > Telegram,200,885,2026-11-30,,si
+452,Sogou WeChat Search,candidata,baja,redes-sociales,,https://weixin.sogou.com/,Instant Messaging > WeChat / LINE,200,,,,si
+453,WechatSogou,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 404)",https://github.com/Chowency/WechatSogou,Instant Messaging > WeChat / LINE,404,,,,
+454,wechat-dump,no-herramienta,,redes-sociales,Forense de equipos o de red: fuera del enfoque de OsintBook,https://github.com/ppwwyyxx/wechat-dump,Instant Messaging > WeChat / LINE,200,2032,2026-02-23,,
+455,wechat-text-backup,no-herramienta,,redes-sociales,Forense de equipos o de red: fuera del enfoque de OsintBook,https://github.com/zhaofeng-shu33/wechat-text-backup,Instant Messaging > WeChat / LINE,200,20,2023-01-29,,
+456,linelog2py,no-herramienta,,redes-sociales,Forense de equipos o de red: fuera del enfoque de OsintBook,https://github.com/jyu0414/linelog2py,Instant Messaging > WeChat / LINE,200,8,2022-11-11,,
+457,line-message-analyzer,no-herramienta,,redes-sociales,Forense de equipos o de red: fuera del enfoque de OsintBook,https://github.com/chonyy/line-message-analyzer,Instant Messaging > WeChat / LINE,200,98,2025-08-13,,
+458,Email2WhatsApp,revisar,,redes-sociales,Relaciona correos de terceros con WhatsApp,https://github.com/dsonbaker/email2whatsapp,Instant Messaging > WhatsApp,200,209,2025-10-31,,
+459,WhatsApp-OSINT,revisar,,redes-sociales,Consulta datos de cuentas de WhatsApp de terceros,https://github.com/kinghacker0/WhatsApp-OSINT,Instant Messaging > WhatsApp,200,1373,2025-10-16,,
+460,InfoFlow Public People Search In Chilean,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://infoflow.cloud/,People Search Engines > General People Search,200,,,,
+461,ThatsThem,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://thatsthem.com/name-address-search,People Search Engines > General People Search,403,,,,no
+462,Melissa Data - People Finder,duplicada,,personas-usuarios,Mismo enlace que el id 22,https://www.melissa.com/,People Search Engines > General People Search,200,,,,
+463,PeekYou,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://www.peekyou.com/,People Search Engines > General People Search,200,,,,no
+464,Webmii,revisar,,personas-usuarios,Buscador de personas por nombre,https://webmii.com/,People Search Engines > General People Search,200,,,,si
+465,Snitch.name,muerta,,personas-usuarios,"No responde, cerró o está obsoleta (sin respuesta)",https://snitch.name/,People Search Engines > General People Search,0,,,,
+466,Lullar,duplicada,,personas-usuarios,Misma herramienta que el id 11,https://com.lullar.com/,People Search Engines > General People Search,200,,,,
+467,Yasni,revisar,,personas-usuarios,Buscador de personas por nombre,https://www.yasni.com/,People Search Engines > General People Search,200,,,,revisar
+468,findmypast.com,revisar,,personas-usuarios,Genealogía con datos de personas,https://www.findmypast.com/discover,People Search Engines > General People Search,403,,,,
+469,IDCrawl,revisar,,personas-usuarios,Buscador de personas por nombre,https://www.idcrawl.com/,People Search Engines > General People Search,202,,,,revisar
+470,FamilySearch.org,revisar,,personas-usuarios,Genealogía con datos de personas,https://familysearch.org/search/,People Search Engines > General People Search,200,,,,si
+471,Ancestry.com,revisar,,personas-usuarios,Genealogía con datos de personas,https://www.ancestry.com/search/,People Search Engines > General People Search,403,,,,si
+472,AnyWho,muerta,,personas-usuarios,"No responde, cerró o está obsoleta (HTTP 404)",https://www.anywho.com/whitepages,People Search Engines > General People Search,404,,,,
+473,Addresses.com,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://www.addresses.com/,People Search Engines > General People Search,403,,,,
+474,FaceCheckID,duplicada,,personas-usuarios,Mismo enlace que el id 276,https://facecheck.id/,People Search Engines > General People Search,200,,,,revisar
+475,usa-people-search.com,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://www.usa-people-search.com/,People Search Engines > General People Search,403,,,,
+476,The Knot,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://www.theknot.com/registry/couplesearch,People Search Engines > Registries,403,,,,
+477,Registry Finder,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://registryfinder.com:443/,People Search Engines > Registries,200,,,,
+478,My Registry,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://www.myregistry.com/,People Search Engines > Registries,200,,,,
+479,Amazon Registry Search,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://www.amazon.com/registries,People Search Engines > Registries,200,,,,
+480,The Bump,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://registry.thebump.com/babyregistrysearch,People Search Engines > Registries,200,,,,
+481,AYI.com,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://www.ayichat.com,Dating,302,,,,
+482,Plenty Of Fish.com,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://www.pof.com/,Dating,200,,,,
+483,eHarmony,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://www.eharmony.com/,Dating,200,,,,
+484,Farmers Only,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://www.farmersonly.com/,Dating,200,,,,
+485,Tinder,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://tinder.com/,Dating,200,,,,
+486,Bumble,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://bumble.com/,Dating,200,,,,
+487,Tantan,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://int.tantanapp.com,Dating,200,,,,
+488,AdultFriendFinder,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://www.adultfriendfinder.com,Dating,200,,,,
+489,BeautifulPeople.com,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://www.beautifulpeople.com/en-US,Dating,0,,,,
+490,Badoo,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://badoo.com,Dating,200,,,,
+491,Spark.com,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://spark.com,Dating,200,,,,
+492,Meetup,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.meetup.com/,Dating,200,,,,
+493,Hinge,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://hinge.co/en-gb,Dating,200,,,,
+494,Slydial,no-herramienta,,telefonos,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.slydial.com/,Telephone Numbers > Voicemail,200,,,,
+495,Numbering Plans,candidata,baja,telefonos,,https://www.numberingplans.com/?page=analysis&sub=phonenr,Telephone Numbers > International,200,,,,
+496,Numberway,revisar,,telefonos,Búsqueda inversa de teléfonos de terceros,https://www.numberway.com/,Telephone Numbers > International,200,,,,
+497,WhoCalld,muerta,,telefonos,"No responde, cerró o está obsoleta (sin respuesta)",https://whocalld.com/,Telephone Numbers,0,,,,
+498,Twilio Lookup,candidata,baja,telefonos,,https://www.twilio.com/lookup,Telephone Numbers,200,,,,
+499,Fone Finder,muerta,,telefonos,"No responde, cerró o está obsoleta (HTTP 200)",https://www.fonefinder.net/,Telephone Numbers,200,,,,
+500,True Caller,revisar,,telefonos,Identifica a quién pertenece un teléfono,https://www.truecaller.com/,Telephone Numbers,200,,,,revisar
+501,Reverse Genie,muerta,,telefonos,"No responde, cerró o está obsoleta (sin respuesta)",https://www.reversegenie.com/phone.php,Telephone Numbers,0,,,,
+502,SpyDialer,descartada,,telefonos,Buscador de personas o venta de datos personales,https://www.spydialer.com:443/default.aspx,Telephone Numbers,200,,,,no
+503,Phone Validator,candidata,baja,telefonos,,https://www.phonevalidator.com/index.aspx,Telephone Numbers,200,,,,si
+504,Phonerator,candidata,baja,telefonos,,https://www.martinvigo.com/phonerator/,Telephone Numbers,200,,,,
+505,Mr. Number,muerta,,telefonos,"No responde, cerró o está obsoleta (HTTP 200)",https://www.hiya.com/products/apps/hiya-spam-blocker,Telephone Numbers,200,,,,
+506,Next Caller,muerta,,telefonos,"No responde, cerró o está obsoleta (sin respuesta)",https://nextcaller.com/,Telephone Numbers,0,,,,
+507,Data24-7,revisar,,telefonos,Enriquecimiento comercial de datos personales,https://www.data24-7.com/signup.php,Telephone Numbers,200,,,,
+508,HLR Lookup Portal,revisar,,telefonos,Revela si un teléfono de un tercero está activo,https://www.hlr-lookups.com/en/start,Telephone Numbers,200,,,,
+509,OpenCNAM API,revisar,,telefonos,Identifica a quién pertenece un teléfono,https://api.opencnam.com/v2/phone/+19073372323,Telephone Numbers,401,,,,
+510,Numspy,revisar,,telefonos,Identifica a quién pertenece un teléfono,https://bhattsameer.github.io/numspy/,Telephone Numbers,200,,,,
+511,Numspy-Api,muerta,,telefonos,"No responde, cerró o está obsoleta (HTTP 404)",https://numspy.pythonanywhere.com/,Telephone Numbers,404,,,,
+512,Family Tree Now,descartada,,telefonos,Buscador de personas o venta de datos personales,https://www.familytreenow.com/search/genealogy/results?phoneno=(555)555-5555,Telephone Numbers,403,,,,
+513,Whitepages Reverse Phone,descartada,,telefonos,Buscador de personas o venta de datos personales,https://www.whitepages.com/reverse-phone,Telephone Numbers,200,,,,no
+514,Hiya (R$),revisar,,telefonos,Identifica a quién pertenece un teléfono,https://www.hiya.com/,Telephone Numbers,200,,,,
+515,Melissa Data - Property Viewer,muerta,,gobierno-registros,"No responde, cerró o está obsoleta (sin respuesta)",https://melissa-data.com,Public Records > Property Records,0,,,,
+516,Regrid (US Only),revisar,,gobierno-registros,Muestra propietarios de parcelas,https://regrid.com,Public Records > Property Records,200,,,,
+517,Emporis,muerta,,gobierno-registros,"No responde, cerró o está obsoleta (sin respuesta)",https://www.emporis.com/,Public Records > Property Records,0,,,,
+518,Neighbor Report,descartada,,gobierno-registros,Buscador de personas o venta de datos personales,https://neighbor.report/,Public Records > Property Records,403,,,,
+519,Redfin,no-herramienta,,gobierno-registros,"Red social, tienda o plataforma general, no una herramienta OSINT",https://redfin.com,Public Records > Property Records,405,,,,
+520,Nationwide County Court Records,no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://www.publicrecordcenter.com/onlinecourtrecords.htm,Public Records > Court / Criminal Records,200,,,,
+521,World Legal Information Institute,candidata,baja,gobierno-registros,,https://worldlii.org,Public Records > Court / Criminal Records,403,,,,
+522,Most Wanted Criminal Pages,no-herramienta,,gobierno-registros,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.fbi.gov/wanted/fugitives,Public Records > Court / Criminal Records,200,,,,
+523,Black Book Online - Criminal Search,revisar,,gobierno-registros,"Registros públicos de personas, incluidos penales",https://www.blackbookonline.info/,Public Records > Court / Criminal Records,200,,,,
+524,CrimeReports.com,muerta,,gobierno-registros,"No responde, cerró o está obsoleta (sin respuesta)",https://crimereports.com,Public Records > Court / Criminal Records,0,,,,
+525,Familywatchdog - Sex Offender Search,descartada,,gobierno-registros,Buscador de personas o venta de datos personales,https://www.familywatchdog.us/,Public Records > Court / Criminal Records,403,,,,
+526,The Inmate Locator,revisar,,gobierno-registros,Busca presos por nombre,https://www.bop.gov/inmateloc/,Public Records > Court / Criminal Records,200,,,,
+527,National Sex Offender Search,revisar,,gobierno-registros,Registro de delincuentes sexuales por nombre,https://www.nsopw.gov/,Public Records > Court / Criminal Records,200,,,,
+528,Mugshots.com,descartada,,gobierno-registros,Buscador de personas o venta de datos personales,https://mugshots.com,Public Records > Court / Criminal Records,200,,,,
+529,judyrecords,revisar,,gobierno-registros,Causas judiciales con nombres de particulares,https://www.judyrecords.com/,Public Records > Court / Criminal Records,200,,,,si
+530,Caselaw Access Project,candidata,baja,gobierno-registros,,https://case.law/,Public Records > Court / Criminal Records,200,,,,si
+531,CourtListener,candidata,baja,gobierno-registros,,https://courtlistener.com/,Public Records > Court / Criminal Records,200,,,,si
+532,Docket Alarm,candidata,baja,gobierno-registros,,https://docketalarm.com,Public Records > Court / Criminal Records,200,,,,
+533,Google Scholar Case Law,no-herramienta,,gobierno-registros,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://scholar.google.com/scholar_courts,Public Records > Court / Criminal Records,200,,,,
+534,PACER,candidata,baja,gobierno-registros,,https://pacer.uscourts.gov/,Public Records > Court / Criminal Records,200,,,,si
+535,Free Law RECAP Archive,duplicada,,gobierno-registros,Misma herramienta que el id 531,https://www.courtlistener.com/recap/,Public Records > Court / Criminal Records,200,,,,si
+536,UniCourt,candidata,baja,gobierno-registros,,https://unicourt.com/,Public Records > Court / Criminal Records,405,,,,si
+537,Federal Inmate Locator,duplicada,,gobierno-registros,Mismo enlace que el id 526,https://www.bop.gov/inmateloc/,Public Records > Court / Criminal Records,200,,,,
+538,Epstein Exposed,revisar,,gobierno-registros,Documentos con nombres de particulares y víctimas,https://epsteinexposed.com/,Public Records > Court / Criminal Records,200,,,,
+539,NC Salary DB,revisar,,gobierno-registros,Sueldos de empleados públicos con nombre,https://www.ncosc.gov/public-information/state-employee-salary-database,Public Records > Government Records,200,,,,
+540,Gov Data Canada,no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://open.canada.ca/data/en/dataset,Public Records > Government Records,200,,,,
+541,CA Salary DB,revisar,,gobierno-registros,Sueldos de empleados públicos con nombre,https://transparentcalifornia.com/,Public Records > Government Records,200,,,,
+542,BIN Base,revisar,,gobierno-registros,Base de datos de BIN de tarjetas,https://www.buybindatabase.binbase.com/,Public Records > Financial / Tax Resources,200,,,,
+543,VAT Research,candidata,baja,gobierno-registros,,https://www.belastingdienst.nl/,Public Records > Financial / Tax Resources,200,,,,
+544,NETR Online,no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://publicrecords.netronline.com/,Public Records > Financial / Tax Resources,200,,,,
+545,Sorted by Birth Date,duplicada,,gobierno-registros,Mismo enlace que el id 526,https://www.bop.gov/inmateloc/,Public Records > Birth Records,200,,,,
+546,Death Check,no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://www.deathindexes.com/,Public Records > Death Records,200,,,,
+547,Find A Grave,revisar,,gobierno-registros,Genealogía con datos de personas,https://www.findagrave.com/,Public Records > Death Records,200,,,,
+548,GraveInfo,revisar,,gobierno-registros,Genealogía con datos de personas,https://billiongraves.com/,Public Records > Death Records,200,,,,
+549,NACo County Explorer,no-herramienta,,gobierno-registros,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://explorer.naco.org/,Public Records > US County Data,200,,,,
+550,Voter Registration Data,muerta,,gobierno-registros,"No responde, cerró o está obsoleta (sin respuesta)",https://www.sos.secretary.state.gov/,Public Records > US Voter Records,0,,,,
+551,US Patent Office Search,candidata,baja,gobierno-registros,,https://www.uspto.gov/patents/search,Public Records > Patent Records,200,,,,
+552,Google Patent Search,candidata,baja,gobierno-registros,,https://patents.google.com/,Public Records > Patent Records,200,,,,
+553,Political MoneyLine,candidata,media,gobierno-registros,,https://www.opensecrets.org/,Public Records > US Political Records,200,,,,si
+554,MelissaData - Campaign Contributions,duplicada,,gobierno-registros,Mismo enlace que el id 515,https://melissa-data.com,Public Records > US Political Records,0,,,,
+555,Influence Explorer,candidata,baja,gobierno-registros,,https://influenceexplorer.com/,Public Records > US Political Records,200,,,,
+556,US Federal Election Commission,candidata,baja,gobierno-registros,,https://fec.gov/data,Public Records > US Political Records,200,,,,
+557,Every Politician,no-herramienta,,gobierno-registros,Abandonada hace años y poco usada,https://everypolitician.org/,Public Records > US Political Records,200,,,,
+558,Public Records?,no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://www.brbpublications.com/,Public Records,200,,,,
+559,The World Bank Open Data Catalog,no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://datacatalog.worldbank.org/,Public Records,200,,,,
+560,BRB Public Records,duplicada,,gobierno-registros,Mismo enlace que el id 558,https://www.brbpublications.com/,Public Records,200,,,,
+561,GOVDATA - Das Datenportal für Deutschland (German),no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://www.govdata.de/,Public Records,200,,,,
+562,Open-Data-Portal München (German),no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://opendata.muenchen.de/,Public Records,200,,,,
+563,Searchable FCC ID Database,duplicada,,gobierno-registros,Misma herramienta que el id 579,https://www.fcc.gov/oet/ea/fccid,Public Records,403,,,,
+564,OpenSanctions,candidata,alta,empresas-finanzas,,https://www.opensanctions.org/,Compliance & Risk Intelligence > Sanctions Screening,200,,,,si
+565,OFAC Sanctions List Search,candidata,media,empresas-finanzas,,https://sanctionssearch.ofac.treas.gov/,Compliance & Risk Intelligence > Sanctions Screening,200,,,,si
+566,EU Sanctions Tool,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (sin respuesta)",https://sanctions-tool.ec.europa.eu,Compliance & Risk Intelligence > Sanctions Screening,0,,,,
+567,dilisense,candidata,baja,empresas-finanzas,,https://dilisense.com/en,Compliance & Risk Intelligence > Sanctions Screening,200,,,,
+568,NameScan,candidata,baja,empresas-finanzas,,https://namescan.io,Compliance & Risk Intelligence > KYC / AML Tools,200,,,,
+569,OpenScreening,candidata,baja,empresas-finanzas,,https://resources.linkurious.com/openscreening,Compliance & Risk Intelligence > KYC / AML Tools,200,,,,
+570,Companies House,candidata,alta,empresas-finanzas,,https://find-and-update.company-information.service.gov.uk/,Compliance & Risk Intelligence > KYC / AML Tools,200,,,,si
+571,OpenOwnership,candidata,baja,empresas-finanzas,,https://www.openownership.org/en/,Compliance & Risk Intelligence > Beneficial Ownership Lookup,403,,,,si
+572,ICIJ Offshore Leaks Database,candidata,media,empresas-finanzas,,https://offshoreleaks.icij.org/,Compliance & Risk Intelligence > Beneficial Ownership Lookup,200,,,,si
+573,OCCRP Aleph,candidata,alta,empresas-finanzas,,https://aleph.occrp.org/,Compliance & Risk Intelligence > Beneficial Ownership Lookup,200,,,,si
+574,Public Records?,no-herramienta,,empresas-finanzas,"Lista, conjunto de datos o directorio de enlaces",https://publicrecords.searchsystems.net/,Compliance & Risk Intelligence,200,,,,
+575,The World Bank Open Data Catalog,duplicada,,empresas-finanzas,Mismo enlace que el id 559,https://datacatalog.worldbank.org/,Compliance & Risk Intelligence,200,,,,
+576,BRB Public Records,no-herramienta,,empresas-finanzas,"Lista, conjunto de datos o directorio de enlaces",https://www.brbpub.com/,Compliance & Risk Intelligence,200,,,,
+577,GOVDATA - Das Datenportal für Deutschland (German),duplicada,,empresas-finanzas,Mismo enlace que el id 561,https://www.govdata.de/,Compliance & Risk Intelligence,200,,,,
+578,Open-Data-Portal München (German),no-herramienta,,empresas-finanzas,"Lista, conjunto de datos o directorio de enlaces",https://www.opengov-muenchen.de/,Compliance & Risk Intelligence,200,,,,
+579,Searchable FCC ID Database,candidata,baja,empresas-finanzas,,https://fccid.io/,Compliance & Risk Intelligence,200,,,,si
+580,PepChecker,candidata,baja,empresas-finanzas,,https://pepchecker.com,Compliance & Risk Intelligence > Sanctions / PEP,200,,,,
+581,Ukraine PEP Register,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (HTTP 200)",https://pep.org.ua/en/,Compliance & Risk Intelligence > Sanctions / PEP,200,,,,
+582,EveryPolitician,duplicada,,empresas-finanzas,Mismo enlace que el id 557,https://everypolitician.org/,Compliance & Risk Intelligence > Sanctions / PEP,200,,,,
+583,AnnualReports.com,candidata,baja,empresas-finanzas,,https://www.annualreports.com/,Business Records > Annual Reports,200,,,,
+584,Public Register Online,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.annualreportservice.com/,Business Records > Annual Reports,0,,,,
+585,Public Register's Annual Report Service,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.prars.com/search/alpha/A,Business Records > Annual Reports,0,,,,
+586,International Registries,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (HTTP 410)",https://www.gov.uk/government/publications/overseas-registries/overseas-registries,Business Records > Annual Reports,410,,,,
+587,Commercial Register - Worldwide,no-herramienta,,empresas-finanzas,"Documentación, guía o informe, no una herramienta",https://www.sg.ch/recht/handelsregister-notariate.html,Business Records > General Info & News,200,,,,
+588,SEC.gov - EDGAR,candidata,media,empresas-finanzas,,https://www.sec.gov/submit-filings,Business Records > General Info & News,403,,,,si
+589,International White Pages,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (HTTP 200)",https://www.wayp.com/,Business Records > General Info & News,200,,,,
+590,UK Companies,duplicada,,empresas-finanzas,Misma herramienta que el id 570,https://www.gov.uk/get-information-about-a-company,Business Records > General Info & News,200,,,,
+591,Global EDGE Resource Directory,no-herramienta,,empresas-finanzas,"Lista, conjunto de datos o directorio de enlaces",https://globaledge.msu.edu/global-resources,Business Records > General Info & News,200,,,,
+592,Google Finance,no-herramienta,,empresas-finanzas,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.google.com/finance/,Business Records > General Info & News,200,,,,
+593,OpenCorporates,candidata,alta,empresas-finanzas,,https://opencorporates.com/,Business Records > Company Profiles,200,,,,si
+594,AIHIT,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (HTTP 502)",https://www.aihitdata.com/,Business Records > Company Profiles,502,,,,
+595,Plonked,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.plonked.com/,Business Records > Company Profiles,0,,,,
+596,Buzzfile,candidata,baja,empresas-finanzas,,https://www.buzzfile.com/Home/Basic,Business Records > Company Profiles,200,,,,
+597,LittleSis,candidata,baja,empresas-finanzas,,https://littlesis.org/,Business Records > Company Profiles,200,,,,si
+598,Rusprofile,candidata,baja,empresas-finanzas,,https://www.rusprofile.ru/,Business Records > Company Profiles,200,,,,
+599,Companies House,duplicada,,empresas-finanzas,Misma herramienta que el id 570,https://beta.companieshouse.gov.uk/,Business Records > Company Profiles,200,,,,
+600,Company Data Rex (EU),muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (HTTP 200)",https://www.cdrex.com/,Business Records > Company Profiles,200,,,,
+601,Europages,no-herramienta,,empresas-finanzas,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.europages.co.uk:443/,Business Records > Company Profiles,202,,,,
+602,Owler,candidata,baja,empresas-finanzas,,https://www.owler.com/corp,Business Records > Company Profiles,403,,,,
+603,Vault,no-herramienta,,empresas-finanzas,"Red social, tienda o plataforma general, no una herramienta OSINT",https://vault.com/,Business Records > Company Profiles,200,,,,
+604,Companies In The UK,candidata,baja,empresas-finanzas,,https://www.companiesintheuk.co.uk/,Business Records > Company Profiles,200,,,,
+605,UK Data,candidata,baja,empresas-finanzas,,https://ukdata.com/,Business Records > Company Profiles,200,,,,
+606,Orbis Directory,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (sin respuesta)",https://orbisdirectory.bvdinfo.com/version-2016121/OrbisDirectory/Companies,Business Records > Company Profiles,0,,,,
+607,Crunchbase,candidata,media,empresas-finanzas,,https://www.crunchbase.com/#/home/index,Business Records > Company Profiles,200,,,,si
+608,RecruitEm,no-herramienta,,empresas-finanzas,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://recruitin.net/,Business Records > Employee Profiles & Resumes,200,,,,
+609,LinkedIn,no-herramienta,,empresas-finanzas,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.linkedin.com/,Business Records > Employee Profiles & Resumes,200,,,,
+610,Jobster,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (HTTP 200)",https://jobster.com/,Business Records > Employee Profiles & Resumes,200,,,,
+611,XING,no-herramienta,,empresas-finanzas,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.xing.com/,Business Records > Employee Profiles & Resumes,200,,,,
+612,CVGadget,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (sin respuesta)",https://cvgadget.com/,Business Records > Employee Profiles & Resumes,0,,,,
+613,RBA - Business Information Resources,no-herramienta,,empresas-finanzas,"Lista, conjunto de datos o directorio de enlaces",https://www.rba.co.uk/sources/,Business Records > Additional Resources,200,,,,
+614,VAT Number Validation,candidata,baja,empresas-finanzas,,https://ec.europa.eu/taxation_customs/vies/?locale=en,Business Records > Additional Resources,200,,,,
+615,MyAccident - traffic accident map,revisar,,transporte,Informes de accidentes de tráfico,https://myaccident.org/,Transportation > Vehicle Records,403,,,,
+616,NHTSA Vehicle API,candidata,baja,transporte,,https://vpic.nhtsa.dot.gov/api/,Transportation > Vehicle Records,200,,,,
+617,FindByPlate,descartada,,transporte,Búsqueda de propietarios por matrícula,https://findbyplate.com/,Transportation > Vehicle Records,200,,,,
+618,carVertical VIN Decoder,candidata,baja,transporte,,https://www.carvertical.com/vin-decoder,Transportation > Vehicle Records,200,,,,
+619,autoDNA VIN Lookup,candidata,baja,transporte,,https://www.autodna.com/,Transportation > Vehicle Records,200,,,,
+620,VinDecodr,muerta,,transporte,"No responde, cerró o está obsoleta (HTTP 525)",https://vindecodr.com/,Transportation > Vehicle Records,525,,,,
+621,AutoRef (EU),candidata,baja,transporte,,https://www.autoref.eu/en,Transportation > Vehicle Records,200,,,,
+622,Carnet.ai,candidata,baja,transporte,,https://carnet.ai/,Transportation > Vehicle Records,200,,,,
+623,Finnik (NL),revisar,,transporte,Consulta de matrículas,https://finnik.nl/en,Transportation > Vehicle Records,200,,,,
+624,Flightradar24.com,candidata,alta,transporte,,https://www.flightradar24.com/,Transportation > Air Traffic Records,200,,,,si
+625,World Aeronautical Database,muerta,,transporte,"No responde, cerró o está obsoleta (sin respuesta)",https://worldaerodata.com/,Transportation > Air Traffic Records,0,,,,
+626,ADS-B Exchange,candidata,alta,transporte,,https://www.adsbexchange.com/,Transportation > Air Traffic Records,200,,,,si
+627,ADS-B.NL,candidata,baja,transporte,,https://www.ads-b.nl/index.php?pageno=9999,Transportation > Air Traffic Records,200,,,,si
+628,OpenAIP World Aeronautical Database,no-herramienta,,transporte,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.openaip.net/,Transportation > Air Traffic Records,200,,,,
+629,Velocity,muerta,,transporte,"No responde, cerró o está obsoleta (HTTP 404)",https://github.com/AndrewCTF/velocity,Transportation > Air Traffic Records,404,,,,si
+630,Vessel Tracker,candidata,baja,transporte,,https://www.vesseltracker.com/,Transportation > Marine Records,200,,,,
+631,Ship AIS,candidata,baja,transporte,,https://shipais.uk/,Transportation > Marine Records,200,,,,
+632,OpenSeaMap - The free nautical chart,candidata,baja,transporte,,https://www.openseamap.org,Transportation > Marine Records,403,,,,
+633,Vessel Finder,candidata,media,transporte,,https://www.vesselfinder.com/,Transportation > Marine Records,200,,,,si
+634,Global Fishing Watch,candidata,media,transporte,,https://globalfishingwatch.org,Transportation > Marine Records,200,,,,si
+635,Velocity,duplicada,,transporte,Mismo enlace que el id 629,https://github.com/AndrewCTF/velocity,Transportation > Marine Records,404,,,,si
+636,Deutsche Bahn Open-Data-Portal (German),no-herramienta,,transporte,"Lista, conjunto de datos o directorio de enlaces",https://data.deutschebahn.com/opendata,Transportation > Railway Records,200,,,,
+637,OpenRailwayMap,candidata,baja,transporte,,https://www.openrailwaymap.org/,Transportation > Railway Records,200,,,,si
+638,Treinposities (Dutch trains),candidata,baja,transporte,,https://treinposities.nl/,Transportation > Railway Records,200,,,,
+639,Satellite Tracking,candidata,baja,transporte,,https://www.n2yo.com/,Transportation,200,,,,
+640,Track-Trace,no-herramienta,,transporte,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.track-trace.com/,Transportation,200,,,,si
+641,Astrometry,candidata,baja,geolocalizacion,,https://nova.astrometry.net/,Geolocation Tools / Maps > Geolocation Tools,0,,,,
+642,SunCalc,publicada,,geolocalizacion,Ficha: suncalc,https://suncalc.net/,Geolocation Tools / Maps > Geolocation Tools,200,,,,si
+643,SunCalc,publicada,,geolocalizacion,Ficha: suncalc,https://suncalc.org/,Geolocation Tools / Maps > Geolocation Tools,200,,,,si
+644,GeoSpy,revisar,,geolocalizacion,Geolocaliza fotos de personas con IA,https://geospy.ai/,Geolocation Tools / Maps > Geolocation Tools,200,,,,
+645,GPSVisualizer,candidata,baja,geolocalizacion,,https://www.gpsvisualizer.com/geocode,Geolocation Tools / Maps > Coordinates,200,,,,si
+646,Military Grid Reference System Coordinates,no-herramienta,,geolocalizacion,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://dominoc925-pages.appspot.com/mapplets/cs_mgrs.html,Geolocation Tools / Maps > Coordinates,200,,,,
+647,Batch Geocoding,candidata,baja,geolocalizacion,,https://www.doogal.co.uk/BatchGeocoding,Geolocation Tools / Maps > Coordinates,200,,,,
+648,Batch Reverse Geocoding,duplicada,,geolocalizacion,Misma herramienta que el id 647,https://www.doogal.co.uk/BatchReverseGeocoding,Geolocation Tools / Maps > Coordinates,200,,,,
+649,Hyperlapse,no-herramienta,,mapas-satelite,Abandonada hace años y poco usada,https://github.com/TeehanLax/Hyperlapse.js,Geolocation Tools / Maps > Map Reporting Tools,200,2459,2020-02-29,,
+650,Google Maps Streetview Player,muerta,,mapas-satelite,"No responde, cerró o está obsoleta (sin respuesta)",https://brianfolts.com/driver/,Geolocation Tools / Maps > Map Reporting Tools,0,,,,
+651,ScribbleMaps,candidata,baja,mapas-satelite,,https://www.scribblemaps.com/,Geolocation Tools / Maps > Map Reporting Tools,200,,,,si
+652,Beholder,muerta,,mapas-satelite,"No responde, cerró o está obsoleta (sin respuesta)",https://beholder.infragard.io/,Geolocation Tools / Maps > Map Reporting Tools,0,,,,
+653,LiveUaMap,candidata,media,mapas-satelite,,https://liveuamap.com/,Geolocation Tools / Maps > Map Reporting Tools,200,,,,si
+654,OpenSignal,candidata,baja,mapas-satelite,,https://www.opensignal.com/,Geolocation Tools / Maps > Mobile Coverage,200,,,,
+655,AntennaSearch,candidata,baja,mapas-satelite,,https://www.antennasearch.com/,Geolocation Tools / Maps > Mobile Coverage,200,,,,
+656,OpenCelliD,duplicada,,mapas-satelite,Mismo enlace que el id 266,https://opencellid.org/,Geolocation Tools / Maps > Mobile Coverage,200,,,,si
+657,beaconDB,candidata,baja,mapas-satelite,,https://beacondb.net/,Geolocation Tools / Maps > Mobile Coverage,200,,,,
+658,Google Maps,candidata,alta,mapas-satelite,,https://www.google.com/maps/,Geolocation Tools / Maps,200,,,,si
+659,Bing Maps,candidata,baja,mapas-satelite,,https://www.bing.com/maps,Geolocation Tools / Maps,200,,,,si
+660,HERE Maps,candidata,baja,mapas-satelite,,https://maps.here.com/,Geolocation Tools / Maps,200,,,,
+661,Dual Maps,candidata,baja,mapas-satelite,,https://data.mashedworld.com/dualmaps/map.htm,Geolocation Tools / Maps,200,,,,
+662,Instant Google Street View,candidata,baja,mapas-satelite,,https://www.instantstreetview.com/,Geolocation Tools / Maps,200,,,,si
+663,Wikimapia,muerta,,mapas-satelite,"No responde, cerró o está obsoleta (HTTP 200)",https://wikimapia.org/#lang=en&lat=40.078071&lon=-100.458984&z=5&m=b,Geolocation Tools / Maps,200,,,,si
+664,OpenStreetMap,candidata,alta,mapas-satelite,,https://www.openstreetmap.org/,Geolocation Tools / Maps,200,,,,si
+665,Flash Earth,candidata,media,mapas-satelite,,https://zoom.earth/,Geolocation Tools / Maps,200,,,,si
+666,Historic Aerials,candidata,baja,mapas-satelite,,https://www.historicaerials.com/?javascript=&,Geolocation Tools / Maps,200,,,,
+667,Google Maps Update Alerts,muerta,,mapas-satelite,"No responde, cerró o está obsoleta (HTTP 404)",https://followyourworld.appspot.com/,Geolocation Tools / Maps,404,,,,
+668,Google Earth Overlays,no-herramienta,,mapas-satelite,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.mgmaps.com/kml/,Geolocation Tools / Maps,200,,,,si
+669,Yandex.Maps,candidata,media,mapas-satelite,,https://yandex.com/maps/,Geolocation Tools / Maps,200,,,,si
+670,Google Earth,candidata,alta,mapas-satelite,,https://earth.google.com/web/,Geolocation Tools / Maps,200,,,,si
+671,Baidu Maps,candidata,baja,mapas-satelite,,https://map.baidu.com/,Geolocation Tools / Maps,200,,,,si
+672,Corona,candidata,baja,mapas-satelite,,https://corona.cast.uark.edu/,Geolocation Tools / Maps,200,,,,
+673,Naver (Korean),candidata,baja,mapas-satelite,,https://map.naver.com/p/,Geolocation Tools / Maps,200,,,,
+674,OpenStreetMap,duplicada,,mapas-satelite,Mismo enlace que el id 664,https://www.openstreetmap.org/,Geolocation Tools / Maps,200,,,,si
+675,Overpass Turbo,candidata,media,mapas-satelite,,https://overpass-turbo.eu/,Geolocation Tools / Maps,200,,,,si
+676,EarthExplorer,candidata,media,mapas-satelite,,https://earthexplorer.usgs.gov/,Geolocation Tools / Maps,200,,,,si
+677,OpenStreetCam,candidata,baja,mapas-satelite,,https://kartaview.org/,Geolocation Tools / Maps,200,,,,si
+678,Travel by Drone,candidata,baja,mapas-satelite,,https://travelbydrone.com/,Geolocation Tools / Maps,200,,,,
+679,Hivemapper,candidata,baja,mapas-satelite,,https://hivemapper.com/,Geolocation Tools / Maps,200,,,,
+680,LandsatLook Viewer,candidata,baja,mapas-satelite,,https://landsatlook.usgs.gov/,Geolocation Tools / Maps,200,,,,
+681,NEXRAD Data Inventory Search,no-herramienta,,mapas-satelite,"Lista, conjunto de datos o directorio de enlaces",https://www.ncdc.noaa.gov/nexradinv/,Geolocation Tools / Maps,200,,,,
+682,MapQuest,no-herramienta,,mapas-satelite,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.mapquest.com/,Geolocation Tools / Maps,200,,,,
+683,OpenRailwayMap,duplicada,,mapas-satelite,Mismo enlace que el id 637,https://www.openrailwaymap.org/,Geolocation Tools / Maps,200,,,,si
+684,OpenInfrastructureMap,candidata,baja,mapas-satelite,,https://openinframap.org/,Geolocation Tools / Maps,200,,,,si
+685,Hiking & Biking Map,no-herramienta,,mapas-satelite,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://hikebikemap.org/,Geolocation Tools / Maps,200,,,,
+686,US Nav Guide Zip Code Data,muerta,,mapas-satelite,"No responde, cerró o está obsoleta (sin respuesta)",https://www.usnaviguide.com/,Geolocation Tools / Maps,0,,,,
+687,Wayback Imagery,candidata,media,mapas-satelite,,https://livingatlas.arcgis.com/wayback/,Geolocation Tools / Maps,200,,,,si
+688,SkyFi.com - Satellite Open Data,candidata,baja,mapas-satelite,,https://app.skyfi.com/explore/open,Geolocation Tools / Maps,200,,,,
+689,Google,candidata,alta,buscadores,,https://www.google.com/?gws_rd=ssl,Search Engines > General Search,200,,,,si
+690,Bing,candidata,media,buscadores,,https://www.bing.com/,Search Engines > General Search,200,,,,si
+691,DuckDuckGo,candidata,baja,buscadores,,https://duckduckgo.com/,Search Engines > General Search,200,,,,si
+692,Yahoo Advanced Web Search,muerta,,buscadores,"No responde, cerró o está obsoleta (HTTP 404)",https://search.yahoo.com/web/advanced,Search Engines > General Search,404,,,,si
+693,StartPage,candidata,baja,buscadores,,https://www.startpage.com/,Search Engines > General Search,200,,,,si
+694,Yandex,candidata,media,buscadores,,https://yandex.com/,Search Engines > General Search,200,,,,si
+695,Baidu,candidata,baja,buscadores,,https://www.baidu.com/,Search Engines > General Search,200,,,,si
+696,Google Advanced Search,duplicada,,buscadores,Misma herramienta que el id 689,https://www.google.com/advanced_search,Search Engines > General Search,200,,,,
+697,iZito,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.izito.com/,Search Engines > General Search,200,,,,
+698,Advangle,muerta,,buscadores,"No responde, cerró o está obsoleta (sin respuesta)",https://advangle.com/,Search Engines > General Search,0,,,,
+699,Instya,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.instya.com/,Search Engines > General Search,200,,,,si
+700,Hulbee,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://hulbee.com/de,Search Engines > General Search,200,,,,
+701,Mojeek,candidata,baja,buscadores,,https://mojeek.com/,Search Engines > General Search,200,,,,si
+702,Swisscows,candidata,baja,buscadores,,https://swisscows.com/en,Search Engines > General Search,200,,,,si
+703,Brave,candidata,baja,buscadores,,https://search.brave.com/,Search Engines > General Search,200,,,,si
+704,Stract,candidata,baja,buscadores,,https://stract.com/,Search Engines > General Search,200,,,,
+705,iSEEK,muerta,,buscadores,"No responde, cerró o está obsoleta (HTTP 404)",https://iseek.com/iseek/home.page,Search Engines > Meta Search,404,,,,
+706,eTools.ch,candidata,baja,buscadores,,https://www.etools.ch/,Search Engines > Meta Search,200,,,,
+707,PublicWWW,candidata,media,codigo-fuente,,https://publicwww.com/,Search Engines > Code Search,200,,,,si
+708,Searchcode,candidata,baja,codigo-fuente,,https://searchcode.com/,Search Engines > Code Search,200,,,,si
+709,NerdyData,candidata,baja,codigo-fuente,,https://www.nerdydata.com/reports/new,Search Engines > Code Search,200,,,,si
+710,Gitrob,candidata,baja,codigo-fuente,,https://github.com/michenriksen/gitrob,Search Engines > Code Search,200,6193,2022-09-20,sí,
+711,Github-Dorks,candidata,baja,codigo-fuente,,https://github.com/techgaun/github-dorks,Search Engines > Code Search,200,3317,2026-09-15,,
+712,GitLeaks,candidata,media,codigo-fuente,,https://github.com/gitleaks/gitleaks,Search Engines > Code Search,200,31747,2026-12-09,,si
+713,GlobalFile,muerta,,buscadores,"No responde, cerró o está obsoleta (HTTP 401)",https://globalfilesearch.com/,Search Engines > FTP Search,401,,,,
+714,FTP Google Dork,no-herramienta,,buscadores,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/search?q=inurl%3Aftp+-inurl%3Ahttp+-inurl%3Ahttps+ftpsearchterm,Search Engines > FTP Search,200,,,,
+715,Napalm FTP,revisar,,buscadores,Muestra archivos expuestos de terceros,https://www.searchftps.net/,Search Engines > FTP Search,403,,,,
+716,PubPeer,candidata,baja,buscadores,,https://pubpeer.com/,Search Engines > Academic / Publication Search,200,,,,
+717,Bielefeld Academic Search Engine,candidata,baja,buscadores,,https://www.base-search.net/Search/Advanced,Search Engines > Academic / Publication Search,200,,,,si
+718,Google Scholar,candidata,media,buscadores,,https://scholar.google.com/,Search Engines > Academic / Publication Search,200,,,,
+719,PubMed - National Center for Biotechnology Information,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://pubmed.ncbi.nlm.nih.gov/,Search Engines > Academic / Publication Search,200,,,,
+720,Open Library,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://openlibrary.org/,Search Engines > Academic / Publication Search,200,,,,
+721,JURN,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.jurn.org/,Search Engines > Academic / Publication Search,200,,,,
+722,UK National Archives,candidata,baja,buscadores,,https://discovery.nationalarchives.gov.uk/,Search Engines > Academic / Publication Search,200,,,,
+723,OpenGrey EU Papers,muerta,,buscadores,"No responde, cerró o está obsoleta (HTTP 200)",https://opengrey.eu/,Search Engines > Academic / Publication Search,200,,,,
+724,US Gov Publishing Office - FDsys,muerta,,buscadores,"No responde, cerró o está obsoleta (HTTP 200)",https://www.gpo.gov/fdsys/,Search Engines > Academic / Publication Search,200,,,,
+725,OpenDOAR,muerta,,buscadores,"No responde, cerró o está obsoleta (sin respuesta)",https://www.opendoar.org/search.php,Search Engines > Academic / Publication Search,0,,,,
+726,Microsoft Academic,muerta,,buscadores,"No responde, cerró o está obsoleta (HTTP 200)",https://academic.microsoft.com/,Search Engines > Academic / Publication Search,200,,,,
+727,Science Direct,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.sciencedirect.com/,Search Engines > Academic / Publication Search,403,,,,
+728,Think Tank Search,muerta,,buscadores,"No responde, cerró o está obsoleta (HTTP 200)",https://guides.library.harvard.edu/hks/think_tank_search,Search Engines > Academic / Publication Search,200,,,,
+729,Library Databases,no-herramienta,,buscadores,"Lista, conjunto de datos o directorio de enlaces",https://guides.uflib.ufl.edu/az.php,Search Engines > Academic / Publication Search,200,,,,
+730,Copyscape Plagiarism Checker,candidata,baja,buscadores,,https://www.copyscape.com/,Search Engines > Academic / Publication Search,200,,,,
+731,Lazy Scholar,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://lazyscholar.org/,Search Engines > Academic / Publication Search,200,,,,
+732,Open Access Scholarly Journals,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.pagepress.org/,Search Engines > Academic / Publication Search,200,,,,
+733,The Open Syllabus Project,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.opensyllabus.org/,Search Engines > Academic / Publication Search,200,,,,
+734,Science Publications,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.thescipub.com/,Search Engines > Academic / Publication Search,200,,,,
+735,arXiv.org,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://arxiv.org/,Search Engines > Academic / Publication Search,200,,,,si
+736,Google News Search,candidata,baja,buscadores,,https://news.google.com/news/advanced_news_search?,Search Engines > News Search,200,,,,si
+737,Flipboard,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://flipboard.com/,Search Engines > News Search,200,,,,
+738,YouGotTheNews,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://yougotthenews.com/,Search Engines > News Search,200,,,,
+739,NewspaperARCHIVE.com,candidata,baja,buscadores,,https://newspaperarchive.com/,Search Engines > News Search,403,,,,
+740,PressReader.com,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.pressreader.com/,Search Engines > News Search,200,,,,
+741,Newspaper Map,candidata,baja,buscadores,,https://newspapermap.com/,Search Engines > News Search,200,,,,
+742,NewsBrief,candidata,baja,buscadores,,https://emm.newsbrief.eu/NewsBrief/clusteredition/en/latest.html,Search Engines > News Search,200,,,,si
+743,AllYouCanRead.com,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.allyoucanread.com/,Search Engines > News Search,200,,,,si
+744,World News,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://wn.com/#/search,Search Engines > News Search,200,,,,
+745,NewsNow.co.uk,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.newsnow.co.uk/h/,Search Engines > News Search,200,,,,
+746,Hubii,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://hubii.com/,Search Engines > News Search,200,,,,
+747,Inshorts,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://inshorts.com/en/read,Search Engines > News Search,200,,,,
+748,NewsBot,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://getnewsbot.com/,Search Engines > News Search,200,,,,
+749,Colossus International Engine List,no-herramienta,,buscadores,"Lista, conjunto de datos o directorio de enlaces",https://www.searchenginecolossus.com/,Search Engines > Other Search,200,,,,
+750,Zenodo,no-herramienta,,buscadores,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://zenodo.org/,Search Engines > Other Search,200,,,,
+751,EntityCube,muerta,,buscadores,"No responde, cerró o está obsoleta (sin respuesta)",https://entitycube.research.microsoft.com/,Search Engines > Other Search,0,,,,
+752,FindTheData A Research Engine,muerta,,buscadores,"No responde, cerró o está obsoleta (sin respuesta)",https://www.findthedata.com/,Search Engines > Other Search,0,,,,
+753,wayparam,candidata,baja,buscadores,,https://github.com/aleff-github/wayparam,Search Engines > Search Tools,200,8,2026-12-02,,
+754,SearchDiggity,no-herramienta,,buscadores,Abandonada hace años y poco usada,https://bishopfox.com/resources,Search Engines > Search Tools,200,,,,
+755,Scanner-inurlbr,no-herramienta,,buscadores,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/googleinurl/SCANNER-INURLBR,Search Engines > Search Tools,200,879,2021-04-09,,
+756,Google Alerts,candidata,baja,buscadores,,https://www.google.com/alerts,Search Engines > Search Tools,200,,,,si
+757,Google Custom Search Engine,candidata,baja,buscadores,,https://cse.google.com/cse/,Search Engines > Search Tools,200,,,,si
+758,pagodo - Passive Google Dork,candidata,baja,buscadores,,https://github.com/opsdisk/pagodo,Search Engines > Search Tools,200,3419,2026-11-01,sí,si
+759,Google Trends,duplicada,,buscadores,Mismo enlace que el id 179,https://trends.google.com/trends/,Search Engines > Search Tools,200,,,,si
+760,dorksearch.com,no-herramienta,,buscadores,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.dorksearch.com/,Search Engines > Search Tools,200,,,,
+761,dorkgenerator.pages.dev,no-herramienta,,buscadores,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://dorkgenerator.pages.dev/,Search Engines > Search Tools,200,,,,
+762,dorksearch.netlify.app,no-herramienta,,buscadores,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://dorksearch.netlify.app/,Search Engines > Search Tools,200,,,,
+763,Google Hacking Database,no-herramienta,,buscadores,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.exploit-db.com/google-hacking-database,Search Engines > Search Engine Guides,200,,,,si
+764,Google Search Operators Guide,no-herramienta,,buscadores,"Documentación, guía o informe, no una herramienta",https://www.googleguide.com/advanced_operators_reference.html,Search Engines > Search Engine Guides,200,,,,
+765,Google Guide Cheat Sheet,no-herramienta,,buscadores,"Documentación, guía o informe, no una herramienta",https://www.googleguide.com/help/calculator.html,Search Engines > Search Engine Guides,200,,,,
+766,Live Journal Seek,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://ljseek.com/,Online Communities > Blog Search Engines,200,,,,
+767,Blog Search Engine,muerta,,redes-sociales,"No responde, cerró o está obsoleta (sin respuesta)",https://www.blogsearchengine.org/,Online Communities > Blog Search Engines,0,,,,
+768,Discord Bot List,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://discord.bots.gg/,Online Communities > Discord Servers,200,,,,
+769,ReconXplorer,candidata,baja,redes-sociales,,https://github.com/root7am/ReconXplorer,Online Communities > Discord Servers,200,70,2026-01-09,,
+770,Top.gg,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://top.gg/,Online Communities > Discord Servers,403,,,,
+771,BoardReader,candidata,baja,redes-sociales,,https://boardreader.com/,Online Communities > Forum Search Engines,200,,,,si
+772,Omgili,no-herramienta,,redes-sociales,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://webz.io/,Online Communities > Forum Search Engines,200,,,,
+773,Craigslist Forums,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://forums.craigslist.org/,Online Communities > Forum Search Engines,200,,,,
+774,Delphi Forum Search,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.delphiforums.com/,Online Communities > Forum Search Engines,200,,,,
+775,Google Groups Search,no-herramienta,,redes-sociales,"Red social, tienda o plataforma general, no una herramienta OSINT",https://groups.google.com/forum/#!overview,Online Communities > Forum Search Engines,200,,,,
+776,Mibbit,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 200)",https://search.mibbit.com/,Online Communities > IRC Search,200,,,,
+777,IRCP,candidata,baja,redes-sociales,,https://github.com/internet-relay-chat/IRCP,Online Communities > IRC Search,200,54,2023-10-04,,
+778,ircsnapshot,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 404)",https://github.com/bwall/ircsnapshot,Online Communities > IRC Search,404,,,,
+779,netsplit.de,candidata,baja,redes-sociales,,https://netsplit.de/channels/search.php,Online Communities > IRC Search,200,,,,
+780,Arctic Shift,candidata,baja,redes-sociales,,https://arctic-shift.photon-reddit.com/,Online Communities > Reddit Communities,200,,,,
+781,Cama's Reddit Search,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 404)",https://camas.github.io/reddit-search/,Online Communities > Reddit Communities,404,,,,si
+782,Reveddit,candidata,baja,redes-sociales,,https://www.reveddit.com/,Online Communities > Reddit Communities,200,,,,si
+783,Anna's Archive,descartada,,archivo-web,Distribución de obras con copyright sin permiso,https://annas-archive.org/,Archives > Web,0,,,,no
+784,Archive.is,candidata,alta,archivo-web,,https://archive.is/,Archives > Web,200,,,,
+785,Browsershots,muerta,,archivo-web,"No responde, cerró o está obsoleta (sin respuesta)",https://browsershots.org/,Archives > Web,0,,,,
+786,Cached Pages,candidata,baja,archivo-web,,https://www.cachedpages.com/,Archives > Web,403,,,,si
+787,Cached View,candidata,baja,archivo-web,,https://cachedview.com/,Archives > Web,200,,,,si
+788,Common Crawl,candidata,baja,archivo-web,,https://commoncrawl.org/,Archives > Web,200,,,,si
+789,Internet Archive: Wayback Machine,publicada,,archivo-web,Ficha: wayback-machine,https://web.archive.org/,Archives > Web,200,,,,si
+790,PDF My URL,no-herramienta,,archivo-web,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://pdfmyurl.com/,Archives > Web,200,,,,
+791,Screenshots.com,muerta,,archivo-web,"No responde, cerró o está obsoleta (sin respuesta)",https://www.screenshots.com/,Archives > Web,0,,,,
+792,Wayback Machine Chrome Extension,publicada,,archivo-web,Ficha: wayback-machine,https://chrome.google.com/webstore/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak,Archives > Web,200,,,,
+793,Textfiles.com,no-herramienta,,archivo-web,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://textfiles.com/,Archives > Web,0,,,,
+794,UK Web Archive,candidata,baja,archivo-web,,https://www.webarchive.org.uk/ukwa/,Archives > Web,200,,,,
+795,Waybackpack,candidata,baja,archivo-web,,https://github.com/jsvine/waybackpack,Archives > Web,200,3251,2025-04-21,,si
+796,Web Archive-RU,candidata,baja,archivo-web,,https://web-arhive.ru/,Archives > Web,200,,,,
+797,WebCite,muerta,,archivo-web,"No responde, cerró o está obsoleta (HTTP 200)",https://www.webcitation.org:443/query,Archives > Web,200,,,,
+798,Cryptome,revisar,,archivo-web,Archivo de documentos filtrados,https://cryptome.org/,Archives > Data Leaks,200,,,,revisar
+799,Databases.Today,descartada,,archivo-web,Buscador o archivo de datos filtrados de terceros,https://databases.today/,Archives > Data Leaks,200,,,,
+800,WikiLeaks,duplicada,,archivo-web,Misma herramienta que el id 359,https://wikileaks.org/,Archives > Data Leaks,200,,,,revisar
+801,Labeled Faces in the Wild DB,no-herramienta,,archivo-web,"Lista, conjunto de datos o directorio de enlaces",https://vis-www.cs.umass.edu/lfw/,Archives > Public Datasets,0,,,,
+802,Stanford Large Network Dataset Collection,no-herramienta,,archivo-web,"Lista, conjunto de datos o directorio de enlaces",https://snap.stanford.edu/data/#amazon,Archives > Public Datasets,200,,,,
+803,UCI Spambase Data Set,no-herramienta,,archivo-web,"Lista, conjunto de datos o directorio de enlaces",https://archive.ics.uci.edu/dataset/94/spambase,Archives > Public Datasets,200,,,,
+804,Visual Genome,no-herramienta,,archivo-web,"Lista, conjunto de datos o directorio de enlaces",https://visualgenome.org/,Archives > Public Datasets,200,,,,
+805,TV Closed Caption Search,candidata,baja,archivo-web,,https://archive.org/details/tv,Archives > Other Media,200,,,,
+806,Bing Translate,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://translator.bing.com/,Language Translation > Text,200,,,,si
+807,Cambridge Dictionary,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://dictionary.cambridge.org/,Language Translation > Text,200,,,,
+808,DeepL Translator,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.deepl.com/en/translator,Language Translation > Text,200,,,,si
+809,Free Translation,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://translation2.paralink.com/,Language Translation > Text,200,,,,
+810,Google Input Tools,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.google.com/inputtools/,Language Translation > Text,200,,,,
+811,Google Translate,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://translate.google.com/,Language Translation > Text,200,,,,si
+812,Slang Dictionary & Translator,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.noslang.com/,Language Translation > Text,200,,,,
+813,Slangit - The Slang Dictionary,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://slang.net/,Language Translation > Text,200,,,,
+814,Urban Dictionary,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.urbandictionary.com/,Language Translation > Text,200,,,,
+815,Wiktionary,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://en.wiktionary.org/,Language Translation > Text,200,,,,
+816,Word Reference,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.wordreference.com/,Language Translation > Text,418,,,,
+817,i2OCR,duplicada,,utilidades,Mismo enlace que el id 326,https://www.i2ocr.com/,Language Translation > Pictures,200,,,,
+818,New OCR,duplicada,,utilidades,Mismo enlace que el id 327,https://www.newocr.com/,Language Translation > Pictures,200,,,,
+819,Online OCR (SodaPDF),no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.sodapdf.com/pdf-tools/ocr-pdf/,Language Translation > Pictures,200,,,,
+820,Online OCR (onlineocr.net),duplicada,,utilidades,Mismo enlace que el id 328,https://www.onlineocr.net/,Language Translation > Pictures,200,,,,
+821,WhatTheFont,duplicada,,utilidades,Misma herramienta que el id 364,https://www.myfonts.com/pages/whatthefont/,Language Translation > Analysis,200,,,,
+822,Genymotion,no-herramienta,,codigo-fuente,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.genymotion.com/,Mobile OSINT > Android > Emulation Tools,200,,,,
+823,BlueStacks 2,no-herramienta,,codigo-fuente,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.bluestacks.com/,Mobile OSINT > Android > Emulation Tools,200,,,,
+824,Nox App Player,no-herramienta,,codigo-fuente,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.bignox.com/,Mobile OSINT > Android > Emulation Tools,200,,,,
+825,Apk Online,muerta,,codigo-fuente,"No responde, cerró o está obsoleta (sin respuesta)",https://apk.online/,Mobile OSINT > Android > Emulation Tools,0,,,,
+826,Facebook,no-herramienta,,codigo-fuente,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.facebook.com/,Mobile OSINT > Android > Apps > Social Networking,400,,,,si
+827,LinkedIn,duplicada,,codigo-fuente,Mismo enlace que el id 609,https://www.linkedin.com/,Mobile OSINT > Android > Apps > Social Networking,200,,,,
+828,Twitter,no-herramienta,,codigo-fuente,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.twitter.com/,Mobile OSINT > Android > Apps > Social Networking,200,,,,si
+829,Pinterest,no-herramienta,,codigo-fuente,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.pinterest.com/,Mobile OSINT > Android > Apps > Social Networking,200,,,,
+830,Signal Private Messenger,no-herramienta,,codigo-fuente,"Red social, tienda o plataforma general, no una herramienta OSINT",https://signal.org/,Mobile OSINT > Android > Apps > Instant Messaging,200,,,,
+831,"Riot.im - Communicate, your way",no-herramienta,,codigo-fuente,"Red social, tienda o plataforma general, no una herramienta OSINT",https://riot.im/,Mobile OSINT > Android > Apps > Instant Messaging,200,,,,
+832,Telegram,no-herramienta,,codigo-fuente,"Red social, tienda o plataforma general, no una herramienta OSINT",https://telegram.org/,Mobile OSINT > Android > Apps > Instant Messaging,200,,,,si
+833,Snapchat,no-herramienta,,codigo-fuente,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.snapchat.com/,Mobile OSINT > Android > Apps > Instant Messaging,200,,,,
+834,WhatsApp Messenger,no-herramienta,,codigo-fuente,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.whatsapp.com/,Mobile OSINT > Android > Apps > Instant Messaging,400,,,,
+835,Kik,no-herramienta,,codigo-fuente,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.kik.com/,Mobile OSINT > Android > Apps > Instant Messaging,200,,,,
+836,Yik Yak,no-herramienta,,codigo-fuente,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.yikyak.com/,Mobile OSINT > Android > Apps > Instant Messaging,200,,,,
+837,LINE,no-herramienta,,codigo-fuente,"Red social, tienda o plataforma general, no una herramienta OSINT",https://line.me/,Mobile OSINT > Android > Apps > Instant Messaging,200,,,,
+838,Instagram,duplicada,,codigo-fuente,Mismo enlace que el id 298,https://www.instagram.com/,Mobile OSINT > Android > Apps > Pictures,200,,,,
+839,Flickr,duplicada,,codigo-fuente,Mismo enlace que el id 302,https://www.flickr.com/,Mobile OSINT > Android > Apps > Pictures,200,,,,si
+840,Periscope,muerta,,codigo-fuente,"No responde, cerró o está obsoleta (HTTP 200)",https://www.periscope.tv/,Mobile OSINT > Android > Apps > Streaming Video,200,,,,
+841,Meerkat,muerta,,codigo-fuente,"No responde, cerró o está obsoleta (sin respuesta)",https://meerkatapp.co/,Mobile OSINT > Android > Apps > Streaming Video,0,,,,
+842,Vine,muerta,,codigo-fuente,"No responde, cerró o está obsoleta (HTTP 200)",https://vine.co/,Mobile OSINT > Android > Apps > Streaming Video,200,,,,
+843,Truecaller,duplicada,,codigo-fuente,Mismo enlace que el id 500,https://www.truecaller.com/,Mobile OSINT > Android > Apps,200,,,,revisar
+844,APKLeaks,candidata,baja,codigo-fuente,,https://github.com/dwisiswant0/apkleaks,Mobile OSINT > App Analysis,200,6414,2025-08-20,,
+845,APKtool,candidata,baja,codigo-fuente,,https://apktool.org/,Mobile OSINT > App Analysis,200,,,,
+846,JADX,candidata,media,codigo-fuente,,https://github.com/skylot/jadx,Mobile OSINT > App Analysis,200,52291,2026-12-09,,si
+847,MobSF,candidata,media,codigo-fuente,,https://github.com/MobSF/Mobile-Security-Framework-MobSF,Mobile OSINT > App Analysis,200,22510,2026-12-10,,si
+848,Autopsy,no-herramienta,,codigo-fuente,Forense de equipos o de red: fuera del enfoque de OsintBook,https://www.autopsy.com/,Mobile OSINT > Device Forensics,200,,,,
+849,Frida,no-herramienta,,codigo-fuente,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://frida.re/,Mobile OSINT > Device Forensics,200,,,,si
+850,Charles Proxy,no-herramienta,,codigo-fuente,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.charlesproxy.com/,Mobile OSINT > iOS,200,,,,
+851,Lynxio OSINT,revisar,,codigo-fuente,Busca teléfonos y correos de terceros,https://lynxio.io/,Mobile OSINT > iOS,200,,,,
+852,OSINT Researcher,candidata,baja,codigo-fuente,,https://apps.apple.com/us/app/osint-researcher/id6747302251,Mobile OSINT > iOS,200,,,,
+853,Reddit Deep Web,no-herramienta,,dark-web,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.reddit.com/r/deepweb/,Dark Web > General Info,200,,,,
+854,Reddit Onions,no-herramienta,,dark-web,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.reddit.com/r/onions/,Dark Web > General Info,200,,,,
+855,Reddit Darknet,no-herramienta,,dark-web,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.reddit.com/r/darknet/,Dark Web > General Info,200,,,,
+856,Tor Download,candidata,alta,navegacion-opsec,,https://www.torproject.org/download/,Dark Web > Clients,200,,,,si
+857,Freenet Project,candidata,baja,navegacion-opsec,,https://www.hyphanet.org/,Dark Web > Clients,200,,,,
+858,I2P Anonymous Network,candidata,baja,navegacion-opsec,,https://i2p.net/,Dark Web > Clients,200,,,,
+859,OnionScan,candidata,baja,dark-web,,https://github.com/s-rah/onionscan,Dark Web > Discovery,200,3329,2024-08-09,,si
+860,TorBot,revisar,,dark-web,Rastreador de servicios .onion,https://github.com/DedSecInside/TorBot,Dark Web > Discovery,200,5320,2026-11-29,,si
+861,Tor Scan,muerta,,dark-web,"No responde, cerró o está obsoleta (HTTP 200)",https://www.torscan.io/,Dark Web > Discovery,200,,,,
+862,Onioff,revisar,,dark-web,Rastreador de servicios .onion,https://github.com/k4m4/onioff,Dark Web > Discovery,200,727,2022-08-04,,si
+863,Hunchly Hidden Services Report,muerta,,dark-web,"No responde, cerró o está obsoleta (sin respuesta)",https://darkweb.hunch.ly/,Dark Web > Discovery,0,,,,
+864,docker-onion-nmap,muerta,,dark-web,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/milesrichardson/docker-onion-nmap,Dark Web > Discovery,200,551,2017-10-24,,
+865,Onion Investigator,muerta,,dark-web,"No responde, cerró o está obsoleta (sin respuesta)",https://oint.ctrlbox.com/,Dark Web > Discovery,0,,,,
+866,Onion Cab,muerta,,dark-web,"No responde, cerró o está obsoleta (sin respuesta)",https://onion.cab/,Dark Web > TOR Search,0,,,,
+867,Ahmia,revisar,,dark-web,Buscador de servicios .onion,https://ahmia.fi/,Dark Web > TOR Search,200,,,,si
+868,Hidden Wiki,muerta,,dark-web,"No responde, cerró o está obsoleta (HTTP 200)",https://thehiddenwiki.org/,Dark Web > TOR Directories,200,,,,
+869,Web O Proxy,muerta,,dark-web,"No responde, cerró o está obsoleta (HTTP 200)",https://weboproxy.com/,Dark Web,200,,,,
+870,IACA Dark Web Investigation Support,muerta,,dark-web,"No responde, cerró o está obsoleta (sin respuesta)",https://iaca-darkweb-tools.com/,Dark Web,0,,,,
+871,DeepFake-Detect,candidata,baja,noticias-desinformacion,,https://github.com/dessa-oss/DeepFake-Detection,Disinformation & Media Verification > Deepfake Detection,200,666,2022-11-22,,
+872,DeepFake-Image-Detection,muerta,,noticias-desinformacion,"No responde, cerró o está obsoleta (HTTP 404)",https://github.com/rmkemker/DeepFake-Image-Detection,Disinformation & Media Verification > Deepfake Detection,404,,,,
+873,DeepSafe,candidata,baja,noticias-desinformacion,,https://github.com/siddharthksah/DeepSafe,Disinformation & Media Verification > Deepfake Detection,200,126,2026-09-20,,
+874,DeepfakeBench,no-herramienta,,noticias-desinformacion,"Lista, conjunto de datos o directorio de enlaces",https://github.com/SCLBD/DeepfakeBench,Disinformation & Media Verification > Deepfake Detection,200,1150,2025-08-20,,
+875,DeepfakeDetector,candidata,baja,noticias-desinformacion,,https://github.com/TRahulsingh/DeepfakeDetector,Disinformation & Media Verification > Deepfake Detection,200,39,2026-04-21,,
+876,FaceForensics++,no-herramienta,,noticias-desinformacion,"Lista, conjunto de datos o directorio de enlaces",https://www.faceforensics.com/,Disinformation & Media Verification > Deepfake Detection,200,,,,
+877,InVID-WeVerify Verification Plugin,candidata,alta,noticias-desinformacion,,https://www.invid-project.eu/tools-and-services/invid-verification-plugin/,Disinformation & Media Verification > Deepfake Detection,200,,,,si
+878,TruthScan Deepfake Detector,candidata,baja,noticias-desinformacion,,https://truthscan.com/,Disinformation & Media Verification > Deepfake Detection,200,,,,
+879,Duke Reporters' Lab,no-herramienta,,noticias-desinformacion,"Lista, conjunto de datos o directorio de enlaces",https://reporterslab.org/,Disinformation & Media Verification > Fact-checking Tools,200,,,,
+880,Hoaxy,muerta,,noticias-desinformacion,"No responde, cerró o está obsoleta (HTTP 200)",https://hoaxy.osome.iu.edu/,Disinformation & Media Verification > Fact-checking Tools,200,,,,si
+881,PolitiFact,no-herramienta,,noticias-desinformacion,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.politifact.com/,Disinformation & Media Verification > Fact-checking Tools,200,,,,
+882,SciCheck,no-herramienta,,noticias-desinformacion,"Red social, tienda o plataforma general, no una herramienta OSINT",https://factcheck.org/scicheck/,Disinformation & Media Verification > Fact-checking Tools,200,,,,
+883,Snopes,no-herramienta,,noticias-desinformacion,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.snopes.com/,Disinformation & Media Verification > Fact-checking Tools,200,,,,si
+884,Stop Fake Tools,no-herramienta,,noticias-desinformacion,"Red social, tienda o plataforma general, no una herramienta OSINT",http://www.stopfake.org/,Disinformation & Media Verification > Fact-checking Tools,200,,,,
+885,ImgOps,candidata,media,noticias-desinformacion,,https://imgops.com/,Disinformation & Media Verification > Reverse Media Search,200,,,,si
+886,TinEye Reverse Image Search,publicada,,noticias-desinformacion,Ficha: tineye,https://tineye.com/,Disinformation & Media Verification > Reverse Media Search,200,,,,si
+887,FotoForensics,candidata,alta,noticias-desinformacion,,https://fotoforensics.com/,Disinformation & Media Verification > Source Verification,200,,,,si
+888,Verification Handbook,no-herramienta,,noticias-desinformacion,"Documentación, guía o informe, no una herramienta",https://verificationhandbook.com/,Disinformation & Media Verification > Source Verification,200,,,,
+889,Verification Junkie,muerta,,noticias-desinformacion,"No responde, cerró o está obsoleta (sin respuesta)",https://verificationjunkie.com/,Disinformation & Media Verification > Source Verification,0,,,,
+890,Bitcoin Who's Who,candidata,baja,criptomonedas,,https://www.bitcoinwhoswho.com/,Blockchain & Cryptocurrency > Bitcoin,200,,,,
+891,BitRef,candidata,baja,criptomonedas,,https://bitref.com/,Blockchain & Cryptocurrency > Bitcoin,403,,,,si
+892,Blockonomics,candidata,baja,criptomonedas,,https://www.blockonomics.co/,Blockchain & Cryptocurrency > Bitcoin,200,,,,
+893,Blockr.io,muerta,,criptomonedas,"No responde, cerró o está obsoleta (sin respuesta)",https://blockr.io/,Blockchain & Cryptocurrency > Bitcoin,0,,,,
+894,Blocktrail,muerta,,criptomonedas,"No responde, cerró o está obsoleta (HTTP 404)",https://www.blocktrail.com/BTC,Blockchain & Cryptocurrency > Bitcoin,404,,,,
+895,Orbit,candidata,baja,criptomonedas,,https://github.com/s0md3v/Orbit,Blockchain & Cryptocurrency > Bitcoin,200,626,2022-07-15,,si
+896,Wallet Explorer,candidata,baja,criptomonedas,,https://www.walletexplorer.com/,Blockchain & Cryptocurrency > Bitcoin,200,,,,si
+897,Bitcoin Abuse Database,candidata,baja,criptomonedas,,https://bitcoinabuse.com/,Blockchain & Cryptocurrency > Chain Analysis Platforms,200,,,,si
+898,Bitcoin Who's Who,duplicada,,criptomonedas,Mismo enlace que el id 890,https://www.bitcoinwhoswho.com/,Blockchain & Cryptocurrency > Chain Analysis Platforms,200,,,,
+899,BitRef,duplicada,,criptomonedas,Mismo enlace que el id 891,https://bitref.com/,Blockchain & Cryptocurrency > Chain Analysis Platforms,403,,,,si
+900,Blockchair,candidata,media,criptomonedas,,https://blockchair.com/,Blockchain & Cryptocurrency > Chain Analysis Platforms,401,,,,si
+901,Blockscan,candidata,baja,criptomonedas,,https://blockscan.com/,Blockchain & Cryptocurrency > Chain Analysis Platforms,200,,,,si
+902,Etherscan,candidata,alta,criptomonedas,,https://etherscan.io/,Blockchain & Cryptocurrency > Chain Analysis Platforms,200,,,,si
+903,Iris,candidata,baja,criptomonedas,,https://iriscan.app/,Blockchain & Cryptocurrency > Chain Analysis Platforms,200,,,,
+904,OXT.me,muerta,,criptomonedas,"No responde, cerró o está obsoleta (sin respuesta)",https://oxt.me/,Blockchain & Cryptocurrency > Chain Analysis Platforms,0,,,,si
+905,Wallet Explorer,duplicada,,criptomonedas,Mismo enlace que el id 896,https://www.walletexplorer.com/,Blockchain & Cryptocurrency > Chain Analysis Platforms,200,,,,si
+906,DefiLlama,no-herramienta,,criptomonedas,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://defillama.com/,Blockchain & Cryptocurrency > DeFi & DEX Tracing,200,,,,
+907,Dune Analytics,candidata,baja,criptomonedas,,https://dune.com/,Blockchain & Cryptocurrency > DeFi & DEX Tracing,200,,,,
+908,Etherscan,duplicada,,criptomonedas,Mismo enlace que el id 902,https://etherscan.io/,Blockchain & Cryptocurrency > Ethereum,200,,,,si
+909,Arkham Intelligence,candidata,media,criptomonedas,,https://intel.arkm.com/,Blockchain & Cryptocurrency > Mixer Tracking,200,,,,
+910,Breadcrumbs.app,candidata,baja,criptomonedas,,https://www.breadcrumbs.app/,Blockchain & Cryptocurrency > Mixer Tracking,200,,,,si
+911,MetaSleuth,candidata,baja,criptomonedas,,https://metasleuth.io/,Blockchain & Cryptocurrency > Mixer Tracking,200,,,,
+912,MistTrack,candidata,baja,criptomonedas,,https://misttrack.io/,Blockchain & Cryptocurrency > Mixer Tracking,200,,,,
+913,OFAC Sanctions List Search,duplicada,,criptomonedas,Mismo enlace que el id 565,https://sanctionssearch.ofac.treas.gov/,Blockchain & Cryptocurrency > Mixer Tracking,200,,,,si
+914,Monero Blocks,muerta,,criptomonedas,"No responde, cerró o está obsoleta (HTTP 200)",https://localmonero.co/blocks/,Blockchain & Cryptocurrency > Monero,200,,,,
+915,XMRChain.net,muerta,,criptomonedas,"No responde, cerró o está obsoleta (sin respuesta)",https://xmrchain.net/,Blockchain & Cryptocurrency > Monero,0,,,,
+916,Bitquery Explorer,candidata,baja,criptomonedas,,https://explorer.bitquery.io/,Blockchain & Cryptocurrency > Multi-Chain Explorers,403,,,,
+917,Blockchair,duplicada,,criptomonedas,Mismo enlace que el id 900,https://blockchair.com/,Blockchain & Cryptocurrency > Multi-Chain Explorers,401,,,,si
+918,Etherscan NFT Tracker,duplicada,,criptomonedas,Misma herramienta que el id 902,https://etherscan.io/nft,Blockchain & Cryptocurrency > NFT Provenance,403,,,,si
+919,OpenSea,no-herramienta,,criptomonedas,"Red social, tienda o plataforma general, no una herramienta OSINT",https://opensea.io/,Blockchain & Cryptocurrency > NFT Provenance,200,,,,
+920,XMRChain.net (Monero),duplicada,,criptomonedas,Mismo enlace que el id 915,https://xmrchain.net/,Blockchain & Cryptocurrency > Privacy Coin Analysis,0,,,,
+921,Zcash Block Explorer,duplicada,,criptomonedas,Misma herramienta que el id 900,https://blockchair.com/zcash,Blockchain & Cryptocurrency > Privacy Coin Analysis,401,,,,si
+922,Blockchair,duplicada,,criptomonedas,Mismo enlace que el id 900,https://blockchair.com/,Blockchain & Cryptocurrency > Wallet Clustering & Address Analysis,401,,,,si
+923,Wallet Explorer,duplicada,,criptomonedas,Mismo enlace que el id 896,https://www.walletexplorer.com/,Blockchain & Cryptocurrency > Wallet Clustering & Address Analysis,200,,,,si
+924,Craigslist,no-herramienta,,buscadores,"Red social, tienda o plataforma general, no una herramienta OSINT",https://charlotte.craigslist.org/,Classifieds,200,,,,
+925,Kijiji - Canada Classifieds,no-herramienta,,buscadores,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.kijiji.ca:443/,Classifieds,200,,,,
+926,Quikr - India Classifieds,no-herramienta,,buscadores,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.quikr.com/,Classifieds,200,,,,
+927,eBay,no-herramienta,,buscadores,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.ebay.com/,Classifieds,403,,,,
+928,OfferUp,no-herramienta,,buscadores,"Red social, tienda o plataforma general, no una herramienta OSINT",https://offerup.com/,Classifieds,200,,,,
+929,Goofbid,muerta,,buscadores,"No responde, cerró o está obsoleta (sin respuesta)",https://www.goofbid.com/,Classifieds,0,,,,
+930,SearchAllJunk,no-herramienta,,buscadores,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.searchalljunk.com/,Classifieds,200,,,,
+931,TotalCraigSearch,no-herramienta,,buscadores,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.totalcraigsearch.com/,Classifieds,200,,,,
+932,Search Tempest,no-herramienta,,buscadores,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.searchtempest.com/,Classifieds,200,,,,
+933,francais-a-londres.org - French Classifieds,no-herramienta,,buscadores,"Red social, tienda o plataforma general, no una herramienta OSINT",https://francaisalondres.com/,Classifieds,200,,,,
+934,Kleinanzeigen.de,no-herramienta,,buscadores,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.kleinanzeigen.de/,Classifieds,200,,,,
+935,ClearImage Barcode Reader,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://online-barcode-reader.inliteresearch.com/,Encoding / Decoding > Barcodes / QR,200,,,,
+936,JS Beautifier,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://beautifier.io/,Encoding / Decoding > Javascript,200,,,,
+937,JS NICE,muerta,,utilidades,"No responde, cerró o está obsoleta (HTTP 200)",https://jsnice.org/,Encoding / Decoding > Javascript,200,,,,
+938,Firebug,muerta,,utilidades,"No responde, cerró o está obsoleta (HTTP 200)",https://getfirebug.com/downloads/,Encoding / Decoding > Javascript,200,,,,
+939,SpiderMonkey,muerta,,utilidades,"No responde, cerró o está obsoleta (HTTP 404)",https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey,Encoding / Decoding > Javascript,404,,,,
+940,Kahu Revelo,no-herramienta,,utilidades,Abandonada hace años y poco usada,https://www.kahusecurity.com/tools/,Encoding / Decoding > Javascript,200,,,,
+941,JavaScript Deobfuscator,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://addons.mozilla.org/en-US/firefox/addon/javascript-deobfuscator/,Encoding / Decoding > Javascript,200,,,,
+942,DDecode - PHP Decoder,muerta,,utilidades,"No responde, cerró o está obsoleta (sin respuesta)",https://ddecode.com/phpdecoder/,Encoding / Decoding > PHP,0,,,,
+943,XORSearch & XORStrings,no-herramienta,,utilidades,Ingeniería inversa o muestras de malware: fuera del enfoque de OsintBook,https://blog.didierstevens.com/programs/xorsearch/,Encoding / Decoding > XOR > Unix,200,,,,
+944,xortool,no-herramienta,,utilidades,Ingeniería inversa o muestras de malware: fuera del enfoque de OsintBook,https://github.com/hellman/xortool,Encoding / Decoding > XOR > Unix,200,1490,2025-05-21,,
+945,unxor,no-herramienta,,utilidades,Ingeniería inversa o muestras de malware: fuera del enfoque de OsintBook,https://github.com/tomchop/unxor,Encoding / Decoding > XOR > Unix,200,144,2020-04-23,,
+946,Kahu Converter Utilities,duplicada,,utilidades,Mismo enlace que el id 940,https://www.kahusecurity.com/tools/,Encoding / Decoding > XOR > Windows,200,,,,
+947,iheartxor.py,no-herramienta,,utilidades,Ingeniería inversa o muestras de malware: fuera del enfoque de OsintBook,https://hooked-on-mnemonics.blogspot.com/p/iheartxor.html,Encoding / Decoding > XOR > Python,200,,,,
+948,XORBruteForcer.py,no-herramienta,,utilidades,Ingeniería inversa o muestras de malware: fuera del enfoque de OsintBook,https://github.com/jesparza/scripts/blob/master/xorBruteForcer.py,Encoding / Decoding > XOR > Python,200,2,2016-11-17,,
+949,NoMoreXOR.py,no-herramienta,,utilidades,Ingeniería inversa o muestras de malware: fuera del enfoque de OsintBook,https://github.com/hiddenillusion/NoMoreXOR,Encoding / Decoding > XOR > Python,200,88,2018-06-11,,
+950,Balbuzard,no-herramienta,,utilidades,Ingeniería inversa o muestras de malware: fuera del enfoque de OsintBook,https://github.com/decalage2/balbuzard,Encoding / Decoding > XOR > Python,200,143,2020-01-10,,
+951,CyberChef,candidata,alta,utilidades,,https://gchq.github.io/CyberChef/,Encoding / Decoding,200,,,,si
+952,Functions Online,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.functions-online.com/,Encoding / Decoding,200,,,,
+953,Vector,muerta,,frameworks-automatizacion,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/thesaderror/vector,Tools > OSINT Automation,200,190,2023-01-18,,
+954,DataSploit,muerta,,frameworks-automatizacion,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/datasploit/datasploit/,Tools > OSINT Automation,200,3345,2025-11-20,,si
+955,Omnibus,candidata,baja,frameworks-automatizacion,,https://github.com/InQuest/omnibus,Tools > OSINT Automation,200,364,2024-05-20,,
+956,Photon,candidata,media,frameworks-automatizacion,,https://github.com/s0md3v/Photon,Tools > OSINT Automation,200,13471,2026-12-09,,si
+957,ReconDog,muerta,,frameworks-automatizacion,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/s0md3v/ReconDog,Tools > OSINT Automation,200,2156,2021-01-26,,
+958,IFTTT,no-herramienta,,frameworks-automatizacion,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://ifttt.com/,Tools > OSINT Automation,200,,,,
+959,Slash,candidata,baja,frameworks-automatizacion,,https://github.com/redc86/slash,Tools > OSINT Automation,200,770,2024-07-05,,
+960,Stringify,muerta,,frameworks-automatizacion,"No responde, cerró o está obsoleta (sin respuesta)",https://www.stringify.com/,Tools > OSINT Automation,0,,,,
+961,OSRFramework,muerta,,frameworks-automatizacion,"No responde, cerró o está obsoleta (HTTP 404)",https://github.com/i3visio/osrframework,Tools > OSINT Automation,404,,,,si
+962,Inquisitor,muerta,,frameworks-automatizacion,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/penafieljlm/inquisitor,Tools > OSINT Automation,200,185,2017-07-29,,
+963,AutoOSINT,muerta,,frameworks-automatizacion,"No responde, cerró o está obsoleta (HTTP 404)",https://github.com/bharshbarger/AutOSINT,Tools > OSINT Automation,404,,,,
+964,IntRec-Pack,no-herramienta,,frameworks-automatizacion,Abandonada hace años y poco usada,https://github.com/NullArray/IntRec-Pack,Tools > OSINT Automation,200,257,2020-11-11,,
+965,OSINT-SPY,muerta,,frameworks-automatizacion,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/SharadKumar97/OSINT-SPY,Tools > OSINT Automation,200,1575,2023-10-23,,
+966,Microsoft Flow,no-herramienta,,frameworks-automatizacion,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://flow.microsoft.com/en-us/,Tools > OSINT Automation,200,,,,
+967,PhoneInfoga,candidata,media,telefonos,,https://github.com/sundowndev/PhoneInfoga,Tools > OSINT Automation,200,18852,2026-08-25,,si
+968,IntelligenceX,revisar,,frameworks-automatizacion,Busca en filtraciones y pastes,https://intelx.io/,Tools > OSINT Automation,200,,,,revisar
+969,Scrummage,candidata,baja,frameworks-automatizacion,,https://github.com/matamorphosis/Scrummage,Tools > OSINT Automation,200,548,2025-01-02,,
+970,Analyst Research Tools,revisar,,frameworks-automatizacion,Incluye búsqueda de personas,https://analystresearchtools.com,Tools > OSINT Automation,200,,,,
+971,MIDINS TITAN,muerta,,analisis-visualizacion,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/Med0-n/Midins_Titan-Osint_Tool,Tools > Graph Visualization,200,31,2026-11-22,,
+972,Low Hanging Fruit,muerta,,analisis-visualizacion,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/blindfuzzy/LHF,Tools > Pentesting Recon,200,277,2018-04-21,,
+973,VMware Workstation Pro,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion,Tools > Virtual Machines,200,,,,
+974,VirtualBox,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.virtualbox.org/,Tools > Virtual Machines,200,,,,
+975,Kali Linux OS,candidata,media,navegacion-opsec,,https://www.kali.org/,Tools > Virtual Machines,200,,,,si
+976,ParrotSec OS,candidata,baja,navegacion-opsec,,https://www.parrotsec.org/,Tools > Virtual Machines,200,,,,
+977,Microsoft Edge Development OS VMs,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (HTTP 404)",https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/,Tools > Virtual Machines,404,,,,
+978,Subgraph OS,no-herramienta,,navegacion-opsec,Abandonada hace años y poco usada,https://subgraph.com/,Tools > Virtual Machines,200,,,,
+979,Tails Live OS,candidata,media,navegacion-opsec,,https://tails.net/,Tools > Virtual Machines,200,,,,
+980,Whonix,candidata,baja,navegacion-opsec,,https://www.whonix.org/wiki/Main_Page,Tools > Virtual Machines,200,,,,
+981,CeWL,no-herramienta,,utilidades,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/digininja/CeWL,Tools > Wordlist,200,2921,2026-12-01,,
+982,Cupp,descartada,,utilidades,"Sirve para entrar sin permiso (contenido de buckets ajenos, diccionarios de contraseñas personales)",https://github.com/Mebus/cupp,Tools > Wordlist,200,6659,2026-07-17,,
+983,OWASP D4N155,no-herramienta,,utilidades,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/OWASP/D4N155,Tools > Wordlist,200,272,2026-11-04,,
+984,W Generator,no-herramienta,,utilidades,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://app.wgen.io/,Tools > Wordlist,200,,,,
+985,Paterva / Maltego,publicada,,analisis-visualizacion,Ficha: maltego,https://www.maltego.com/,Tools,200,,,,si
+986,Overview,candidata,baja,analisis-visualizacion,,https://www.overviewdocs.com/,Tools,200,,,,
+987,Online Nikto scanner,duplicada,,analisis-visualizacion,Mismo enlace que el id 89,https://nikto.online/,Tools,200,,,,
+988,AI or Not,candidata,baja,noticias-desinformacion,,https://www.aiornot.com/,AI Tools > AI Detectors,200,,,,
+989,Copyleaks,no-herramienta,,noticias-desinformacion,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://copyleaks.com/,AI Tools > AI Detectors,200,,,,
+990,Decopy AI Image Detector,candidata,baja,noticias-desinformacion,,https://decopy.ai/ai-image-detector/,AI Tools > AI Detectors,200,,,,
+991,DeepAI AI Image Detector,candidata,baja,noticias-desinformacion,,https://deepai.org/ai-image-detector,AI Tools > AI Detectors,200,,,,
+992,GPTZero,no-herramienta,,noticias-desinformacion,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://gptzero.me/,AI Tools > AI Detectors,200,,,,
+993,Grammarly AI Detector,no-herramienta,,noticias-desinformacion,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.grammarly.com/ai-detector,AI Tools > AI Detectors,200,,,,
+994,Hive AI Generated Content Detection,candidata,baja,noticias-desinformacion,,https://hivemoderation.com/ai-generated-content-detection,AI Tools > AI Detectors,200,,,,
+995,Hugging Face AI Detector,muerta,,noticias-desinformacion,"No responde, cerró o está obsoleta (HTTP 401)",https://huggingface.co/spaces/umm-maybe/AI_Detector,AI Tools > AI Detectors,401,,,,
+996,Illuminarty,candidata,baja,noticias-desinformacion,,https://app.illuminarty.ai/,AI Tools > AI Detectors,200,,,,
+997,TrueMedia,muerta,,noticias-desinformacion,"No responde, cerró o está obsoleta (HTTP 200)",https://www.truemedia.org/,AI Tools > AI Detectors,200,,,,
+998,WasItAI,candidata,baja,noticias-desinformacion,,https://wasitai.com/,AI Tools > AI Detectors,200,,,,
+999,DeepSeek,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.deepseek.com/,AI Tools > LLMs,200,,,,
+1000,DuckDuckGo AI Chat,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://duckduckgo.com/aichat,AI Tools > LLMs,200,,,,si
+1001,Microsoft Copilot,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://copilot.microsoft.com/,AI Tools > LLMs,200,,,,
+1002,Ollama,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://ollama.com/,AI Tools > LLMs,200,,,,
+1003,DocMind AI,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://github.com/BjornMelin/docmind-ai-llm,AI Tools > LLM Enabled Tools,200,156,2026-08-19,,
+1004,OSINT Analyser,candidata,baja,utilidades,,https://github.com/joestanding/osint-analyser,AI Tools > LLM Enabled Tools,200,77,2024-02-02,,
+1005,World Monitor,candidata,baja,utilidades,,https://www.worldmonitor.app/,AI Tools > LLM Enabled Tools,200,,,,si
+1006,You.com,no-herramienta,,utilidades,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://you.com/,AI Tools > LLM Enabled Tools,200,,,,
+1007,Decalage Malware Search,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (HTTP 404)",https://decalage.info/en/mwsearch,Malicious File Analysis > Search,404,,,,
+1008,VirusShare.com,no-herramienta,,inteligencia-amenazas,Ingeniería inversa o muestras de malware: fuera del enfoque de OsintBook,https://virusshare.com/,Malicious File Analysis > Search,200,,,,
+1009,#totalhash,no-herramienta,,inteligencia-amenazas,Ingeniería inversa o muestras de malware: fuera del enfoque de OsintBook,https://totalhash.cymru.com/,Malicious File Analysis > Search,200,,,,
+1010,VX Vault,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://vxvault.net/ViriList.php,Malicious File Analysis > Search,0,,,,
+1011,ID Ransomware,candidata,baja,inteligencia-amenazas,,https://id-ransomware.malwarehunterteam.com/,Malicious File Analysis > Search,200,,,,
+1012,National Software Reference Library,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://nsrl.hashsets.com/national_software_reference_library1_search.php,Malicious File Analysis > Search,0,,,,
+1013,TYLabs QuickSand Framework,candidata,baja,inteligencia-amenazas,,https://scan.tylabs.com/,Malicious File Analysis > Hosted Automated Analysis > Office Files,200,,,,
+1014,JoeSandbox Document Analyzer,candidata,media,inteligencia-amenazas,,https://www.joesandbox.com/,Malicious File Analysis > Hosted Automated Analysis > Office Files,403,,,,si
+1015,TYLabs QuickSand Framework,duplicada,,inteligencia-amenazas,Mismo enlace que el id 1013,https://scan.tylabs.com/,Malicious File Analysis > Hosted Automated Analysis > PDFs,200,,,,
+1016,Akana Android Malware,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://akana.mobiseclab.org/,Malicious File Analysis > Hosted Automated Analysis > Android,0,,,,
+1017,Joe APK Analyzer,duplicada,,inteligencia-amenazas,Misma herramienta que el id 1014,https://www.apk-analyzer.net/,Malicious File Analysis > Hosted Automated Analysis > Android,403,,,,si
+1018,VirusTotal,publicada,,inteligencia-amenazas,Ficha: virustotal,https://www.virustotal.com/gui/,Malicious File Analysis > Hosted Automated Analysis,200,,,,si
+1019,OPSWAT Meta Defender,candidata,media,inteligencia-amenazas,,https://metadefender.opswat.com/#!/,Malicious File Analysis > Hosted Automated Analysis,200,,,,si
+1020,Hybrid Analysis,candidata,media,inteligencia-amenazas,,https://hybrid-analysis.com/,Malicious File Analysis > Hosted Automated Analysis,200,,,,si
+1021,Malware Config,candidata,baja,inteligencia-amenazas,,https://malwareconfig.com/,Malicious File Analysis > Hosted Automated Analysis,200,,,,
+1022,MetaDefender,duplicada,,inteligencia-amenazas,Misma herramienta que el id 1019,https://metadefender.opswat.com/,Malicious File Analysis > Hosted Automated Analysis,200,,,,si
+1023,Ether,no-herramienta,,inteligencia-amenazas,Abandonada hace años y poco usada,https://ether.gtisc.gatech.edu/web_unpack/,Malicious File Analysis > Hosted Automated Analysis,200,,,,
+1024,Jotti's Malware Scanner,candidata,baja,inteligencia-amenazas,,https://virusscan.jotti.org/en-US/scan-file,Malicious File Analysis > Hosted Automated Analysis,200,,,,si
+1025,Valkyrie File Analysis,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://consumer.valkyrie.comodo.com/,Malicious File Analysis > Hosted Automated Analysis,0,,,,
+1026,detux Linux Sandbox,no-herramienta,,inteligencia-amenazas,Abandonada hace años y poco usada,https://detux.org/,Malicious File Analysis > Hosted Automated Analysis,403,,,,
+1027,Joe File Analyzer,duplicada,,inteligencia-amenazas,Misma herramienta que el id 1014,https://www.file-analyzer.net/,Malicious File Analysis > Hosted Automated Analysis,403,,,,si
+1028,Pikker.ee Cuckoo Sandbox,candidata,baja,inteligencia-amenazas,,https://sandbox.pikker.ee/,Malicious File Analysis > Hosted Automated Analysis,200,,,,
+1029,Koodous,candidata,baja,inteligencia-amenazas,,https://koodous.com,Malicious File Analysis > Hosted Automated Analysis,200,,,,
+1030,Any Run,candidata,media,inteligencia-amenazas,,https://app.any.run/,Malicious File Analysis > Hosted Automated Analysis,200,,,,si
+1031,Uncover It,candidata,baja,inteligencia-amenazas,,https://www.uncoverit.org/,Malicious File Analysis > Hosted Automated Analysis,429,,,,
+1032,Office Mal Scanner,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.reconstructer.org/,Malicious File Analysis > Office Files,0,,,,
+1033,OffVis,no-herramienta,,inteligencia-amenazas,Abandonada hace años y poco usada,https://download.microsoft.com/download/1/2/7/127ba59a-4fe1-4acd-ba47-513ceef85a85/OffVis.zip,Malicious File Analysis > Office Files,200,,,,
+1034,PDF Tools,no-herramienta,,inteligencia-amenazas,Ingeniería inversa o muestras de malware: fuera del enfoque de OsintBook,https://blog.didierstevens.com/programs/pdf-tools/,Malicious File Analysis > PDFs,200,,,,
+1035,Origami Framework,no-herramienta,,inteligencia-amenazas,Abandonada hace años y poco usada,https://code.google.com/archive/p/origami-pdf/,Malicious File Analysis > PDFs,200,,,,
+1036,Malware-Traffic-Analysis.net,no-herramienta,,inteligencia-amenazas,Curso o juego de formación: puede ir como tutorial,https://www.malware-traffic-analysis.net/index.html,Malicious File Analysis > PCAPs,200,,,,
+1037,Ghidra,no-herramienta,,inteligencia-amenazas,Ingeniería inversa o muestras de malware: fuera del enfoque de OsintBook,https://github.com/NationalSecurityAgency/ghidra,Malicious File Analysis,200,102816,2026-12-11,,
+1038,Malware Analysis Tools,no-herramienta,,inteligencia-amenazas,"Lista, conjunto de datos o directorio de enlaces",https://malwareanalysis.tools/,Malicious File Analysis,200,,,,
+1039,virustotal,publicada,,inteligencia-amenazas,Ficha: virustotal,https://www.virustotal.com/gui/home/upload,Malicious File Analysis,200,,,,si
+1040,Vulert: Updated Open Source Vulnerability Database,no-herramienta,,inteligencia-amenazas,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://vulert.com/vuln-db,Cyber Threat Intelligence > Advisories,200,,,,
+1041,SecurityFocus,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (HTTP 500)",https://www.securityfocus.com/bid,Cyber Threat Intelligence > Advisories,500,,,,
+1042,NVD - NIST,candidata,baja,inteligencia-amenazas,,https://nvd.nist.gov/,Cyber Threat Intelligence > Advisories,200,,,,
+1043,OSV Vulnerability Library,candidata,baja,inteligencia-amenazas,,https://osv.dev/list,Cyber Threat Intelligence > Advisories,200,,,,
+1044,CVE Details,candidata,baja,inteligencia-amenazas,,https://www.cvedetails.com/,Cyber Threat Intelligence > Advisories,403,,,,
+1045,CVE - MITRE,candidata,baja,inteligencia-amenazas,,https://www.cve.org/,Cyber Threat Intelligence > Advisories,200,,,,
+1046,OWASP,no-herramienta,,inteligencia-amenazas,"Documentación, guía o informe, no una herramienta",https://www.owasp.org/index.php/Main_Page,Cyber Threat Intelligence > Advisories,200,,,,si
+1047,Secunia,no-herramienta,,inteligencia-amenazas,Abandonada hace años y poco usada,https://secuniaresearch.flexerasoftware.com/community/research/,Cyber Threat Intelligence > Advisories,200,,,,
+1048,Australian Cyber Security Centre,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.cyber.gov.au/,Cyber Threat Intelligence > Advisories,0,,,,
+1049,Canadian Centre for Cyber Security,no-herramienta,,inteligencia-amenazas,"Documentación, guía o informe, no una herramienta",https://www.cyber.gc.ca/,Cyber Threat Intelligence > Advisories,200,,,,
+1050,ImmuniWeb,no-herramienta,,inteligencia-amenazas,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://www.immuniweb.com/,Cyber Threat Intelligence > Attack Surface / Security Testing,200,,,,
+1051,Default Passwords DB,revisar,,inteligencia-amenazas,Contraseñas por defecto para entrar en equipos,https://cirt.net/passwords/,Cyber Threat Intelligence > Default Passwords,200,,,,
+1052,Default passwords list,revisar,,inteligencia-amenazas,Contraseñas por defecto para entrar en equipos,https://default-password.info/,Cyber Threat Intelligence > Default Passwords,200,,,,
+1053,Default Password Lookup Utility,revisar,,inteligencia-amenazas,Contraseñas por defecto para entrar en equipos,https://fortypoundhead.com/tools_dpw.asp,Cyber Threat Intelligence > Default Passwords,200,,,,
+1054,Phenoelit Default Password List,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://phenoelit.org/dpl/dpl.html,Cyber Threat Intelligence > Default Passwords,0,,,,
+1055,Default Router Passwords,revisar,,inteligencia-amenazas,Contraseñas por defecto para entrar en equipos,https://www.routerpasswords.com/,Cyber Threat Intelligence > Default Passwords,200,,,,
+1056,Open Sez Me Default Passwords,revisar,,inteligencia-amenazas,Contraseñas por defecto para entrar en equipos,https://open-sez.me/,Cyber Threat Intelligence > Default Passwords,200,,,,
+1057,Hashes.org,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://hashes.org/,Cyber Threat Intelligence > Default Passwords,0,,,,
+1058,Exploit DB,no-herramienta,,inteligencia-amenazas,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://www.exploit-db.com/,Cyber Threat Intelligence > Exploits,200,,,,si
+1059,Packet Storm,no-herramienta,,inteligencia-amenazas,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://packetstormsecurity.com/,Cyber Threat Intelligence > Exploits,200,,,,
+1060,Jager,no-herramienta,,inteligencia-amenazas,Abandonada hace años y poco usada,https://github.com/sroberts/jager,Cyber Threat Intelligence > IOC Tools,200,87,2023-09-26,,
+1061,IOC Parser,candidata,baja,inteligencia-amenazas,,https://github.com/armbues/ioc_parser,Cyber Threat Intelligence > IOC Tools,200,437,2023-02-24,,
+1062,Cacador,no-herramienta,,inteligencia-amenazas,Abandonada hace años y poco usada,https://github.com/sroberts/cacador,Cyber Threat Intelligence > IOC Tools,200,139,2018-07-14,,
+1063,ThreatPinch Lookup,no-herramienta,,inteligencia-amenazas,Abandonada hace años y poco usada,https://github.com/cloudtracer/ThreatPinchLookup,Cyber Threat Intelligence > IOC Tools,200,393,2018-09-08,,
+1064,Mimir,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/NullArray/Mimir,Cyber Threat Intelligence > IOC Tools,200,118,2019-02-12,,
+1065,iocextract,candidata,baja,inteligencia-amenazas,,https://github.com/InQuest/iocextract,Cyber Threat Intelligence > IOC Tools,200,582,2024-08-28,,
+1066,ThreatIngestor,candidata,baja,inteligencia-amenazas,,https://github.com/InQuest/ThreatIngestor,Cyber Threat Intelligence > IOC Tools,200,936,2026-05-26,,
+1067,SecAI.ai,no-herramienta,,inteligencia-amenazas,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://secai.ai/research,Cyber Threat Intelligence > Phishing,200,,,,
+1068,https://openphish.com/feed.txt,candidata,baja,inteligencia-amenazas,,https://openphish.com/feed.txt,Cyber Threat Intelligence > Phishing,200,,,,
+1069,PhishTank,candidata,media,inteligencia-amenazas,,https://www.phishtank.com/,Cyber Threat Intelligence > Phishing,200,,,,
+1070,PhishStats,candidata,baja,inteligencia-amenazas,,https://phishstats.info/,Cyber Threat Intelligence > Phishing,200,,,,
+1071,Global Terrorism Database,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.start.umd.edu/research-projects/global-terrorism-database-gtd,Cyber Threat Intelligence > Terrorism & Extremism > Academic Research,0,,,,
+1072,START Consortium for the Study of Terrorism and Responses to Terrorism,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.start.umd.edu/,Cyber Threat Intelligence > Terrorism & Extremism > Academic Research,0,,,,
+1073,"CSIS Warfare, Irregular Threats, and Terrorism Program",no-herramienta,,inteligencia-amenazas,"Documentación, guía o informe, no una herramienta",https://www.csis.org/programs/warfare-irregular-threats-and-terrorism-program,Cyber Threat Intelligence > Terrorism & Extremism > Research Centers,200,,,,
+1074,Institute for Strategic Dialogue,no-herramienta,,inteligencia-amenazas,"Documentación, guía o informe, no una herramienta",https://www.isdglobal.org/,Cyber Threat Intelligence > Terrorism & Extremism > Research Centers,200,,,,
+1075,RAND Terrorism Research,no-herramienta,,inteligencia-amenazas,"Documentación, guía o informe, no una herramienta",https://www.rand.org/topics/terrorism.html,Cyber Threat Intelligence > Terrorism & Extremism > Research Centers,200,,,,
+1076,OFAC Sanctions List Search,duplicada,,inteligencia-amenazas,Mismo enlace que el id 565,https://sanctionssearch.ofac.treas.gov/,Cyber Threat Intelligence > Terrorism & Extremism > Sanctions & Watchlists,200,,,,si
+1077,OpenSanctions,duplicada,,inteligencia-amenazas,Mismo enlace que el id 564,https://www.opensanctions.org/,Cyber Threat Intelligence > Terrorism & Extremism > Sanctions & Watchlists,200,,,,si
+1078,UN Security Council Consolidated List,candidata,baja,inteligencia-amenazas,,https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list,Cyber Threat Intelligence > Terrorism & Extremism > Sanctions & Watchlists,200,,,,
+1079,Terrorist Finance Tracking Program,no-herramienta,,inteligencia-amenazas,"Documentación, guía o informe, no una herramienta",https://home.treasury.gov/policy-issues/terrorism-and-illicit-finance/terrorist-finance-tracking-program-tftp,Cyber Threat Intelligence > Terrorism & Extremism > Terrorist Financing,200,,,,
+1080,IBM X-Force Exchange,candidata,media,inteligencia-amenazas,,https://exchange.xforce.ibmcloud.com/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,si
+1081,Malware Information Sharing Platform,candidata,media,inteligencia-amenazas,,https://www.misp-project.org/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,si
+1082,Malware Patrol,candidata,baja,inteligencia-amenazas,,https://www.malwarepatrol.net/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,
+1083,AlienVault OTX,duplicada,,inteligencia-amenazas,Misma herramienta que el id 125,https://otx.alienvault.com/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,si
+1084,FireHOL IP Lists,duplicada,,inteligencia-amenazas,Mismo enlace que el id 257,https://iplists.firehol.org/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,
+1085,Maltiverse,candidata,baja,inteligencia-amenazas,,https://maltiverse.com/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,si
+1086,Malpedia,candidata,baja,inteligencia-amenazas,,https://malpedia.caad.fkie.fraunhofer.de/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,si
+1087,Project Honey Pot,duplicada,,inteligencia-amenazas,Misma herramienta que el id 258,https://www.projecthoneypot.org/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,
+1088,Cymon Open Threat Intelligence,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://cymon.io/,Cyber Threat Intelligence > Threat Feeds & Platforms,0,,,,
+1089,mlsecproject / combine,no-herramienta,,inteligencia-amenazas,Abandonada hace años y poco usada,https://github.com/mlsecproject/combine,Cyber Threat Intelligence > Threat Feeds & Platforms,200,654,2019-03-14,,
+1090,hostintel - keithjjones Github,no-herramienta,,inteligencia-amenazas,Abandonada hace años y poco usada,https://github.com/keithjjones/hostintel,Cyber Threat Intelligence > Threat Feeds & Platforms,200,272,2021-04-13,,
+1091,massive-octo-spice - csirtgadgets Github,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/csirtgadgets/massive-octo-spice,Cyber Threat Intelligence > Threat Feeds & Platforms,200,229,2018-01-16,sí,
+1092,Scam Database,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.scamdb.net/,Cyber Threat Intelligence > Threat Feeds & Platforms,0,,,,
+1093,Bot Scout,candidata,baja,inteligencia-amenazas,,https://botscout.com/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,
+1094,APTnotes,no-herramienta,,inteligencia-amenazas,"Lista, conjunto de datos o directorio de enlaces",https://github.com/aptnotes/data,Cyber Threat Intelligence > Threat Feeds & Platforms,200,1821,2024-12-16,,
+1095,HoneyDB,candidata,baja,inteligencia-amenazas,,https://honeydb.io/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,
+1096,Pulsedive,candidata,media,inteligencia-amenazas,,https://pulsedive.com/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,si
+1097,Mr.Looquer IOC Feed - 1st Dual Stack Threat Feed,no-herramienta,,inteligencia-amenazas,"Lista, conjunto de datos o directorio de enlaces",https://iocfeed.mrlooquer.com/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,
+1098,REScure Cyber Threat Intelligence Project,no-herramienta,,inteligencia-amenazas,"Lista, conjunto de datos o directorio de enlaces",https://rescure.me/,Cyber Threat Intelligence > Threat Feeds & Platforms,200,,,,
+1099,Malware Exploit TTP Database,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.pwnmalw.re/,Cyber Threat Intelligence > TTPs,0,,,,
+1100,Mitre TTPs,candidata,media,inteligencia-amenazas,,https://attack.mitre.org/,Cyber Threat Intelligence > TTPs,200,,,,si
+1101,MITRE ATT&CK,duplicada,,inteligencia-amenazas,Mismo enlace que el id 1100,https://attack.mitre.org/,Cyber Threat Intelligence > TTPs,200,,,,si
+1102,Fake Name Generator,revisar,,navegacion-opsec,Genera identidades falsas,https://www.fakenamegenerator.com/,OpSec > Persona Creation,200,,,,
+1103,Fake Identity Generator,revisar,,navegacion-opsec,Genera identidades falsas,https://backgroundchecks.org/justdeleteme/fake-identity-generator/,OpSec > Persona Creation,200,,,,
+1104,This Person Does Not Exist,revisar,,navegacion-opsec,Genera caras falsas para perfiles,https://thispersondoesnotexist.com/,OpSec > Persona Creation,200,,,,
+1105,Random User Generator,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://randomuser.me/,OpSec > Persona Creation,200,,,,
+1106,Faker.js,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (HTTP 404)",https://cdn.rawgit.com/Marak/faker.js/master/examples/browser/index.html,OpSec > Persona Creation,404,,,,
+1107,Tor Download,duplicada,,navegacion-opsec,Mismo enlace que el id 856,https://www.torproject.org/download/,OpSec > Anonymous Browsing > TOR,200,,,,si
+1108,Freenet Project,duplicada,,navegacion-opsec,Misma herramienta que el id 857,https://freenetproject.org/pages/download.html,OpSec > Anonymous Browsing > TOR,200,,,,
+1109,I2P Anonymous Network,duplicada,,navegacion-opsec,Misma herramienta que el id 858,https://geti2p.net/en/,OpSec > Anonymous Browsing > TOR,0,,,,si
+1110,VPN Comparisons - That One Privacy Site,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (HTTP 200)",https://thatoneprivacysite.net/,OpSec > Anonymous Browsing > Anonymous VPNs,200,,,,
+1111,UserAgentString.com,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.useragentstring.com/pages/useragentstring.php,OpSec > Anonymous Browsing > Spoof User-Agent,200,,,,
+1112,WhatIsMyBrowser.com,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.whatismybrowser.com/,OpSec > Anonymous Browsing > Spoof User-Agent,200,,,,
+1113,User Agent String Decoder,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://tools.tracemyip.org/user-agent-string-decoder/,OpSec > Anonymous Browsing > Spoof User-Agent,200,,,,
+1114,IP / DNS Leak Detection,candidata,baja,navegacion-opsec,,https://ipleak.net/,OpSec > Anonymous Browsing > VPN Tests,200,,,,si
+1115,JonDonym,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://ip-check.info/?lang=en,OpSec > Anonymous Browsing > VPN Tests,200,,,,
+1116,DNS leak test,candidata,baja,navegacion-opsec,,https://www.dnsleaktest.com/,OpSec > Anonymous Browsing > VPN Tests,200,,,,
+1117,DNS Leak Tests,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://dnsleak.com/,OpSec > Anonymous Browsing > VPN Tests,200,,,,
+1118,IPv6 Leak Tests,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://ipv6leak.com/,OpSec > Anonymous Browsing > VPN Tests,200,,,,
+1119,Email Leak Tests,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://emailipleak.com/,OpSec > Anonymous Browsing > VPN Tests,200,,,,
+1120,Perfect Privacy,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (sin respuesta)",https://www.perfect-privacy.com/check-ip/,OpSec > Anonymous Browsing > VPN Tests,0,,,,
+1121,WebRTC Leak Test,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (sin respuesta)",https://www.perfect-privacy.com/webrtc-leaktest/,OpSec > Anonymous Browsing > VPN Tests,0,,,,
+1122,LetMeCheck.it,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (sin respuesta)",https://letmecheck.it/,OpSec > Anonymous Browsing > VPN Tests,0,,,,
+1123,Trace My IP,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.tracemyip.org/,OpSec > Anonymous Browsing > VPN Tests,200,,,,
+1124,Browser Statistics,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.w3schools.com/browsers/default.asp,OpSec > Anonymous Browsing > Browser Tests,200,,,,
+1125,WhatsMyBrowser.org,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.whatsmybrowser.org/,OpSec > Anonymous Browsing > Browser Tests,200,,,,
+1126,What browser am I using.co,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (HTTP 502)",https://www.whatbrowseramiusing.co/,OpSec > Anonymous Browsing > Browser Tests,502,,,,
+1127,What Browser?,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (HTTP 404)",https://whatbrowser.org/,OpSec > Anonymous Browsing > Browser Tests,404,,,,
+1128,IP2Proxy,candidata,baja,navegacion-opsec,,https://www.ip2proxy.com/,OpSec > Anonymous Browsing > Proxy Tests,200,,,,
+1129,NoScript,candidata,baja,navegacion-opsec,,https://noscript.net/,OpSec > Anonymous Browsing,200,,,,
+1130,Firefox-debloat,no-herramienta,,navegacion-opsec,Abandonada hace años y poco usada,https://github.com/amq/firefox-debloat,OpSec > Anonymous Browsing,200,909,2021-10-23,,
+1131,Browser Leaks,candidata,media,navegacion-opsec,,https://browserleaks.com/,OpSec > Anonymous Browsing,200,,,,si
+1132,Self-Destructing Cookies,no-herramienta,,navegacion-opsec,Abandonada hace años y poco usada,https://addons.mozilla.org/en-US/firefox/addon/self-destructing-cookies/,OpSec > Anonymous Browsing,200,,,,
+1133,BrowserSpy.dk,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://browserspy.dk/,OpSec > Anonymous Browsing,200,,,,
+1134,LocaBrowser.com,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.locabrowser.com/,OpSec > Anonymous Browsing,200,,,,
+1135,Privacy Guides,no-herramienta,,navegacion-opsec,"Documentación, guía o informe, no una herramienta",https://www.privacyguides.org/en/,OpSec > Privacy / Clean Up,200,,,,si
+1136,Just Delete Me,candidata,baja,navegacion-opsec,,https://backgroundchecks.org/justdeleteme/,OpSec > Privacy / Clean Up,200,,,,
+1137,OptOut Credit Prescreen,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.optoutprescreen.com/?rf=t,OpSec > Privacy / Clean Up,200,,,,
+1138,Credit Freeze,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (HTTP 404)",https://inteltechniques.com/blog/2018/09/28/complete-credit-freeze-tutorial-update/,OpSec > Privacy / Clean Up,404,,,,si
+1139,Fake US Identities,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (sin respuesta)",https://xdd2.org/,OpSec > Privacy / Clean Up,0,,,,
+1140,Social Media Fingerprint,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://robinlinus.github.io/socialmedia-leak/,OpSec > Privacy / Clean Up,200,,,,
+1141,Privacy Tools,no-herramienta,,navegacion-opsec,"Documentación, guía o informe, no una herramienta",https://www.privacytools.io/,OpSec > Privacy / Clean Up,200,,,,
+1142,Panopticlick,candidata,baja,navegacion-opsec,,https://panopticlick.eff.org/,OpSec > Privacy / Clean Up,200,,,,
+1143,Intel Techniques - Hiding from the Internet,no-herramienta,,navegacion-opsec,"Documentación, guía o informe, no una herramienta",https://inteltechniques.com/data/workbook.pdf,OpSec > Privacy / Clean Up,200,,,,si
+1144,The Many Hats Club - Privacy Resources,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (HTTP 404)",https://themanyhats.club/centralised-place-for-privacy-resources/,OpSec > Privacy / Clean Up,404,,,,
+1145,The Hitchhiker’s Guide to Online Anonymity,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (HTTP 404)",https://anonymousplanet.org/guide/,OpSec > Privacy / Clean Up,404,,,,
+1146,Awesome Opt-Out Guide 2026,no-herramienta,,navegacion-opsec,"Lista, conjunto de datos o directorio de enlaces",https://github.com/thumpersecure/opt-out-manual-2026,OpSec > Privacy / Clean Up,200,75,2026-11-22,,
+1147,Anonymouth - Document Anonymization,no-herramienta,,navegacion-opsec,Abandonada hace años y poco usada,https://github.com/psal/anonymouth,OpSec > Metadata / Style,200,1950,2021-07-17,,
+1148,MAT2,candidata,baja,navegacion-opsec,,https://0xacab.org/jvoisin/mat2,OpSec > Metadata / Style,200,,,,
+1149,Forensic OSINT,candidata,baja,archivo-web,,https://www.forensicosint.com/,Documentation / Evidence Capture > Web Browsing,200,,,,
+1150,Fiddler,no-herramienta,,archivo-web,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.telerik.com/download/fiddler,Documentation / Evidence Capture > Web Browsing,200,,,,
+1151,Burp Suite,duplicada,,archivo-web,Misma herramienta que el id 188,https://portswigger.net/burp/download.html,Documentation / Evidence Capture > Web Browsing,200,,,,
+1152,Page2Images,no-herramienta,,archivo-web,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.page2images.com/URL-Live-Website-Screenshot-Generator,Documentation / Evidence Capture > Web Browsing,200,,,,
+1153,Archive.is,duplicada,,archivo-web,Mismo enlace que el id 784,https://archive.is/,Documentation / Evidence Capture > Web Browsing,200,,,,
+1154,Web Page Saver,candidata,baja,archivo-web,,https://www.magnetforensics.com/resources/web-page-saver/,Documentation / Evidence Capture > Web Browsing,200,,,,
+1155,Snapper,no-herramienta,,archivo-web,Abandonada hace años y poco usada,https://github.com/dxa4481/Snapper,Documentation / Evidence Capture > Web Browsing,200,329,2017-07-17,,
+1156,Full Page Screen Capture Chrome Extension,candidata,baja,archivo-web,,https://github.com/mrcoles/full-page-screen-capture-chrome-extension,Documentation / Evidence Capture > Web Browsing,200,1519,2026-08-12,,
+1157,EZR OSINT Sidebar,candidata,baja,archivo-web,,https://chromewebstore.google.com/detail/ezr-osint-sidebar/joagbbgciboooipadijeaoidjjigdmof,Documentation / Evidence Capture > Web Browsing,200,,,,
+1158,FRAPS,muerta,,archivo-web,"No responde, cerró o está obsoleta (HTTP 200)",https://fraps.com/,Documentation / Evidence Capture > Screen Capture,200,,,,
+1159,ShareX,candidata,baja,archivo-web,,https://getsharex.com/,Documentation / Evidence Capture > Screen Capture,200,,,,
+1160,Greenshot,no-herramienta,,archivo-web,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://getgreenshot.org/,Documentation / Evidence Capture > Screen Capture,200,,,,
+1161,Google Street View - Hyperlapse,duplicada,,analisis-visualizacion,Mismo enlace que el id 649,https://github.com/TeehanLax/Hyperlapse.js,Documentation / Evidence Capture > Map Locations,200,2459,2020-02-29,,
+1162,ZeeMaps,no-herramienta,,analisis-visualizacion,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.zeemaps.com/,Documentation / Evidence Capture > Map Locations,200,,,,
+1163,Timeline JS3,candidata,baja,archivo-web,,https://timeline.knightlab.com/,Documentation / Evidence Capture,200,,,,si
+1164,GeoGuesser,no-herramienta,,utilidades,Curso o juego de formación: puede ir como tutorial,https://www.geoguessr.com/,Training > Games,200,,,,si
+1165,Verif!cation Quiz Bot,no-herramienta,,utilidades,Curso o juego de formación: puede ir como tutorial,https://x.com/quiztime,Training > Games,200,,,,
+1166,Forensic OSINT KB Guides,no-herramienta,,utilidades,Curso o juego de formación: puede ir como tutorial,https://www.forensicosint.com/osint-guide,Training,200,,,,
+1167,Open Source Intelligence Techniques,no-herramienta,,utilidades,Curso o juego de formación: puede ir como tutorial,https://inteltechniques.com/,Training,200,,,,si
+1168,Plessas,muerta,,utilidades,"No responde, cerró o está obsoleta (HTTP 404)",https://plessas.net/online-training,Training,404,,,,
+1169,The OSINTion,muerta,,utilidades,"No responde, cerró o está obsoleta (HTTP 404)",https://www.theosintion.com/courses,Training,404,,,,
+1170,Smart Questions,muerta,,utilidades,"No responde, cerró o está obsoleta (sin respuesta)",https://www.catb.org/esr/faqs/smart-questions.html,Training,0,,,,
