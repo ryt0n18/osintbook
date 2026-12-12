@@ -41,6 +41,9 @@
 # base-search.net: protección contra robots (Anubis), responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://www\.base-search\.net/.*$
 
+# sec.gov/edgar/search: responde 403 a clientes automáticos (curl, con y sin user-agent de navegador). Su contenido
+# se leyó con un lector web y sigue publicado (2026-12-12).
+^https://www\.sec\.gov/edgar/search/?$
 
 # courtlistener.com: responde 403 a cualquier cliente automático en la raíz. Funciona en el navegador (2026-12-12).
 ^https://www\.courtlistener\.com/?$
@@ -51,5 +54,7 @@
 # etherscan.io: protección contra robots, responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://etherscan\.io/.*$
 
+# who.is: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://who\.is/?$
 # scholar.google.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://scholar\.google\.com/.*$
