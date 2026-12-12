@@ -1,0 +1,26 @@
+nombre: Sucuri SiteCheck
+web: https://sitecheck.sucuri.net
+categorias: [inteligencia-amenazas]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Improvements to SiteCheck Website Scanner"
+    url: https://blog.sucuri.net/2019/01/improvements-to-sitecheck-website-scanner.html
+    idioma: en
+    tipo: texto
+    autor: Sucuri
+  - titulo: "How to Clean a Hacked Website"
+    url: https://www.sucuri.net/guides/how-to-clean-a-hacked-website
+    idioma: en
+    tipo: texto
+    autor: Sucuri
+relacionadas: [urlscan-io, virustotal]
+alternativas: [urlvoid]

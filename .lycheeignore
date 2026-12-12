@@ -56,6 +56,12 @@
 
 # usgs.gov/media/videos: responde 403 a curl (cliente automático); sí se abre con un lector de páginas (2026-12-12).
 ^https://www\.usgs\.gov/media/videos/how-use-usgs-earthexplorer-download-imagery$
+# hackertarget.com: la página de DNS inverso responde 403 a clientes automáticos (Cloudflare). Funciona en el navegador (2026-12-12).
+^https://hackertarget\.com/reverse-dns-lookup/?$
+# phishtank.com: responde 403 a los clientes automáticos (curl y lectores de páginas). La API de consulta sí responde (2026-12-12).
+^https://www\.phishtank\.com/?$
+# www.opswat.com/docs: la documentación oficial de MetaDefender responde 403 a los robots; figura en los buscadores (2026-12-12).
+^https://www\.opswat\.com/docs/.*$
 # who.is: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://who\.is/?$
 # scholar.google.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
@@ -63,3 +69,5 @@
 
 # google.com/maps: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://www\.google\.com/maps/?$
+# exiftool.org: no responde a tiempo a la CI de GitHub desde el 2026-12-12. Funciona en el navegador.
+^https://exiftool\.org/.*$
