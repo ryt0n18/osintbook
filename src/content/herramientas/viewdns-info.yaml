@@ -1,0 +1,23 @@
+nombre: ViewDNS.info
+web: https://viewdns.info/
+categorias: [dominios-dns, ip-infraestructura]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "ViewDNS.info: documentación de la API (oficial)"
+    url: https://viewdns.info/api/documentation/
+    idioma: en
+    tipo: texto
+    autor: ViewDNS.info
+relacionadas: [robtex, domain-dossier, dnsdumpster]
+alternativas: [robtex]
