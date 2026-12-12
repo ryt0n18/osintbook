@@ -1,0 +1,21 @@
+nombre: FortiGuard Reputation Service
+web: https://www.fortiguard.com/search
+categorias: [inteligencia-amenazas, ip-infraestructura]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Technical Tip: How to check malicious IP in FortiGuard"
+    url: https://community.fortinet.com/t5/FortiGate/Technical-Tip-How-to-check-malicious-IP-in-FortiGuard/ta-p/375284
+    idioma: en
+    tipo: texto
+    autor: Fortinet Community
+relacionadas: [shodan, censys, virustotal]
+alternativas: [virustotal]
