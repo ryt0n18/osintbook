@@ -1,0 +1,38 @@
+nombre: Intelligence X
+web: https://intelx.io
+repo: https://github.com/IntelligenceX/SDK
+categorias: [filtraciones-brechas, buscadores, dark-web]
+plataformas: [web, cli, linux, macos, windows]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: alto
+ambito: global
+estado: activa
+ultima_version: "0.8.1"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install intelx"]
+    fuente: https://pypi.org/project/intelx/
+  - plataforma: macos
+    comandos: ["pip install intelx"]
+    fuente: https://pypi.org/project/intelx/
+  - plataforma: windows
+    comandos: ["pip install intelx"]
+    fuente: https://pypi.org/project/intelx/
+tutoriales:
+  - titulo: "Get started with Intelligence X"
+    url: https://help.intelx.io/get-started/
+    idioma: en
+    tipo: texto
+    autor: Intelligence X
+  - titulo: "Intelligence X search FAQ"
+    url: https://help.intelx.io/faq/search/
+    idioma: en
+    tipo: texto
+    autor: Intelligence X
+relacionadas: [hudson-rock, have-i-been-pwned]
+alternativas: [have-i-been-pwned]

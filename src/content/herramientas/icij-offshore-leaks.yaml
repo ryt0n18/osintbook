@@ -1,0 +1,30 @@
+nombre: ICIJ Offshore Leaks Database
+web: https://offshoreleaks.icij.org/
+categorias: [empresas-finanzas, filtraciones-brechas]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: sin-mantener
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "How to use the Offshore Leaks Database"
+    url: https://offshoreleaks.icij.org/pages/howtouse
+    idioma: en
+    tipo: texto
+    autor: ICIJ
+  - titulo: "Three tips for searching the Offshore Leaks Database"
+    url: https://www.icij.org/blog/2016/06/three-tips-searching-offshore-leaks-database/
+    idioma: en
+    tipo: texto
+    autor: ICIJ
+  - titulo: "How to navigate and search ICIJ's Offshore Leaks Database"
+    url: https://www.icij.org/investigations/pandora-papers/how-to-navigate-and-search-icijs-offshore-leaks-database/
+    idioma: en
+    tipo: texto
+    autor: ICIJ
+relacionadas: [opencorporates, companies-house, opensanctions]
+alternativas: [opencorporates]

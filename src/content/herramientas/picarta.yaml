@@ -1,0 +1,33 @@
+nombre: Picarta
+web: https://picarta.ai/
+repo: https://github.com/PicartaAI/Picarta-API
+categorias: [geolocalizacion, imagenes-video]
+plataformas: [web, cli, linux, macos, windows]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: alto
+ambito: global
+estado: activa
+ultima_version: "1.3.1"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install picarta"]
+    fuente: https://github.com/PicartaAI/Picarta-API#installation
+  - plataforma: macos
+    comandos: ["pip install picarta"]
+    fuente: https://github.com/PicartaAI/Picarta-API#installation
+  - plataforma: windows
+    comandos: ["pip install picarta"]
+    fuente: https://github.com/PicartaAI/Picarta-API#installation
+tutoriales:
+  - titulo: "Picarta-API: documentación del cliente Python y de la API"
+    url: https://github.com/PicartaAI/Picarta-API
+    idioma: en
+    tipo: texto
+    autor: PicartaAI
+relacionadas: [openstreetmap, suncalc]
+alternativas: []

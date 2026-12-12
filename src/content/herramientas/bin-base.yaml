@@ -1,0 +1,14 @@
+nombre: BIN Base
+web: https://www.buybindatabase.binbase.com/
+categorias: [empresas-finanzas, utilidades]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: propietaria
+nivel: avanzado
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+relacionadas: [opencorporates]
+alternativas: []

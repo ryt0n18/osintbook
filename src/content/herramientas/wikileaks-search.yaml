@@ -1,0 +1,20 @@
+nombre: WikiLeaks Search
+web: https://search.wikileaks.org/advanced
+categorias: [documentos-metadatos, filtraciones-brechas]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Indexing the Empire: how to use WikiLeaks' Public Library of US Diplomacy"
+    url: https://www.versobooks.com/blogs/news/2867-indexing-the-empire-how-to-use-wikileaks-public-library-of-us-diplomacy
+    idioma: en
+    tipo: texto
+    autor: Sarah Harrison
+relacionadas: [exiftool, wayback-machine]
+alternativas: []

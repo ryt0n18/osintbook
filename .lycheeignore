@@ -89,3 +89,6 @@
 ^https://blockscan\.com/?$
 ^https://whois\.domaintools\.com/?$
 ^https://www\.stationx\.net/how-to-use-maltego/?$
+
+# picarta.ai: responde 403 a los robots (curl con navegador). Funciona en el navegador (2026-12-12).
+^https://(www\.)?picarta\.ai/.*$

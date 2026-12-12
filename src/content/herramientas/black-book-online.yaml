@@ -1,0 +1,14 @@
+nombre: Black Book Online
+web: https://www.blackbookonline.info/
+categorias: [personas-usuarios, gobierno-registros]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+nivel: principiante
+riesgo: alto
+ambito: US
+estado: activa
+comprobada: 2026-12-12
+relacionadas: [courtlistener, pacer]
+alternativas: []

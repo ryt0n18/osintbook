@@ -1,0 +1,20 @@
+nombre: FCC ID Search
+web: https://www.fcc.gov/oet/ea/fccid
+categorias: [gobierno-registros, wifi-radio]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+nivel: principiante
+riesgo: bajo
+ambito: US
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "FCC ID Search (official instructions)"
+    url: https://www.fcc.gov/fccid
+    idioma: en
+    tipo: texto
+    autor: FCC
+relacionadas: [opencorporates]
+alternativas: []
