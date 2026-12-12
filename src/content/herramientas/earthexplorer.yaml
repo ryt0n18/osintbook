@@ -1,0 +1,26 @@
+nombre: EarthExplorer
+web: https://earthexplorer.usgs.gov/
+categorias: [mapas-satelite]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: intermedio
+riesgo: bajo
+ambito: US
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "How to Use USGS EarthExplorer to Download Imagery"
+    url: https://www.usgs.gov/media/videos/how-use-usgs-earthexplorer-download-imagery
+    idioma: en
+    tipo: video
+    autor: USGS
+  - titulo: "A quick guide to Earth Explorer for Landsat 8"
+    url: https://earthobservatory.nasa.gov/blogs/elegantfigures/2013/05/31/a-quick-guide-to-earth-explorer-for-landsat-8/
+    idioma: en
+    tipo: texto
+    autor: NASA Earth Observatory
+relacionadas: [google-earth, openstreetmap]
+alternativas: [google-earth]

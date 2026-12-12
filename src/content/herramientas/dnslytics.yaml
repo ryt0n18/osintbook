@@ -1,0 +1,21 @@
+nombre: DNSlytics
+web: https://dnslytics.com
+categorias: [dominios-dns, ip-infraestructura]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Reverse IP API: documentación"
+    url: https://dnslytics.com/api/reverseip/
+    idioma: en
+    tipo: texto
+    autor: DNSlytics
+relacionadas: [dnsdumpster, shodan]
+alternativas: [dnsdumpster]

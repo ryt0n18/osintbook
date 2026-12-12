@@ -43,3 +43,6 @@
 
 # etherscan.io: protección contra robots, responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://etherscan\.io/.*$
+
+# usgs.gov/media/videos: responde 403 a curl (cliente automático); sí se abre con un lector de páginas (2026-12-12).
+^https://www\.usgs\.gov/media/videos/how-use-usgs-earthexplorer-download-imagery$
