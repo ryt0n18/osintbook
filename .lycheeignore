@@ -49,3 +49,5 @@
 
 # who.is: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://who\.is/?$
+# scholar.google.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://scholar\.google\.com/.*$
