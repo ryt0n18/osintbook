@@ -84,3 +84,8 @@
 
 # docs.domaintools.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://docs\.domaintools\.com/.*$
+
+# Responden 403 o no responden a tiempo a la CI de GitHub; funcionan en el navegador (2026-12-12).
+^https://blockscan\.com/?$
+^https://whois\.domaintools\.com/?$
+^https://www\.stationx\.net/how-to-use-maltego/?$
