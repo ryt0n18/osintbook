@@ -1,0 +1,19 @@
+nombre: Geo Search Tool
+web: https://youtube.github.io/geo-search-tool/
+repo: https://github.com/youtube/geo-search-tool
+categorias: [redes-sociales, geolocalizacion, imagenes-video]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: Apache-2.0
+requiere: [api]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: sin-mantener
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales: []
+relacionadas: []
+alternativas: []

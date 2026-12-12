@@ -1,0 +1,28 @@
+nombre: Yandex Imágenes
+web: https://yandex.com/images/
+categorias: [imagenes-video, buscadores]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "About Yandex Images (ayuda oficial)"
+    url: https://yandex.com/support/images/en/
+    idioma: en
+    tipo: texto
+    autor: Yandex
+  - titulo: "Guide to Using Reverse Image Search for Investigations"
+    url: https://www.bellingcat.com/resources/how-tos/2019/12/26/guide-to-using-reverse-image-search-for-investigations/
+    idioma: en
+    tipo: texto
+    autor: Aric Toler (Bellingcat)
+relacionadas: [google-images, bing-images, tineye]
+alternativas: [google-images, bing-images]

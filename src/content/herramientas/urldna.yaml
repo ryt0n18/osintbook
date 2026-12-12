@@ -1,0 +1,34 @@
+nombre: urlDNA
+web: https://urldna.io
+repo: https://github.com/urldna/urldna
+categorias: [dominios-dns, inteligencia-amenazas]
+plataformas: [web, linux, macos, windows]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "0.0.21"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install urldna"]
+    fuente: https://github.com/urldna/urldna#installation
+  - plataforma: macos
+    comandos: ["pip install urldna"]
+    fuente: https://github.com/urldna/urldna#installation
+  - plataforma: windows
+    comandos: ["pip install urldna"]
+    fuente: https://github.com/urldna/urldna#installation
+descargas: []
+tutoriales:
+  - titulo: "URL Analysis 101: A Beginner's Guide to Phishing URLs"
+    url: https://intezer.com/blog/url-analysis-phishing-part-1
+    idioma: en
+    tipo: texto
+    autor: Intezer
+relacionadas: [urlscan-io, virustotal, dnsdumpster]
+alternativas: [urlscan-io, virustotal]
