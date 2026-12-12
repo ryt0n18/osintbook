@@ -6,10 +6,10 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 4,Namechk,candidata,media,personas-usuarios,,https://namechk.com/,Username > Username Search Engines,200,,,,si
 5,Thats Them,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://thatsthem.com/,Username > Username Search Engines,200,,,,no
 6,NameCheckup,candidata,baja,personas-usuarios,,https://namecheckup.com/,Username > Username Search Engines,200,,,,
-7,FootprintIQ,revisar,,personas-usuarios,"Busca usuarios, correos y teléfonos de terceros",https://footprintiq.app,Username > Username Search Engines,200,,,,
+7,FootprintIQ,candidata,baja,personas-usuarios,Dudosa revisada (2026-12-12): entra con enfoque defensivo. Se presenta como escáner de la huella digital propia.,https://footprintiq.app,Username > Username Search Engines,200,,,,
 8,GitFive,candidata,media,personas-usuarios,,https://github.com/mxrch/GitFive,Username > Username Search Engines,200,1050,2025-10-04,,si
 9,Sherlock,publicada,,personas-usuarios,Ficha: sherlock,https://github.com/sherlock-project/sherlock,Username > Username Search Engines,200,122505,2026-12-12,,si
-10,Names Directory,revisar,,personas-usuarios,Base de datos de nombres de personas,https://namesdir.com/,Username > Username Search Engines,200,,,,
+10,Names Directory,descartada,,personas-usuarios,Dudosa revisada (2026-12-12): base de datos de nombres de personas. Base de datos de nombres de personas.,https://namesdir.com/,Username > Username Search Engines,200,,,,
 11,Lullar,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://com.lullar.com,Username > Username Search Engines,200,,,,
 12,Amazon Usernames,no-herramienta,,personas-usuarios,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/search?q=site:amazon.com+%3Cusername%3E,Username > Specific Sites,200,,,,
 13,Github User,no-herramienta,,personas-usuarios,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://api.github.com/users/%3Cusername%3E/events/public,Username > Specific Sites,404,,,,
@@ -21,16 +21,16 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 19,Sylva Identity Discovery,duplicada,,correos,Mismo enlace que el id 2,https://sylva.pfeister.dev/,Email Address > Email Search,200,,,,
 20,ThatsThem,descartada,,correos,Buscador de personas o venta de datos personales,https://thatsthem.com/reverse-email-lookup,Email Address > Email Search,403,,,,no
 21,Hunter,candidata,alta,correos,,https://hunter.io/,Email Address > Email Search,200,,,,si
-22,Email to Address,revisar,,correos,Enriquecimiento comercial de datos personales,https://www.melissa.com/,Email Address > Email Search,200,,,,
+22,Email to Address,descartada,,correos,Dudosa revisada (2026-12-12): enriquecimiento comercial de datos personales. Enriquecimiento comercial de datos personales (data broker).,https://www.melissa.com/,Email Address > Email Search,200,,,,
 23,VoilaNorbert,candidata,baja,correos,,https://www.voilanorbert.com/,Email Address > Email Search,200,,,,si
-24,GHunt,revisar,,correos,Investiga cuentas de Google de terceros,https://github.com/mxrch/GHunt,Email Address > Email Search,200,20016,2026-04-10,,revisar
+24,GHunt,candidata,media,correos,Dudosa revisada (2026-12-12): entra con enfoque defensivo. Muy usada en OSINT; la ficha se centra en revisar lo que Google muestra de tu propia cuenta.,https://github.com/mxrch/GHunt,Email Address > Email Search,200,20016,2026-04-10,,revisar
 25,OSINT Industries,descartada,,correos,Buscador de personas o venta de datos personales,https://www.osint.industries/,Email Address > Email Search,200,,,,no
 26,theHarvester,candidata,alta,correos,,https://github.com/laramies/theHarvester,Email Address > Email Search,200,18608,2026-12-11,,si
 27,Infoga,muerta,,correos,"No responde, cerró o está obsoleta (HTTP 404)",https://github.com/m4ll0k/infoga,Email Address > Email Search,404,,,,si
-28,Skymem,revisar,,correos,Busca correos personales por nombre,https://www.skymem.info/,Email Address > Email Search,200,,,,si
-29,Epieos Email Tool,revisar,,correos,Búsqueda inversa de correos de terceros,https://tools.epieos.com/email.php,Email Address > Email Search,403,,,,si
+28,Skymem,descartada,,correos,Dudosa revisada (2026-12-12): busca correos personales por nombre. Busca correos personales a partir de un nombre.,https://www.skymem.info/,Email Address > Email Search,200,,,,si
+29,Epieos Email Tool,candidata,media,correos,Dudosa revisada (2026-12-12): entra con enfoque defensivo. Conocida y con versión gratuita; mismo enfoque defensivo que Holehe.,https://tools.epieos.com/email.php,Email Address > Email Search,403,,,,si
 30,breach.vip,descartada,,correos,Buscador o archivo de datos filtrados de terceros,https://breach.vip/,Email Address > Email Search,403,,,,
-31,Holehe,revisar,,correos,Comprueba en qué webs está registrado el correo de un tercero,https://github.com/megadose/holehe,Email Address > Email Search,200,15983,2024-09-10,,revisar
+31,Holehe,candidata,media,correos,Dudosa revisada (2026-12-12): entra con enfoque defensivo. Muy usada; enfoque: saber en qué webs está registrado tu propio correo.,https://github.com/megadose/holehe,Email Address > Email Search,200,15983,2024-09-10,,revisar
 32,Email Format,candidata,baja,correos,,https://www.email-format.com/,Email Address > Common Email Formats,200,,,,si
 33,Email Permutator,muerta,,correos,"No responde, cerró o está obsoleta (sin respuesta)",https://metricsparrow.com/toolkit/email-permutator/,Email Address > Common Email Formats,0,,,,
 34,Reacher Github,candidata,media,correos,,https://github.com/reacherhq/check-if-email-exists,Email Address > Email Verification,200,10614,2026-11-26,,si
@@ -44,7 +44,7 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 42,Disposable Emails Registry,no-herramienta,,correos,"Lista, conjunto de datos o directorio de enlaces",https://disposable-emails.github.io/,Email Address > Email Verification,200,,,,
 43,Burner Email Providers,no-herramienta,,correos,"Lista, conjunto de datos o directorio de enlaces",https://github.com/wesbos/burner-email-providers,Email Address > Email Verification,200,1209,2026-07-20,,
 44,Have I been pwned?,publicada,,correos,Ficha: have-i-been-pwned,https://haveibeenpwned.com/,Email Address > Breach Data,200,,,,si
-45,Hudson Rock,revisar,,correos,Busca equipos infectados por infostealers,https://www.hudsonrock.com/threat-intelligence-cybercrime-tools,Email Address > Breach Data,200,,,,revisar
+45,Hudson Rock,candidata,media,correos,"Dudosa revisada (2026-12-12): entra con enfoque defensivo. Su herramienta gratuita dice si tu correo o tu dominio aparece en equipos infectados, como Have I Been Pwned.",https://www.hudsonrock.com/threat-intelligence-cybercrime-tools,Email Address > Breach Data,200,,,,revisar
 46,DeHashed,descartada,,correos,Buscador o archivo de datos filtrados de terceros,https://dehashed.com/,Email Address > Breach Data,200,,,,no
 47,Vigilante.pw,descartada,,correos,Buscador o archivo de datos filtrados de terceros,https://www.vigilante.pw/,Email Address > Breach Data,200,,,,no
 48,MxToolbox,candidata,alta,correos,,https://mxtoolbox.com/,Email Address > Mail Blacklists,200,,,,si
@@ -205,7 +205,7 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 203,BucketLoot,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/redhuntlabs/BucketLoot,Cloud Infrastructure > S3/Blob Storage,200,448,2025-12-30,,
 204,goblob,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/Macmod/goblob,Cloud Infrastructure > S3/Blob Storage,200,125,2023-03-25,,
 205,lazys3,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/nahamsec/lazys3,Cloud Infrastructure > S3/Blob Storage,200,634,2024-02-01,,
-206,Public Buckets,revisar,,ip-infraestructura,Muestra archivos expuestos de terceros,https://buckets.grayhatwarfare.com/,Cloud Infrastructure > S3/Blob Storage,200,,,,revisar
+206,Public Buckets,descartada,,ip-infraestructura,Dudosa revisada (2026-12-12): muestra archivos expuestos de terceros. Busca archivos expuestos por error en la nube de otros.,https://buckets.grayhatwarfare.com/,Cloud Infrastructure > S3/Blob Storage,200,,,,revisar
 207,S3Scanner,no-herramienta,,ip-infraestructura,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://github.com/sa7mon/s3scanner,Cloud Infrastructure > S3/Blob Storage,200,3190,2026-08-03,,
 208,Checkov,no-herramienta,,ip-infraestructura,"Auditoría de seguridad de la nube propia, no OSINT",https://github.com/bridgecrewio/checkov,Cloud Infrastructure > Cloud Configuration Analysis,200,9218,2026-12-02,,
 209,Cloud Custodian,no-herramienta,,ip-infraestructura,"Auditoría de seguridad de la nube propia, no OSINT",https://github.com/cloud-custodian/cloud-custodian,Cloud Infrastructure > Cloud Configuration Analysis,200,6128,2026-12-08,,
@@ -223,7 +223,7 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 221,IP Fingerprints,candidata,baja,ip-infraestructura,,https://ipfingerprints.com/,IP & MAC Address > Geolocation,200,,,,
 222,DB-IP,candidata,baja,ip-infraestructura,,https://db-ip.com/,IP & MAC Address > Geolocation,200,,,,si
 223,IP Location Finder,candidata,baja,ip-infraestructura,,https://www.iplocation.net/,IP & MAC Address > Geolocation,200,,,,
-224,Info Sniper,revisar,,ip-infraestructura,Búsqueda inversa de correos y teléfonos de terceros,https://www.infosniper.net/,IP & MAC Address > Geolocation,200,,,,
+224,Info Sniper,descartada,,ip-infraestructura,Dudosa revisada (2026-12-12): búsqueda inversa de correos y teléfonos de terceros. Búsqueda inversa de correos y teléfonos de personas.,https://www.infosniper.net/,IP & MAC Address > Geolocation,200,,,,
 225,utrace,candidata,baja,ip-infraestructura,,https://en.utrace.de/,IP & MAC Address > Geolocation,200,,,,
 226,urlscan.io,publicada,,ip-infraestructura,Ficha: urlscan-io,https://urlscan.io/search/#*,IP & MAC Address > Host / Port Discovery,200,,,,si
 227,Spyse,muerta,,ip-infraestructura,"No responde, cerró o está obsoleta (sin respuesta)",https://spyse.com/search/ip,IP & MAC Address > Host / Port Discovery,0,,,,si
@@ -262,8 +262,8 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 260,Bing IP Search,no-herramienta,,ip-infraestructura,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.bing.com/search?q=ip%3A8.8.8.8,IP & MAC Address > Neighbor Domains,200,,,,si
 261,TCP/IP Utils - Domain Neighbors,candidata,baja,ip-infraestructura,,https://dnslytics.com/,IP & MAC Address > Neighbor Domains,200,,,,si
 262,MyIPNeighbors,muerta,,ip-infraestructura,"No responde, cerró o está obsoleta (sin respuesta)",https://www.my-ip-neighbors.com/,IP & MAC Address > Neighbor Domains,0,,,,
-263,CloudFlare Watch,revisar,,ip-infraestructura,Desvela el servidor real tras Cloudflare,https://www.crimeflare.com/,IP & MAC Address > Protected by Cloud Services,200,,,,
-264,CloudFail,revisar,,ip-infraestructura,Desvela el servidor real tras Cloudflare,https://github.com/m0rtem/CloudFail,IP & MAC Address > Protected by Cloud Services,200,2700,2024-03-26,,
+263,CloudFlare Watch,descartada,,ip-infraestructura,Dudosa revisada (2026-12-12): desvela el servidor real tras Cloudflare. Igual que CloudFail.,https://www.crimeflare.com/,IP & MAC Address > Protected by Cloud Services,200,,,,
+264,CloudFail,descartada,,ip-infraestructura,Dudosa revisada (2026-12-12): desvela el servidor real tras Cloudflare. Su uso realista es saltarse la protección de una web ajena (pentesting).,https://github.com/m0rtem/CloudFail,IP & MAC Address > Protected by Cloud Services,200,2700,2024-03-26,,
 265,WiGLE: Wireless Network Mapping,candidata,alta,wifi-radio,,https://wigle.net/,IP & MAC Address > Wireless Network Info,200,,,,si
 266,OpenCellid: Database of Cell Towers,candidata,baja,wifi-radio,,https://opencellid.org/,IP & MAC Address > Wireless Network Info,200,,,,si
 267,Wireshark,no-herramienta,,ip-infraestructura,Forense de equipos o de red: fuera del enfoque de OsintBook,https://www.wireshark.org/download.html,IP & MAC Address > Network Analysis Tools,200,,,,
@@ -284,8 +284,8 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 282,Imgur Search,no-herramienta,,imagenes-video,"Red social, tienda o plataforma general, no una herramienta OSINT",https://imgur.com/search,Images / Videos / Docs > Images > Search,200,,,,
 283,Photobucket,no-herramienta,,imagenes-video,"Red social, tienda o plataforma general, no una herramienta OSINT",https://photobucket.com/,Images / Videos / Docs > Images > Search,200,,,,
 284,7Photos.net,muerta,,imagenes-video,"No responde, cerró o está obsoleta (HTTP 200)",https://7photos.net/,Images / Videos / Docs > Images > Search,200,,,,
-285,Current Location,revisar,,imagenes-video,Fotos geolocalizadas de terceros,https://current-location.com/,Images / Videos / Docs > Images > Search,200,,,,
-286,Lenso.ai,revisar,,imagenes-video,Incluye búsqueda por cara,https://lenso.ai/,Images / Videos / Docs > Images > Search,200,,,,revisar
+285,Current Location,descartada,,imagenes-video,Dudosa revisada (2026-12-12): fotos geolocalizadas de terceros. Muestra fotos geolocalizadas de personas alrededor de un punto.,https://current-location.com/,Images / Videos / Docs > Images > Search,200,,,,
+286,Lenso.ai,descartada,,imagenes-video,Dudosa revisada (2026-12-12): incluye búsqueda por cara. Incluye búsqueda por cara.,https://lenso.ai/,Images / Videos / Docs > Images > Search,200,,,,revisar
 287,CC Search,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://search.creativecommons.org/,Images / Videos / Docs > Images > Search,200,,,,
 288,CamFind App,no-herramienta,,imagenes-video,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://camfindapp.com/,Images / Videos / Docs > Images > Search,200,,,,
 289,RevEye Reverse Image Search,candidata,baja,imagenes-video,,https://github.com/steven2358/reveye,Images / Videos / Docs > Images > Search,200,100,2024-08-31,,
@@ -358,7 +358,7 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 356,OneDrive,no-herramienta,,documentos-metadatos,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/search?safe=off&q=site:onedrive.live.com+%3Csearchterm%3E,Images / Videos / Docs > Documents > Search > Common GoogleDorks,200,,,,
 357,Cryptome,no-herramienta,,documentos-metadatos,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/search?q=site:cryptome.org+%3Csearchterm%3E,Images / Videos / Docs > Documents > Search > Common GoogleDorks,200,,,,revisar
 358,Scribd,no-herramienta,,documentos-metadatos,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.scribd.com/,Images / Videos / Docs > Documents > Search,200,,,,
-359,WikiLeaks Search,revisar,,documentos-metadatos,Documentos filtrados,https://search.wikileaks.org/advanced,Images / Videos / Docs > Documents > Search,200,,,,
+359,WikiLeaks Search,revisar,,documentos-metadatos,"Documentos filtrados. Fuente periodística de interés público, pero publica documentos filtrados con datos personales.",https://search.wikileaks.org/advanced,Images / Videos / Docs > Documents > Search,200,,,,
 360,RECAP Court Doc Repo,muerta,,documentos-metadatos,"No responde, cerró o está obsoleta (sin respuesta)",https://archive.recapthelaw.org/,Images / Videos / Docs > Documents > Search,0,,,,
 361,filessoo.com,no-herramienta,,documentos-metadatos,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://filessoo.com/,Images / Videos / Docs > Documents > Search,200,,,,
 362,Leaked Cables,duplicada,,documentos-metadatos,Misma herramienta que el id 359,https://search.wikileaks.org/plusd/,Images / Videos / Docs > Documents > Search,200,,,,
@@ -376,8 +376,8 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 374,Fediverse Observer,candidata,baja,redes-sociales,,https://fediverse.observer/,Social Networks > Fediverse/Mastodon,200,,,,
 375,Fediverse_OSINT,no-herramienta,,redes-sociales,Abandonada hace años y poco usada,https://github.com/cyfinoid/fediverse_osint,Social Networks > Fediverse/Mastodon,200,6,2022-12-27,,
 376,Masto,candidata,baja,redes-sociales,,https://github.com/C3n7ral051nt4g3ncy/Masto,Social Networks > Fediverse/Mastodon,200,276,2025-04-21,,si
-377,Inflact Instagram Viewer (Anonymous),revisar,,redes-sociales,Ver historias de Instagram sin que el dueño lo sepa,https://inflact.com/instagram-viewer/profile/,Social Networks > Instagram,200,,,,
-378,Osintgram,revisar,,redes-sociales,Extrae datos de cuentas de Instagram de terceros,https://github.com/Datalux/Osintgram,Social Networks > Instagram,200,16146,2026-10-30,,revisar
+377,Inflact Instagram Viewer (Anonymous),descartada,,redes-sociales,Dudosa revisada (2026-12-12): ver historias de Instagram sin que el dueño lo sepa. Sirve para ver historias de Instagram sin que la persona lo sepa.,https://inflact.com/instagram-viewer/profile/,Social Networks > Instagram,200,,,,
+378,Osintgram,descartada,,redes-sociales,"Dudosa revisada (2026-12-12): extrae datos de cuentas de Instagram de terceros. Extrae seguidores, ubicaciones y correos de cuentas ajenas con una sesión iniciada.",https://github.com/Datalux/Osintgram,Social Networks > Instagram,200,16146,2026-10-30,,revisar
 379,Twitter Advanced Search,no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://twitter.com/search-advanced,Social Networks > Twitter > Search,200,,,,si
 380,Twitter Location Search,no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://twitter.com/search?q=geocode%3A36.1143855%2C-115.1727518%2C1km&src=typd,Social Networks > Twitter > Search,200,,,,si
 381,Twitter Date Search,no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://twitter.com/search?q=SearchTerm%20since:2016-03-01%20until:2016-03-02,Social Networks > Twitter > Search,200,,,,si
@@ -392,8 +392,8 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 390,TAGSExplorer,candidata,baja,redes-sociales,,https://tags.hawksey.info/tagsexplorer/,Social Networks > Twitter > Analytics > Hashtag,403,,,,
 391,Tweet Metadata,no-herramienta,,redes-sociales,"Documentación, guía o informe, no una herramienta",https://www.wsj.com/public/resources/documents/TweetMetadata.pdf,Social Networks > Twitter > Analytics,200,,,,
 392,Birdwatcher,no-herramienta,,redes-sociales,Abandonada hace años y poco usada,https://github.com/michenriksen/birdwatcher,Social Networks > Twitter > Analytics,200,417,2020-10-18,,
-393,Tinfoleak Web,revisar,,redes-sociales,"Perfila cuentas de X, incluida su ubicación",https://tinfoleak.com/,Social Networks > Twitter > Analytics,200,,,,
-394,Tinfoleak.py,revisar,,redes-sociales,"Perfila cuentas de X, incluida su ubicación",https://github.com/vaguileradiaz/tinfoleak,Social Networks > Twitter > Analytics,200,1988,2019-02-06,,revisar
+393,Tinfoleak Web,descartada,,redes-sociales,"Dudosa revisada (2026-12-12): perfila cuentas de X, incluida su ubicación. Perfila cuentas de X, incluida su ubicación; además depende de la API cerrada de X.",https://tinfoleak.com/,Social Networks > Twitter > Analytics,200,,,,
+394,Tinfoleak.py,descartada,,redes-sociales,"Dudosa revisada (2026-12-12): perfila cuentas de X, incluida su ubicación. Igual que Tinfoleak Web; sin mantener desde 2019.",https://github.com/vaguileradiaz/tinfoleak,Social Networks > Twitter > Analytics,200,1988,2019-02-06,,revisar
 395,DMI-TCAT,no-herramienta,,redes-sociales,Abandonada hace años y poco usada,https://github.com/digitalmethodsinitiative/dmi-tcat,Social Networks > Twitter > Analytics,200,371,2024-11-06,sí,
 396,Twint,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/twintproject/twint,Social Networks > Twitter > Analytics,200,16409,2023-02-23,sí,si
 397,GeoSocial Footprint,muerta,,redes-sociales,"No responde, cerró o está obsoleta (sin respuesta)",https://geosocialfootprint.com/,Social Networks > Twitter > Location / Mapping,0,,,,
@@ -408,12 +408,12 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 406,subreddits,candidata,baja,redes-sociales,,https://subreddits.org/,Social Networks > Reddit,200,,,,
 407,Reddit Comment History,candidata,baja,redes-sociales,,https://roadtolarissa.com/javascript/reddit-comment-visualizer/,Social Networks > Reddit,200,,,,
 408,LinkedInt - LinkedIn Recon Tool,muerta,,redes-sociales,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/vysecurity/LinkedInt,Social Networks > LinkedIn,200,1214,2023-03-06,sí,
-409,ScrapedIn,revisar,,redes-sociales,Extrae datos de empleados de LinkedIn,https://github.com/dchrastil/ScrapedIn,Social Networks > LinkedIn,200,1247,2024-04-11,,
-410,InSpy,revisar,,redes-sociales,Extrae datos de empleados de LinkedIn,https://github.com/jobroche/InSpy,Social Networks > LinkedIn,200,581,2023-07-11,,
+409,ScrapedIn,descartada,,redes-sociales,Dudosa revisada (2026-12-12): extrae datos de empleados de LinkedIn. Saca listas de empleados de LinkedIn (uso típico: ingeniería social).,https://github.com/dchrastil/ScrapedIn,Social Networks > LinkedIn,200,1247,2024-04-11,,
+410,InSpy,descartada,,redes-sociales,Dudosa revisada (2026-12-12): extrae datos de empleados de LinkedIn. Igual que ScrapedIn y además deduce sus correos.,https://github.com/jobroche/InSpy,Social Networks > LinkedIn,200,581,2023-07-11,,
 411,raven,no-herramienta,,redes-sociales,Abandonada hace años y poco usada,https://github.com/0x09AL/raven,Social Networks > LinkedIn,200,800,2020-05-18,,
 412,TikTok,no-herramienta,,redes-sociales,"Dirección o consulta que se escribe a mano, no una herramienta: irá a una guía",https://www.tiktok.com/@username,Social Networks > TikTok,200,,,,
 413,TikTok-OSINT,candidata,baja,redes-sociales,,https://github.com/Omicron166/TikTok-OSINT,Social Networks > TikTok,200,124,2022-10-30,,
-414,TTAnon,revisar,,redes-sociales,Ver perfiles de TikTok sin que el dueño lo sepa,https://ttanon.com/,Social Networks > TikTok,403,,,,
+414,TTAnon,descartada,,redes-sociales,Dudosa revisada (2026-12-12): ver perfiles de TikTok sin que el dueño lo sepa. Ver perfiles de TikTok a escondidas.,https://ttanon.com/,Social Networks > TikTok,403,,,,
 415,Unfurl,candidata,media,redes-sociales,,https://github.com/obsidianforensics/unfurl,Social Networks > TikTok,200,792,2026-12-09,,
 416,yt-dlp,publicada,,redes-sociales,Ficha: yt-dlp,https://github.com/yt-dlp/yt-dlp,Social Networks > TikTok,200,214857,2026-12-12,,si
 417,Treeverse,candidata,baja,redes-sociales,,https://treeverse.app/,Social Networks > Bluesky,200,,,,
@@ -457,20 +457,20 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 455,wechat-text-backup,no-herramienta,,redes-sociales,Forense de equipos o de red: fuera del enfoque de OsintBook,https://github.com/zhaofeng-shu33/wechat-text-backup,Instant Messaging > WeChat / LINE,200,20,2023-01-29,,
 456,linelog2py,no-herramienta,,redes-sociales,Forense de equipos o de red: fuera del enfoque de OsintBook,https://github.com/jyu0414/linelog2py,Instant Messaging > WeChat / LINE,200,8,2022-11-11,,
 457,line-message-analyzer,no-herramienta,,redes-sociales,Forense de equipos o de red: fuera del enfoque de OsintBook,https://github.com/chonyy/line-message-analyzer,Instant Messaging > WeChat / LINE,200,98,2025-08-13,,
-458,Email2WhatsApp,revisar,,redes-sociales,Relaciona correos de terceros con WhatsApp,https://github.com/dsonbaker/email2whatsapp,Instant Messaging > WhatsApp,200,209,2025-10-31,,
-459,WhatsApp-OSINT,revisar,,redes-sociales,Consulta datos de cuentas de WhatsApp de terceros,https://github.com/kinghacker0/WhatsApp-OSINT,Instant Messaging > WhatsApp,200,1373,2025-10-16,,
+458,Email2WhatsApp,descartada,,redes-sociales,Dudosa revisada (2026-12-12): relaciona correos de terceros con WhatsApp. Relaciona correos ajenos con cuentas de WhatsApp.,https://github.com/dsonbaker/email2whatsapp,Instant Messaging > WhatsApp,200,209,2025-10-31,,
+459,WhatsApp-OSINT,descartada,,redes-sociales,Dudosa revisada (2026-12-12): consulta datos de cuentas de WhatsApp de terceros. Consulta datos de cuentas de WhatsApp de terceros a través de una API de pago.,https://github.com/kinghacker0/WhatsApp-OSINT,Instant Messaging > WhatsApp,200,1373,2025-10-16,,
 460,InfoFlow Public People Search In Chilean,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://infoflow.cloud/,People Search Engines > General People Search,200,,,,
 461,ThatsThem,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://thatsthem.com/name-address-search,People Search Engines > General People Search,403,,,,no
 462,Melissa Data - People Finder,duplicada,,personas-usuarios,Mismo enlace que el id 22,https://www.melissa.com/,People Search Engines > General People Search,200,,,,
 463,PeekYou,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://www.peekyou.com/,People Search Engines > General People Search,200,,,,no
-464,Webmii,revisar,,personas-usuarios,Buscador de personas por nombre,https://webmii.com/,People Search Engines > General People Search,200,,,,si
+464,Webmii,descartada,,personas-usuarios,Dudosa revisada (2026-12-12): buscador de personas por nombre. Buscador de personas por nombre.,https://webmii.com/,People Search Engines > General People Search,200,,,,si
 465,Snitch.name,muerta,,personas-usuarios,"No responde, cerró o está obsoleta (sin respuesta)",https://snitch.name/,People Search Engines > General People Search,0,,,,
 466,Lullar,duplicada,,personas-usuarios,Misma herramienta que el id 11,https://com.lullar.com/,People Search Engines > General People Search,200,,,,
-467,Yasni,revisar,,personas-usuarios,Buscador de personas por nombre,https://www.yasni.com/,People Search Engines > General People Search,200,,,,revisar
-468,findmypast.com,revisar,,personas-usuarios,Genealogía con datos de personas,https://www.findmypast.com/discover,People Search Engines > General People Search,403,,,,
-469,IDCrawl,revisar,,personas-usuarios,Buscador de personas por nombre,https://www.idcrawl.com/,People Search Engines > General People Search,202,,,,revisar
-470,FamilySearch.org,revisar,,personas-usuarios,Genealogía con datos de personas,https://familysearch.org/search/,People Search Engines > General People Search,200,,,,si
-471,Ancestry.com,revisar,,personas-usuarios,Genealogía con datos de personas,https://www.ancestry.com/search/,People Search Engines > General People Search,403,,,,si
+467,Yasni,descartada,,personas-usuarios,Dudosa revisada (2026-12-12): buscador de personas por nombre. Buscador de personas por nombre.,https://www.yasni.com/,People Search Engines > General People Search,200,,,,revisar
+468,findmypast.com,revisar,,personas-usuarios,Genealogía con datos de personas. Genealogía de pago del Reino Unido; mismo caso que Ancestry.,https://www.findmypast.com/discover,People Search Engines > General People Search,403,,,,
+469,IDCrawl,descartada,,personas-usuarios,Dudosa revisada (2026-12-12): buscador de personas por nombre. Buscador de personas por nombre.,https://www.idcrawl.com/,People Search Engines > General People Search,202,,,,revisar
+470,FamilySearch.org,candidata,baja,personas-usuarios,Dudosa revisada (2026-12-12): entra con enfoque defensivo. Genealogía con registros históricos; gratuita y sin datos de personas vivas a la vista.,https://familysearch.org/search/,People Search Engines > General People Search,200,,,,si
+471,Ancestry.com,revisar,,personas-usuarios,Genealogía con datos de personas. Genealogía de pago; mezcla registros históricos con datos de personas vivas.,https://www.ancestry.com/search/,People Search Engines > General People Search,403,,,,si
 472,AnyWho,muerta,,personas-usuarios,"No responde, cerró o está obsoleta (HTTP 404)",https://www.anywho.com/whitepages,People Search Engines > General People Search,404,,,,
 473,Addresses.com,descartada,,personas-usuarios,Buscador de personas o venta de datos personales,https://www.addresses.com/,People Search Engines > General People Search,403,,,,
 474,FaceCheckID,duplicada,,personas-usuarios,Mismo enlace que el id 276,https://facecheck.id/,People Search Engines > General People Search,200,,,,revisar
@@ -495,40 +495,40 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 493,Hinge,descartada,,redes-sociales,Web o app de citas: buscar perfiles ajenos se presta al acoso,https://hinge.co/en-gb,Dating,200,,,,
 494,Slydial,no-herramienta,,telefonos,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.slydial.com/,Telephone Numbers > Voicemail,200,,,,
 495,Numbering Plans,candidata,baja,telefonos,,https://www.numberingplans.com/?page=analysis&sub=phonenr,Telephone Numbers > International,200,,,,
-496,Numberway,revisar,,telefonos,Búsqueda inversa de teléfonos de terceros,https://www.numberway.com/,Telephone Numbers > International,200,,,,
+496,Numberway,descartada,,telefonos,Dudosa revisada (2026-12-12): búsqueda inversa de teléfonos de terceros. Directorio de búsquedas inversas de teléfonos.,https://www.numberway.com/,Telephone Numbers > International,200,,,,
 497,WhoCalld,muerta,,telefonos,"No responde, cerró o está obsoleta (sin respuesta)",https://whocalld.com/,Telephone Numbers,0,,,,
 498,Twilio Lookup,candidata,baja,telefonos,,https://www.twilio.com/lookup,Telephone Numbers,200,,,,
 499,Fone Finder,muerta,,telefonos,"No responde, cerró o está obsoleta (HTTP 200)",https://www.fonefinder.net/,Telephone Numbers,200,,,,
-500,True Caller,revisar,,telefonos,Identifica a quién pertenece un teléfono,https://www.truecaller.com/,Telephone Numbers,200,,,,revisar
+500,True Caller,descartada,,telefonos,Dudosa revisada (2026-12-12): identifica a quién pertenece un teléfono. Su base de datos sale de las agendas de sus usuarios: identifica a desconocidos.,https://www.truecaller.com/,Telephone Numbers,200,,,,revisar
 501,Reverse Genie,muerta,,telefonos,"No responde, cerró o está obsoleta (sin respuesta)",https://www.reversegenie.com/phone.php,Telephone Numbers,0,,,,
 502,SpyDialer,descartada,,telefonos,Buscador de personas o venta de datos personales,https://www.spydialer.com:443/default.aspx,Telephone Numbers,200,,,,no
 503,Phone Validator,candidata,baja,telefonos,,https://www.phonevalidator.com/index.aspx,Telephone Numbers,200,,,,si
 504,Phonerator,candidata,baja,telefonos,,https://www.martinvigo.com/phonerator/,Telephone Numbers,200,,,,
 505,Mr. Number,muerta,,telefonos,"No responde, cerró o está obsoleta (HTTP 200)",https://www.hiya.com/products/apps/hiya-spam-blocker,Telephone Numbers,200,,,,
 506,Next Caller,muerta,,telefonos,"No responde, cerró o está obsoleta (sin respuesta)",https://nextcaller.com/,Telephone Numbers,0,,,,
-507,Data24-7,revisar,,telefonos,Enriquecimiento comercial de datos personales,https://www.data24-7.com/signup.php,Telephone Numbers,200,,,,
-508,HLR Lookup Portal,revisar,,telefonos,Revela si un teléfono de un tercero está activo,https://www.hlr-lookups.com/en/start,Telephone Numbers,200,,,,
-509,OpenCNAM API,revisar,,telefonos,Identifica a quién pertenece un teléfono,https://api.opencnam.com/v2/phone/+19073372323,Telephone Numbers,401,,,,
-510,Numspy,revisar,,telefonos,Identifica a quién pertenece un teléfono,https://bhattsameer.github.io/numspy/,Telephone Numbers,200,,,,
+507,Data24-7,descartada,,telefonos,Dudosa revisada (2026-12-12): enriquecimiento comercial de datos personales. Enriquecimiento comercial de datos personales.,https://www.data24-7.com/signup.php,Telephone Numbers,200,,,,
+508,HLR Lookup Portal,descartada,,telefonos,Dudosa revisada (2026-12-12): revela si un teléfono de un tercero está activo. Revela si el teléfono de otra persona está activo o en itinerancia.,https://www.hlr-lookups.com/en/start,Telephone Numbers,200,,,,
+509,OpenCNAM API,descartada,,telefonos,Dudosa revisada (2026-12-12): identifica a quién pertenece un teléfono. Devuelve el nombre del titular de un número.,https://api.opencnam.com/v2/phone/+19073372323,Telephone Numbers,401,,,,
+510,Numspy,descartada,,telefonos,Dudosa revisada (2026-12-12): identifica a quién pertenece un teléfono. Consulta el titular de un número a través de Truecaller.,https://bhattsameer.github.io/numspy/,Telephone Numbers,200,,,,
 511,Numspy-Api,muerta,,telefonos,"No responde, cerró o está obsoleta (HTTP 404)",https://numspy.pythonanywhere.com/,Telephone Numbers,404,,,,
 512,Family Tree Now,descartada,,telefonos,Buscador de personas o venta de datos personales,https://www.familytreenow.com/search/genealogy/results?phoneno=(555)555-5555,Telephone Numbers,403,,,,
 513,Whitepages Reverse Phone,descartada,,telefonos,Buscador de personas o venta de datos personales,https://www.whitepages.com/reverse-phone,Telephone Numbers,200,,,,no
-514,Hiya (R$),revisar,,telefonos,Identifica a quién pertenece un teléfono,https://www.hiya.com/,Telephone Numbers,200,,,,
+514,Hiya (R$),descartada,,telefonos,Dudosa revisada (2026-12-12): identifica a quién pertenece un teléfono. Identifica a quién pertenece un teléfono.,https://www.hiya.com/,Telephone Numbers,200,,,,
 515,Melissa Data - Property Viewer,muerta,,gobierno-registros,"No responde, cerró o está obsoleta (sin respuesta)",https://melissa-data.com,Public Records > Property Records,0,,,,
-516,Regrid (US Only),revisar,,gobierno-registros,Muestra propietarios de parcelas,https://regrid.com,Public Records > Property Records,200,,,,
+516,Regrid (US Only),revisar,,gobierno-registros,"Muestra propietarios de parcelas. Mapa de parcelas muy útil, pero muestra propietarios.",https://regrid.com,Public Records > Property Records,200,,,,
 517,Emporis,muerta,,gobierno-registros,"No responde, cerró o está obsoleta (sin respuesta)",https://www.emporis.com/,Public Records > Property Records,0,,,,
 518,Neighbor Report,descartada,,gobierno-registros,Buscador de personas o venta de datos personales,https://neighbor.report/,Public Records > Property Records,403,,,,
 519,Redfin,no-herramienta,,gobierno-registros,"Red social, tienda o plataforma general, no una herramienta OSINT",https://redfin.com,Public Records > Property Records,405,,,,
 520,Nationwide County Court Records,no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://www.publicrecordcenter.com/onlinecourtrecords.htm,Public Records > Court / Criminal Records,200,,,,
 521,World Legal Information Institute,candidata,baja,gobierno-registros,,https://worldlii.org,Public Records > Court / Criminal Records,403,,,,
 522,Most Wanted Criminal Pages,no-herramienta,,gobierno-registros,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.fbi.gov/wanted/fugitives,Public Records > Court / Criminal Records,200,,,,
-523,Black Book Online - Criminal Search,revisar,,gobierno-registros,"Registros públicos de personas, incluidos penales",https://www.blackbookonline.info/,Public Records > Court / Criminal Records,200,,,,
+523,Black Book Online - Criminal Search,descartada,,gobierno-registros,"Dudosa revisada (2026-12-12): registros públicos de personas, incluidos penales. Portal de registros de personas, incluidos penales.",https://www.blackbookonline.info/,Public Records > Court / Criminal Records,200,,,,
 524,CrimeReports.com,muerta,,gobierno-registros,"No responde, cerró o está obsoleta (sin respuesta)",https://crimereports.com,Public Records > Court / Criminal Records,0,,,,
 525,Familywatchdog - Sex Offender Search,descartada,,gobierno-registros,Buscador de personas o venta de datos personales,https://www.familywatchdog.us/,Public Records > Court / Criminal Records,403,,,,
-526,The Inmate Locator,revisar,,gobierno-registros,Busca presos por nombre,https://www.bop.gov/inmateloc/,Public Records > Court / Criminal Records,200,,,,
-527,National Sex Offender Search,revisar,,gobierno-registros,Registro de delincuentes sexuales por nombre,https://www.nsopw.gov/,Public Records > Court / Criminal Records,200,,,,
+526,The Inmate Locator,descartada,,gobierno-registros,Dudosa revisada (2026-12-12): busca presos por nombre. Busca presos por nombre.,https://www.bop.gov/inmateloc/,Public Records > Court / Criminal Records,200,,,,
+527,National Sex Offender Search,descartada,,gobierno-registros,"Dudosa revisada (2026-12-12): registro de delincuentes sexuales por nombre. Registro oficial, pero buscar personas por nombre se presta al acoso.",https://www.nsopw.gov/,Public Records > Court / Criminal Records,200,,,,
 528,Mugshots.com,descartada,,gobierno-registros,Buscador de personas o venta de datos personales,https://mugshots.com,Public Records > Court / Criminal Records,200,,,,
-529,judyrecords,revisar,,gobierno-registros,Causas judiciales con nombres de particulares,https://www.judyrecords.com/,Public Records > Court / Criminal Records,200,,,,si
+529,judyrecords,revisar,,gobierno-registros,Causas judiciales con nombres de particulares. Causas judiciales públicas de EE. UU.; CourtListener (ya candidata) cubre lo mismo con menos datos personales.,https://www.judyrecords.com/,Public Records > Court / Criminal Records,200,,,,si
 530,Caselaw Access Project,candidata,baja,gobierno-registros,,https://case.law/,Public Records > Court / Criminal Records,200,,,,si
 531,CourtListener,candidata,baja,gobierno-registros,,https://courtlistener.com/,Public Records > Court / Criminal Records,200,,,,si
 532,Docket Alarm,candidata,baja,gobierno-registros,,https://docketalarm.com,Public Records > Court / Criminal Records,200,,,,
@@ -537,17 +537,17 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 535,Free Law RECAP Archive,duplicada,,gobierno-registros,Misma herramienta que el id 531,https://www.courtlistener.com/recap/,Public Records > Court / Criminal Records,200,,,,si
 536,UniCourt,candidata,baja,gobierno-registros,,https://unicourt.com/,Public Records > Court / Criminal Records,405,,,,si
 537,Federal Inmate Locator,duplicada,,gobierno-registros,Mismo enlace que el id 526,https://www.bop.gov/inmateloc/,Public Records > Court / Criminal Records,200,,,,
-538,Epstein Exposed,revisar,,gobierno-registros,Documentos con nombres de particulares y víctimas,https://epsteinexposed.com/,Public Records > Court / Criminal Records,200,,,,
-539,NC Salary DB,revisar,,gobierno-registros,Sueldos de empleados públicos con nombre,https://www.ncosc.gov/public-information/state-employee-salary-database,Public Records > Government Records,200,,,,
+538,Epstein Exposed,descartada,,gobierno-registros,Dudosa revisada (2026-12-12): documentos con nombres de particulares y víctimas. Documentos con nombres de particulares y víctimas.,https://epsteinexposed.com/,Public Records > Court / Criminal Records,200,,,,
+539,NC Salary DB,descartada,,gobierno-registros,Dudosa revisada (2026-12-12): sueldos de empleados públicos con nombre. Sueldos de empleados públicos con nombre y apellidos.,https://www.ncosc.gov/public-information/state-employee-salary-database,Public Records > Government Records,200,,,,
 540,Gov Data Canada,no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://open.canada.ca/data/en/dataset,Public Records > Government Records,200,,,,
-541,CA Salary DB,revisar,,gobierno-registros,Sueldos de empleados públicos con nombre,https://transparentcalifornia.com/,Public Records > Government Records,200,,,,
-542,BIN Base,revisar,,gobierno-registros,Base de datos de BIN de tarjetas,https://www.buybindatabase.binbase.com/,Public Records > Financial / Tax Resources,200,,,,
+541,CA Salary DB,descartada,,gobierno-registros,Dudosa revisada (2026-12-12): sueldos de empleados públicos con nombre. Igual que NC Salary DB.,https://transparentcalifornia.com/,Public Records > Government Records,200,,,,
+542,BIN Base,descartada,,gobierno-registros,Dudosa revisada (2026-12-12): base de datos de BIN de tarjetas. Base de datos de BIN de tarjetas bancarias (uso típico: fraude).,https://www.buybindatabase.binbase.com/,Public Records > Financial / Tax Resources,200,,,,
 543,VAT Research,candidata,baja,gobierno-registros,,https://www.belastingdienst.nl/,Public Records > Financial / Tax Resources,200,,,,
 544,NETR Online,no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://publicrecords.netronline.com/,Public Records > Financial / Tax Resources,200,,,,
 545,Sorted by Birth Date,duplicada,,gobierno-registros,Mismo enlace que el id 526,https://www.bop.gov/inmateloc/,Public Records > Birth Records,200,,,,
 546,Death Check,no-herramienta,,gobierno-registros,"Lista, conjunto de datos o directorio de enlaces",https://www.deathindexes.com/,Public Records > Death Records,200,,,,
-547,Find A Grave,revisar,,gobierno-registros,Genealogía con datos de personas,https://www.findagrave.com/,Public Records > Death Records,200,,,,
-548,GraveInfo,revisar,,gobierno-registros,Genealogía con datos de personas,https://billiongraves.com/,Public Records > Death Records,200,,,,
+547,Find A Grave,candidata,baja,gobierno-registros,"Dudosa revisada (2026-12-12): entra con enfoque defensivo. Registros de cementerios: personas fallecidas, uso histórico.",https://www.findagrave.com/,Public Records > Death Records,200,,,,
+548,GraveInfo,candidata,baja,gobierno-registros,Dudosa revisada (2026-12-12): entra con enfoque defensivo. Igual que Find A Grave (BillionGraves).,https://billiongraves.com/,Public Records > Death Records,200,,,,
 549,NACo County Explorer,no-herramienta,,gobierno-registros,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://explorer.naco.org/,Public Records > US County Data,200,,,,
 550,Voter Registration Data,muerta,,gobierno-registros,"No responde, cerró o está obsoleta (sin respuesta)",https://www.sos.secretary.state.gov/,Public Records > US Voter Records,0,,,,
 551,US Patent Office Search,candidata,baja,gobierno-registros,,https://www.uspto.gov/patents/search,Public Records > Patent Records,200,,,,
@@ -614,7 +614,7 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 612,CVGadget,muerta,,empresas-finanzas,"No responde, cerró o está obsoleta (sin respuesta)",https://cvgadget.com/,Business Records > Employee Profiles & Resumes,0,,,,
 613,RBA - Business Information Resources,no-herramienta,,empresas-finanzas,"Lista, conjunto de datos o directorio de enlaces",https://www.rba.co.uk/sources/,Business Records > Additional Resources,200,,,,
 614,VAT Number Validation,candidata,baja,empresas-finanzas,,https://ec.europa.eu/taxation_customs/vies/?locale=en,Business Records > Additional Resources,200,,,,
-615,MyAccident - traffic accident map,revisar,,transporte,Informes de accidentes de tráfico,https://myaccident.org/,Transportation > Vehicle Records,403,,,,
+615,MyAccident - traffic accident map,descartada,,transporte,Dudosa revisada (2026-12-12): informes de accidentes de tráfico. Informes de accidentes de tráfico de particulares.,https://myaccident.org/,Transportation > Vehicle Records,403,,,,
 616,NHTSA Vehicle API,candidata,baja,transporte,,https://vpic.nhtsa.dot.gov/api/,Transportation > Vehicle Records,200,,,,
 617,FindByPlate,descartada,,transporte,Búsqueda de propietarios por matrícula,https://findbyplate.com/,Transportation > Vehicle Records,200,,,,
 618,carVertical VIN Decoder,candidata,baja,transporte,,https://www.carvertical.com/vin-decoder,Transportation > Vehicle Records,200,,,,
@@ -622,7 +622,7 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 620,VinDecodr,muerta,,transporte,"No responde, cerró o está obsoleta (HTTP 525)",https://vindecodr.com/,Transportation > Vehicle Records,525,,,,
 621,AutoRef (EU),candidata,baja,transporte,,https://www.autoref.eu/en,Transportation > Vehicle Records,200,,,,
 622,Carnet.ai,candidata,baja,transporte,,https://carnet.ai/,Transportation > Vehicle Records,200,,,,
-623,Finnik (NL),revisar,,transporte,Consulta de matrículas,https://finnik.nl/en,Transportation > Vehicle Records,200,,,,
+623,Finnik (NL),candidata,baja,transporte,"Dudosa revisada (2026-12-12): entra con enfoque defensivo. Da datos técnicos del vehículo por matrícula, no del propietario.",https://finnik.nl/en,Transportation > Vehicle Records,200,,,,
 624,Flightradar24.com,candidata,alta,transporte,,https://www.flightradar24.com/,Transportation > Air Traffic Records,200,,,,si
 625,World Aeronautical Database,muerta,,transporte,"No responde, cerró o está obsoleta (sin respuesta)",https://worldaerodata.com/,Transportation > Air Traffic Records,0,,,,
 626,ADS-B Exchange,candidata,alta,transporte,,https://www.adsbexchange.com/,Transportation > Air Traffic Records,200,,,,si
@@ -643,7 +643,7 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 641,Astrometry,candidata,baja,geolocalizacion,,https://nova.astrometry.net/,Geolocation Tools / Maps > Geolocation Tools,0,,,,
 642,SunCalc,publicada,,geolocalizacion,Ficha: suncalc,https://suncalc.net/,Geolocation Tools / Maps > Geolocation Tools,200,,,,si
 643,SunCalc,publicada,,geolocalizacion,Ficha: suncalc,https://suncalc.org/,Geolocation Tools / Maps > Geolocation Tools,200,,,,si
-644,GeoSpy,revisar,,geolocalizacion,Geolocaliza fotos de personas con IA,https://geospy.ai/,Geolocation Tools / Maps > Geolocation Tools,200,,,,
+644,GeoSpy,revisar,,geolocalizacion,"Geolocaliza fotos de personas con IA. Geolocaliza fotos con IA; útil para verificar, pero también para localizar a personas. Su acceso se ha restringido.",https://geospy.ai/,Geolocation Tools / Maps > Geolocation Tools,200,,,,
 645,GPSVisualizer,candidata,baja,geolocalizacion,,https://www.gpsvisualizer.com/geocode,Geolocation Tools / Maps > Coordinates,200,,,,si
 646,Military Grid Reference System Coordinates,no-herramienta,,geolocalizacion,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://dominoc925-pages.appspot.com/mapplets/cs_mgrs.html,Geolocation Tools / Maps > Coordinates,200,,,,
 647,Batch Geocoding,candidata,baja,geolocalizacion,,https://www.doogal.co.uk/BatchGeocoding,Geolocation Tools / Maps > Coordinates,200,,,,
@@ -714,7 +714,7 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 712,GitLeaks,candidata,media,codigo-fuente,,https://github.com/gitleaks/gitleaks,Search Engines > Code Search,200,31747,2026-12-09,,si
 713,GlobalFile,muerta,,buscadores,"No responde, cerró o está obsoleta (HTTP 401)",https://globalfilesearch.com/,Search Engines > FTP Search,401,,,,
 714,FTP Google Dork,no-herramienta,,buscadores,"Búsqueda avanzada en un buscador (dork), no una herramienta: irá a una guía",https://www.google.com/search?q=inurl%3Aftp+-inurl%3Ahttp+-inurl%3Ahttps+ftpsearchterm,Search Engines > FTP Search,200,,,,
-715,Napalm FTP,revisar,,buscadores,Muestra archivos expuestos de terceros,https://www.searchftps.net/,Search Engines > FTP Search,403,,,,
+715,Napalm FTP,descartada,,buscadores,Dudosa revisada (2026-12-12): muestra archivos expuestos de terceros. Indexa archivos de servidores FTP ajenos expuestos.,https://www.searchftps.net/,Search Engines > FTP Search,403,,,,
 716,PubPeer,candidata,baja,buscadores,,https://pubpeer.com/,Search Engines > Academic / Publication Search,200,,,,
 717,Bielefeld Academic Search Engine,candidata,baja,buscadores,,https://www.base-search.net/Search/Advanced,Search Engines > Academic / Publication Search,200,,,,si
 718,Google Scholar,candidata,media,buscadores,,https://scholar.google.com/,Search Engines > Academic / Publication Search,200,,,,
@@ -797,7 +797,7 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 795,Waybackpack,candidata,baja,archivo-web,,https://github.com/jsvine/waybackpack,Archives > Web,200,3251,2025-04-21,,si
 796,Web Archive-RU,candidata,baja,archivo-web,,https://web-arhive.ru/,Archives > Web,200,,,,
 797,WebCite,muerta,,archivo-web,"No responde, cerró o está obsoleta (HTTP 200)",https://www.webcitation.org:443/query,Archives > Web,200,,,,
-798,Cryptome,revisar,,archivo-web,Archivo de documentos filtrados,https://cryptome.org/,Archives > Data Leaks,200,,,,revisar
+798,Cryptome,revisar,,archivo-web,Archivo de documentos filtrados. Mismo caso que WikiLeaks.,https://cryptome.org/,Archives > Data Leaks,200,,,,revisar
 799,Databases.Today,descartada,,archivo-web,Buscador o archivo de datos filtrados de terceros,https://databases.today/,Archives > Data Leaks,200,,,,
 800,WikiLeaks,duplicada,,archivo-web,Misma herramienta que el id 359,https://wikileaks.org/,Archives > Data Leaks,200,,,,revisar
 801,Labeled Faces in the Wild DB,no-herramienta,,archivo-web,"Lista, conjunto de datos o directorio de enlaces",https://vis-www.cs.umass.edu/lfw/,Archives > Public Datasets,0,,,,
@@ -850,7 +850,7 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 848,Autopsy,no-herramienta,,codigo-fuente,Forense de equipos o de red: fuera del enfoque de OsintBook,https://www.autopsy.com/,Mobile OSINT > Device Forensics,200,,,,
 849,Frida,no-herramienta,,codigo-fuente,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://frida.re/,Mobile OSINT > Device Forensics,200,,,,si
 850,Charles Proxy,no-herramienta,,codigo-fuente,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.charlesproxy.com/,Mobile OSINT > iOS,200,,,,
-851,Lynxio OSINT,revisar,,codigo-fuente,Busca teléfonos y correos de terceros,https://lynxio.io/,Mobile OSINT > iOS,200,,,,
+851,Lynxio OSINT,descartada,,codigo-fuente,Dudosa revisada (2026-12-12): busca teléfonos y correos de terceros. Busca personas por teléfono y correo.,https://lynxio.io/,Mobile OSINT > iOS,200,,,,
 852,OSINT Researcher,candidata,baja,codigo-fuente,,https://apps.apple.com/us/app/osint-researcher/id6747302251,Mobile OSINT > iOS,200,,,,
 853,Reddit Deep Web,no-herramienta,,dark-web,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.reddit.com/r/deepweb/,Dark Web > General Info,200,,,,
 854,Reddit Onions,no-herramienta,,dark-web,"Red social, tienda o plataforma general, no una herramienta OSINT",https://www.reddit.com/r/onions/,Dark Web > General Info,200,,,,
@@ -859,14 +859,14 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 857,Freenet Project,candidata,baja,navegacion-opsec,,https://www.hyphanet.org/,Dark Web > Clients,200,,,,
 858,I2P Anonymous Network,candidata,baja,navegacion-opsec,,https://i2p.net/,Dark Web > Clients,200,,,,
 859,OnionScan,candidata,baja,dark-web,,https://github.com/s-rah/onionscan,Dark Web > Discovery,200,3329,2024-08-09,,si
-860,TorBot,revisar,,dark-web,Rastreador de servicios .onion,https://github.com/DedSecInside/TorBot,Dark Web > Discovery,200,5320,2026-11-29,,si
+860,TorBot,revisar,,dark-web,Rastreador de servicios .onion. Rastreador de servicios .onion; la ficha debería quedarse en lo informativo.,https://github.com/DedSecInside/TorBot,Dark Web > Discovery,200,5320,2026-11-29,,si
 861,Tor Scan,muerta,,dark-web,"No responde, cerró o está obsoleta (HTTP 200)",https://www.torscan.io/,Dark Web > Discovery,200,,,,
-862,Onioff,revisar,,dark-web,Rastreador de servicios .onion,https://github.com/k4m4/onioff,Dark Web > Discovery,200,727,2022-08-04,,si
+862,Onioff,revisar,,dark-web,Rastreador de servicios .onion. Igual que TorBot; sin cambios desde 2022.,https://github.com/k4m4/onioff,Dark Web > Discovery,200,727,2022-08-04,,si
 863,Hunchly Hidden Services Report,muerta,,dark-web,"No responde, cerró o está obsoleta (sin respuesta)",https://darkweb.hunch.ly/,Dark Web > Discovery,0,,,,
 864,docker-onion-nmap,muerta,,dark-web,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/milesrichardson/docker-onion-nmap,Dark Web > Discovery,200,551,2017-10-24,,
 865,Onion Investigator,muerta,,dark-web,"No responde, cerró o está obsoleta (sin respuesta)",https://oint.ctrlbox.com/,Dark Web > Discovery,0,,,,
 866,Onion Cab,muerta,,dark-web,"No responde, cerró o está obsoleta (sin respuesta)",https://onion.cab/,Dark Web > TOR Search,0,,,,
-867,Ahmia,revisar,,dark-web,Buscador de servicios .onion,https://ahmia.fi/,Dark Web > TOR Search,200,,,,si
+867,Ahmia,candidata,media,dark-web,"Dudosa revisada (2026-12-12): entra con enfoque defensivo. Buscador conocido, accesible sin Tor y que filtra el material de abusos. La ficha no enlaza ningún .onion.",https://ahmia.fi/,Dark Web > TOR Search,200,,,,si
 868,Hidden Wiki,muerta,,dark-web,"No responde, cerró o está obsoleta (HTTP 200)",https://thehiddenwiki.org/,Dark Web > TOR Directories,200,,,,
 869,Web O Proxy,muerta,,dark-web,"No responde, cerró o está obsoleta (HTTP 200)",https://weboproxy.com/,Dark Web,200,,,,
 870,IACA Dark Web Investigation Support,muerta,,dark-web,"No responde, cerró o está obsoleta (sin respuesta)",https://iaca-darkweb-tools.com/,Dark Web,0,,,,
@@ -967,9 +967,9 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 965,OSINT-SPY,muerta,,frameworks-automatizacion,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/SharadKumar97/OSINT-SPY,Tools > OSINT Automation,200,1575,2023-10-23,,
 966,Microsoft Flow,no-herramienta,,frameworks-automatizacion,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://flow.microsoft.com/en-us/,Tools > OSINT Automation,200,,,,
 967,PhoneInfoga,candidata,media,telefonos,,https://github.com/sundowndev/PhoneInfoga,Tools > OSINT Automation,200,18852,2026-08-25,,si
-968,IntelligenceX,revisar,,frameworks-automatizacion,Busca en filtraciones y pastes,https://intelx.io/,Tools > OSINT Automation,200,,,,revisar
+968,IntelligenceX,descartada,,frameworks-automatizacion,Dudosa revisada (2026-12-12): busca en filtraciones y pastes. Muestra contenido de filtraciones de terceros.,https://intelx.io/,Tools > OSINT Automation,200,,,,revisar
 969,Scrummage,candidata,baja,frameworks-automatizacion,,https://github.com/matamorphosis/Scrummage,Tools > OSINT Automation,200,548,2025-01-02,,
-970,Analyst Research Tools,revisar,,frameworks-automatizacion,Incluye búsqueda de personas,https://analystresearchtools.com,Tools > OSINT Automation,200,,,,
+970,Analyst Research Tools,descartada,,frameworks-automatizacion,Dudosa revisada (2026-12-12): incluye búsqueda de personas. Mezcla herramientas útiles con búsqueda de personas.,https://analystresearchtools.com,Tools > OSINT Automation,200,,,,
 971,MIDINS TITAN,muerta,,analisis-visualizacion,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/Med0-n/Midins_Titan-Osint_Tool,Tools > Graph Visualization,200,31,2026-11-22,,
 972,Low Hanging Fruit,muerta,,analisis-visualizacion,"No responde, cerró o está obsoleta (HTTP 200)",https://github.com/blindfuzzy/LHF,Tools > Pentesting Recon,200,277,2018-04-21,,
 973,VMware Workstation Pro,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion,Tools > Virtual Machines,200,,,,
@@ -1050,12 +1050,12 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 1048,Australian Cyber Security Centre,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.cyber.gov.au/,Cyber Threat Intelligence > Advisories,0,,,,
 1049,Canadian Centre for Cyber Security,no-herramienta,,inteligencia-amenazas,"Documentación, guía o informe, no una herramienta",https://www.cyber.gc.ca/,Cyber Threat Intelligence > Advisories,200,,,,
 1050,ImmuniWeb,no-herramienta,,inteligencia-amenazas,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://www.immuniweb.com/,Cyber Threat Intelligence > Attack Surface / Security Testing,200,,,,
-1051,Default Passwords DB,revisar,,inteligencia-amenazas,Contraseñas por defecto para entrar en equipos,https://cirt.net/passwords/,Cyber Threat Intelligence > Default Passwords,200,,,,
-1052,Default passwords list,revisar,,inteligencia-amenazas,Contraseñas por defecto para entrar en equipos,https://default-password.info/,Cyber Threat Intelligence > Default Passwords,200,,,,
-1053,Default Password Lookup Utility,revisar,,inteligencia-amenazas,Contraseñas por defecto para entrar en equipos,https://fortypoundhead.com/tools_dpw.asp,Cyber Threat Intelligence > Default Passwords,200,,,,
+1051,Default Passwords DB,descartada,,inteligencia-amenazas,Dudosa revisada (2026-12-12): contraseñas por defecto para entrar en equipos. Listas para entrar en equipos ajenos que no han cambiado la contraseña de fábrica.,https://cirt.net/passwords/,Cyber Threat Intelligence > Default Passwords,200,,,,
+1052,Default passwords list,descartada,,inteligencia-amenazas,Dudosa revisada (2026-12-12): contraseñas por defecto para entrar en equipos. Igual que Default Passwords DB.,https://default-password.info/,Cyber Threat Intelligence > Default Passwords,200,,,,
+1053,Default Password Lookup Utility,descartada,,inteligencia-amenazas,Dudosa revisada (2026-12-12): contraseñas por defecto para entrar en equipos. Igual que Default Passwords DB.,https://fortypoundhead.com/tools_dpw.asp,Cyber Threat Intelligence > Default Passwords,200,,,,
 1054,Phenoelit Default Password List,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://phenoelit.org/dpl/dpl.html,Cyber Threat Intelligence > Default Passwords,0,,,,
-1055,Default Router Passwords,revisar,,inteligencia-amenazas,Contraseñas por defecto para entrar en equipos,https://www.routerpasswords.com/,Cyber Threat Intelligence > Default Passwords,200,,,,
-1056,Open Sez Me Default Passwords,revisar,,inteligencia-amenazas,Contraseñas por defecto para entrar en equipos,https://open-sez.me/,Cyber Threat Intelligence > Default Passwords,200,,,,
+1055,Default Router Passwords,descartada,,inteligencia-amenazas,Dudosa revisada (2026-12-12): contraseñas por defecto para entrar en equipos. Igual que Default Passwords DB.,https://www.routerpasswords.com/,Cyber Threat Intelligence > Default Passwords,200,,,,
+1056,Open Sez Me Default Passwords,descartada,,inteligencia-amenazas,Dudosa revisada (2026-12-12): contraseñas por defecto para entrar en equipos. Igual que Default Passwords DB.,https://open-sez.me/,Cyber Threat Intelligence > Default Passwords,200,,,,
 1057,Hashes.org,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://hashes.org/,Cyber Threat Intelligence > Default Passwords,0,,,,
 1058,Exploit DB,no-herramienta,,inteligencia-amenazas,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://www.exploit-db.com/,Cyber Threat Intelligence > Exploits,200,,,,si
 1059,Packet Storm,no-herramienta,,inteligencia-amenazas,Pruebas de intrusión o ataque activo: fuera del enfoque de OsintBook,https://packetstormsecurity.com/,Cyber Threat Intelligence > Exploits,200,,,,
@@ -1101,9 +1101,9 @@ id,nombre,estado,prioridad,categoria_sugerida,motivo,url,ruta_osint_framework,ht
 1099,Malware Exploit TTP Database,muerta,,inteligencia-amenazas,"No responde, cerró o está obsoleta (sin respuesta)",https://www.pwnmalw.re/,Cyber Threat Intelligence > TTPs,0,,,,
 1100,Mitre TTPs,candidata,media,inteligencia-amenazas,,https://attack.mitre.org/,Cyber Threat Intelligence > TTPs,200,,,,si
 1101,MITRE ATT&CK,duplicada,,inteligencia-amenazas,Mismo enlace que el id 1100,https://attack.mitre.org/,Cyber Threat Intelligence > TTPs,200,,,,si
-1102,Fake Name Generator,revisar,,navegacion-opsec,Genera identidades falsas,https://www.fakenamegenerator.com/,OpSec > Persona Creation,200,,,,
-1103,Fake Identity Generator,revisar,,navegacion-opsec,Genera identidades falsas,https://backgroundchecks.org/justdeleteme/fake-identity-generator/,OpSec > Persona Creation,200,,,,
-1104,This Person Does Not Exist,revisar,,navegacion-opsec,Genera caras falsas para perfiles,https://thispersondoesnotexist.com/,OpSec > Persona Creation,200,,,,
+1102,Fake Name Generator,descartada,,navegacion-opsec,Dudosa revisada (2026-12-12): genera identidades falsas. Genera identidades completas con números de documento: se presta a fraude.,https://www.fakenamegenerator.com/,OpSec > Persona Creation,200,,,,
+1103,Fake Identity Generator,descartada,,navegacion-opsec,Dudosa revisada (2026-12-12): genera identidades falsas. Igual que Fake Name Generator.,https://backgroundchecks.org/justdeleteme/fake-identity-generator/,OpSec > Persona Creation,200,,,,
+1104,This Person Does Not Exist,revisar,,navegacion-opsec,"Genera caras falsas para perfiles. Se usa para cuentas ficticias de investigación, pero también para suplantar.",https://thispersondoesnotexist.com/,OpSec > Persona Creation,200,,,,
 1105,Random User Generator,no-herramienta,,navegacion-opsec,"Herramienta genérica (traductor, buscador académico, ofimática…), no específica de OSINT",https://randomuser.me/,OpSec > Persona Creation,200,,,,
 1106,Faker.js,muerta,,navegacion-opsec,"No responde, cerró o está obsoleta (HTTP 404)",https://cdn.rawgit.com/Marak/faker.js/master/examples/browser/index.html,OpSec > Persona Creation,404,,,,
 1107,Tor Download,duplicada,,navegacion-opsec,Mismo enlace que el id 856,https://www.torproject.org/download/,OpSec > Anonymous Browsing > TOR,200,,,,si

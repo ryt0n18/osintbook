@@ -14,15 +14,15 @@ De las 1171 entradas de la lista (1111 enlaces distintos):
 
 | Estado | Cuántos | Qué significa |
 |---|---|---|
-| candidata | 412 | Puede tener ficha. Prioridad: 37 alta, 76 media, 299 baja |
-| revisar | 67 | Dudosa por §2: decidir una a una antes de hacer su ficha |
-| descartada | 50 | Prohibida por §2; añadida a [`descartes.md`](descartes.md) |
+| candidata | 422 | Puede tener ficha. Prioridad: 37 alta, 81 media, 304 baja |
+| revisar | 10 | Duda real por §2: no se publica hasta que se decida |
+| descartada | 97 | Prohibida por §2; añadida a [`descartes.md`](descartes.md) |
 | no-herramienta | 345 | Dork, plataforma, lista, curso, genérica o fuera del enfoque |
 | muerta | 191 | No responde, cerró o está obsoleta (alguna puede ser una caída pasajera) |
 | duplicada | 86 | Mismo enlace o misma herramienta que otra fila |
 | publicada | 20 | Ya tiene ficha en OsintBook |
 
-Candidatas por categoría sugerida: `dominios-dns` 57, `inteligencia-amenazas` 50, `redes-sociales` 35, `imagenes-video` 32, `mapas-satelite` 27, `ip-infraestructura` 25, `buscadores` 24, `empresas-finanzas` 22, `archivo-web` 18, `transporte` 16, `criptomonedas` 16, `navegacion-opsec` 15, `noticias-desinformacion` 14, `gobierno-registros` 12, `codigo-fuente` 11, `correos` 10, `personas-usuarios` 7, `geolocalizacion` 5, `telefonos` 5, `frameworks-automatizacion` 4, `utilidades` 3, `wifi-radio` 2, `dark-web` 1, `analisis-visualizacion` 1.
+Candidatas por categoría sugerida: `dominios-dns` 57, `inteligencia-amenazas` 50, `redes-sociales` 35, `imagenes-video` 32, `mapas-satelite` 27, `ip-infraestructura` 25, `buscadores` 24, `empresas-finanzas` 22, `archivo-web` 18, `transporte` 17, `criptomonedas` 16, `navegacion-opsec` 15, `correos` 14, `noticias-desinformacion` 14, `gobierno-registros` 14, `codigo-fuente` 11, `personas-usuarios` 9, `geolocalizacion` 5, `telefonos` 5, `frameworks-automatizacion` 4, `utilidades` 3, `wifi-radio` 2, `dark-web` 2, `analisis-visualizacion` 1.
 
 ## Cómo se ha hecho
 
@@ -64,15 +64,16 @@ La categoría es solo una **sugerencia** para empezar; la definitiva se decide a
 | `utilidades` | CyberChef |
 | `wifi-radio` | WiGLE: Wireless Network Mapping |
 
-## Candidatas de prioridad media (76)
+## Candidatas de prioridad media (81)
 
 | Categoría | Herramientas |
 |---|---|
 | `archivo-web` | Change Detection, VisualPing |
 | `buscadores` | Bing, Google Scholar, Yandex |
 | `codigo-fuente` | GitLeaks, JADX, MobSF, PublicWWW |
-| `correos` | Email Reputation, Reacher Github |
+| `correos` | Email Reputation, Epieos Email Tool, GHunt, Holehe, Hudson Rock, Reacher Github |
 | `criptomonedas` | Arkham Intelligence, Blockchair |
+| `dark-web` | Ahmia |
 | `dominios-dns` | Criminal IP Search, DNS Recon, dnstwister, Domain Dossier, Netlas.io, Robtex, SEMrush, SimilarWeb, Sublist3r, WhatWeb, ZoomEye.ai |
 | `empresas-finanzas` | Crunchbase, ICIJ Offshore Leaks Database, OFAC Sanctions List Search, SEC.gov - EDGAR |
 | `frameworks-automatizacion` | Photon |
@@ -89,61 +90,31 @@ La categoría es solo una **sugerencia** para empezar; la definitiva se decide a
 | `telefonos` | PhoneInfoga |
 | `transporte` | Global Fishing Watch, Vessel Finder |
 
-Las 299 de prioridad baja están en la tabla completa (filtra `estado = candidata` y `prioridad = baja`).
+Las 304 de prioridad baja están en la tabla completa (filtra `estado = candidata` y `prioridad = baja`).
 
-## Dudosas: decidir antes de hacer ficha (67)
+## Dudosas (10 siguen en duda)
 
-No se crean hasta que Álvaro y Jose decidan. Si entran, la ficha debe centrarse en el uso defensivo (por ejemplo,
-comprobar la propia exposición).
+La criba dejó 67 herramientas dudosas por §2. El 2026-12-12 Álvaro pidió revisarlas con las normas en la mano:
 
-| Herramientas | Por qué es dudosa |
+- **10 entran** como candidatas, con fichas centradas en el uso defensivo (comprobar lo que hay sobre uno mismo):
+  GHunt, Holehe, Epieos, FootprintIQ, FamilySearch, Find A Grave, BillionGraves, Finnik, Hudson Rock y Ahmia.
+- **47 no entran** y pasan a [`descartes.md`](descartes.md): buscadores de personas, identificación de titulares
+  de teléfonos, ver perfiles a escondidas, datos filtrados, contraseñas por defecto, identidades falsas…
+- **10 siguen en duda** y no se publican mientras tanto (`CLAUDE.md` §2: «si dudas, no la publiques»). Las
+  decisiones están en las tareas «Decidir si entran: …» del tablero.
+
+| Herramienta | Por qué sigue en duda |
 |---|---|
-| FootprintIQ | Busca usuarios, correos y teléfonos de terceros |
-| Names Directory | Base de datos de nombres de personas |
-| Email to Address, Data24-7 | Enriquecimiento comercial de datos personales |
-| GHunt | Investiga cuentas de Google de terceros |
-| Skymem | Busca correos personales por nombre |
-| Epieos Email Tool | Búsqueda inversa de correos de terceros |
-| Holehe | Comprueba en qué webs está registrado el correo de un tercero |
-| Hudson Rock | Busca equipos infectados por infostealers |
-| Public Buckets, Napalm FTP | Muestra archivos expuestos de terceros |
-| Info Sniper | Búsqueda inversa de correos y teléfonos de terceros |
-| CloudFlare Watch, CloudFail | Desvela el servidor real tras Cloudflare |
-| Current Location | Fotos geolocalizadas de terceros |
-| Lenso.ai | Incluye búsqueda por cara |
-| WikiLeaks Search | Documentos filtrados |
-| Inflact Instagram Viewer (Anonymous) | Ver historias de Instagram sin que el dueño lo sepa |
-| Osintgram | Extrae datos de cuentas de Instagram de terceros |
-| Tinfoleak Web, Tinfoleak.py | Perfila cuentas de X, incluida su ubicación |
-| ScrapedIn, InSpy | Extrae datos de empleados de LinkedIn |
-| TTAnon | Ver perfiles de TikTok sin que el dueño lo sepa |
-| Email2WhatsApp | Relaciona correos de terceros con WhatsApp |
-| WhatsApp-OSINT | Consulta datos de cuentas de WhatsApp de terceros |
-| Webmii, Yasni, IDCrawl | Buscador de personas por nombre |
-| findmypast.com, FamilySearch.org, Ancestry.com, Find A Grave, GraveInfo | Genealogía con datos de personas |
-| Numberway | Búsqueda inversa de teléfonos de terceros |
-| True Caller, OpenCNAM API, Numspy, Hiya (R$) | Identifica a quién pertenece un teléfono |
-| HLR Lookup Portal | Revela si un teléfono de un tercero está activo |
-| Regrid (US Only) | Muestra propietarios de parcelas |
-| Black Book Online - Criminal Search | Registros públicos de personas, incluidos penales |
-| The Inmate Locator | Busca presos por nombre |
-| National Sex Offender Search | Registro de delincuentes sexuales por nombre |
-| judyrecords | Causas judiciales con nombres de particulares |
-| Epstein Exposed | Documentos con nombres de particulares y víctimas |
-| NC Salary DB, CA Salary DB | Sueldos de empleados públicos con nombre |
-| BIN Base | Base de datos de BIN de tarjetas |
-| MyAccident - traffic accident map | Informes de accidentes de tráfico |
-| Finnik (NL) | Consulta de matrículas |
-| GeoSpy | Geolocaliza fotos de personas con IA |
-| Cryptome | Archivo de documentos filtrados |
-| Lynxio OSINT | Busca teléfonos y correos de terceros |
-| TorBot, Onioff | Rastreador de servicios .onion |
-| Ahmia | Buscador de servicios .onion |
-| IntelligenceX | Busca en filtraciones y pastes |
-| Analyst Research Tools | Incluye búsqueda de personas |
-| Default Passwords DB, Default passwords list, Default Password Lookup Utility, Default Router Passwords, Open Sez Me Default Passwords | Contraseñas por defecto para entrar en equipos |
-| Fake Name Generator, Fake Identity Generator | Genera identidades falsas |
-| This Person Does Not Exist | Genera caras falsas para perfiles |
+| WikiLeaks Search | Documentos filtrados. Fuente periodística de interés público, pero publica documentos filtrados con datos personales. |
+| findmypast.com | Genealogía con datos de personas. Genealogía de pago del Reino Unido; mismo caso que Ancestry. |
+| Ancestry.com | Genealogía con datos de personas. Genealogía de pago; mezcla registros históricos con datos de personas vivas. |
+| Regrid (US Only) | Muestra propietarios de parcelas. Mapa de parcelas muy útil, pero muestra propietarios. |
+| judyrecords | Causas judiciales con nombres de particulares. Causas judiciales públicas de EE. UU.; CourtListener (ya candidata) cubre lo mismo con menos datos personales. |
+| GeoSpy | Geolocaliza fotos de personas con IA. Geolocaliza fotos con IA; útil para verificar, pero también para localizar a personas. Su acceso se ha restringido. |
+| Cryptome | Archivo de documentos filtrados. Mismo caso que WikiLeaks. |
+| TorBot | Rastreador de servicios .onion. Rastreador de servicios .onion; la ficha debería quedarse en lo informativo. |
+| Onioff | Rastreador de servicios .onion. Igual que TorBot; sin cambios desde 2022. |
+| This Person Does Not Exist | Genera caras falsas para perfiles. Se usa para cuentas ficticias de investigación, pero también para suplantar. |
 
 ## Por qué no son herramientas (345)
 
