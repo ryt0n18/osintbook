@@ -1,0 +1,26 @@
+nombre: VesselFinder
+web: https://www.vesselfinder.com/
+categorias: [transporte]
+plataformas: [web, android, ios]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+descargas:
+  - plataforma: android
+    url: https://www.vesselfinder.com/mobileapps
+  - plataforma: ios
+    url: https://www.vesselfinder.com/mobileapps
+tutoriales:
+  - titulo: "VesselFinder"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/vesselfinder
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+relacionadas: [global-fishing-watch, adsb-exchange]
+alternativas: [global-fishing-watch]
