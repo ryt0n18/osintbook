@@ -43,8 +43,4 @@ Esta ficha no incluye salida real: no se ha ejecutado la búsqueda sobre un cana
 - **La búsqueda no devuelve nada** → prueba con un radio mayor o un periodo más amplio. Es normal que muchos canales no tengan vídeos con ubicación.
 - **El canal no se reconoce** → pega la URL completa o el identificador del canal, no solo su nombre.
 - **El mapa no muestra vídeos que sabes que existen** → solo aparecen los que tienen geoetiqueta.
-- **Un vídeo aparece en un lugar que no cuadra** → la geoetiqueta la puso quien lo subió. Contrasta la ubicación con el contenido del vídeo, con mapas y con otras fuentes.
-
-## Alternativas
-
-Si tienes una **imagen fija** y no un vídeo, [Picarta](https://picarta.ai) intenta estimar el lugar a partir de lo que se ve. Para comprobar la posición del sol en una escena, [SunCalc](https://www.suncalc.org) hace ese cálculo sin depender de metadatos. Elige YouTube Geofind cuando el punto de partida es un canal o un tema en YouTube.
+- **Un vídeo aparece en un lugar que no cuadra** → la geoetiqueta la puso quien lo subió. Contrasta la ubicación con el contenido del vídeo, con mapas y con otras fuentes. Para comprobar la posición del sol en una escena, [SunCalc](https://www.suncalc.org) hace ese cálculo sin depender de metadatos. Elige YouTube Geofind cuando el punto de partida es un canal o un tema en YouTube.

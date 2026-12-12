@@ -43,4 +43,4 @@ Esta ficha no incluye salida: no se ha enviado ninguna dirección al servicio. E
 
 ## Alternativas
 
-Para comprobar la posición del sol en una escena con sombras, [SunCalc](https://www.suncalc.org) hace ese cálculo a partir de coordenadas y fecha. Si lo que tienes es una foto sin dirección, [Picarta](https://picarta.ai) intenta estimar el lugar a partir de la imagen. GPS Visualizer no busca el lugar por ti: transforma una dirección que ya tienes en coordenadas.
+Para comprobar la posición del sol en una escena con sombras, [SunCalc](https://www.suncalc.org) hace ese cálculo a partir de coordenadas y fecha. GPS Visualizer no busca el lugar por ti: transforma una dirección que ya tienes en coordenadas.

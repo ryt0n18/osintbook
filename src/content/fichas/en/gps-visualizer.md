@@ -43,4 +43,4 @@ This page has no output: no address has been sent to the service. The result dep
 
 ## Alternatives
 
-To check the sun's position in a scene with shadows, [SunCalc](https://www.suncalc.org) calculates it from coordinates and a date. If you have a photo without an address, [Picarta](https://picarta.ai) tries to estimate the place from the image. GPS Visualizer does not find the place for you: it converts an address you already have into coordinates.
+To check the sun's position in a scene with shadows, [SunCalc](https://www.suncalc.org) calculates it from coordinates and a date. GPS Visualizer does not find the place for you: it converts an address you already have into coordinates.

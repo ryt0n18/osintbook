@@ -43,8 +43,4 @@ This page has no real output: the search has not been run on any particular chan
 - **The search returns nothing** → try a larger radius or a wider time period. It is normal for many channels to have no geotagged videos.
 - **The channel is not recognised** → paste the full channel URL or its ID, not just its name.
 - **The map does not show videos you know exist** → only videos with a geotag appear.
-- **A video appears somewhere that does not add up** → the uploader set the geotag. Check the location against what the video shows, against maps and against other sources.
-
-## Alternatives
-
-If you have a **still image** rather than a video, [Picarta](https://picarta.ai) tries to estimate the place from what it shows. To check the sun's position in a scene, [SunCalc](https://www.suncalc.org) does that calculation without relying on metadata. Choose YouTube Geofind when your starting point is a channel or a topic on YouTube.
+- **A video appears somewhere that does not add up** → the uploader set the geotag. Check the location against what the video shows, against maps and against other sources. To check the sun's position in a scene, [SunCalc](https://www.suncalc.org) does that calculation without relying on metadata. Choose YouTube Geofind when your starting point is a channel or a topic on YouTube.
