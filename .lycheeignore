@@ -18,6 +18,9 @@
 # shodan.io: su protección contra robots responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://www\.shodan\.io/?$
 
+# nerdydata.com: responde 403 a cualquier cliente automático. Funciona en el navegador (2026-12-12).
+^https://www\.nerdydata\.com/?$
+^https://www\.nerdydata\.com/reports/new$
 # epieos.com: responde 403 a cualquier cliente automático (Cloudflare). Existe; no se pudo abrir con robots (2026-12-12).
 ^https://epieos\.com/?$
 
@@ -45,3 +48,5 @@
 ^https://www\.phishtank\.com/?$
 # www.opswat.com/docs: la documentación oficial de MetaDefender responde 403 a los robots; figura en los buscadores (2026-12-12).
 ^https://www\.opswat\.com/docs/.*$
+# scholar.google.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://scholar\.google\.com/.*$
