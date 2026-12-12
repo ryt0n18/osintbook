@@ -1,0 +1,28 @@
+nombre: DomainTools Whois
+web: https://whois.domaintools.com/
+categorias: [dominios-dns]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Whois History"
+    url: https://docs.domaintools.com/classics/whois-history/
+    idioma: en
+    tipo: texto
+    autor: DomainTools
+  - titulo: "Whois"
+    url: https://docs.domaintools.com/classics/whois/
+    idioma: en
+    tipo: texto
+    autor: DomainTools
+relacionadas: [crt-sh, builtwith]
+alternativas: []
