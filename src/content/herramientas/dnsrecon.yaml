@@ -1,0 +1,38 @@
+nombre: DNSRecon
+repo: https://github.com/darkoperator/dnsrecon
+categorias: [dominios-dns, ip-infraestructura]
+plataformas: [linux, macos, windows, cli]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-2.0
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "1.7.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["git clone https://github.com/darkoperator/dnsrecon.git", "cd dnsrecon", "uv sync", "uv run dnsrecon -d example.com -t std"]
+    fuente: https://github.com/darkoperator/dnsrecon#installation
+  - plataforma: macos
+    comandos: ["git clone https://github.com/darkoperator/dnsrecon.git", "cd dnsrecon", "uv sync", "uv run dnsrecon -d example.com -t std"]
+    fuente: https://github.com/darkoperator/dnsrecon#installation
+  - plataforma: windows
+    comandos: ["git clone https://github.com/darkoperator/dnsrecon.git", "cd dnsrecon", "uv sync", "uv run dnsrecon -d example.com -t std"]
+    fuente: https://github.com/darkoperator/dnsrecon#installation
+descargas: []
+tutoriales:
+  - titulo: "DNSRecon en Kali Linux: documentación de la herramienta"
+    url: https://www.kali.org/tools/dnsrecon/
+    idioma: en
+    tipo: texto
+    autor: Kali Linux
+  - titulo: "dnsrecon: página de manual (Debian)"
+    url: https://manpages.debian.org/buster/dnsrecon/dnsrecon.1.en.html
+    idioma: en
+    tipo: texto
+    autor: Debian
+relacionadas: [dnsdumpster, crt-sh, dnstwist]
+alternativas: [dnsdumpster]
