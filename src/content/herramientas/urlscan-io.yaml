@@ -1,0 +1,47 @@
+nombre: urlscan.io
+web: https://urlscan.io
+repo: https://github.com/urlscan/urlscan-cli
+categorias: [dominios-dns, inteligencia-amenazas]
+plataformas: [web, cli, linux, macos, windows]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "2026.11.11"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: macos
+    comandos: ["brew install --cask urlscan/tap/urlscan-cli"]
+    fuente: https://github.com/urlscan/urlscan-cli#macoslinux
+  - plataforma: linux
+    comandos: ["brew install --cask urlscan/tap/urlscan-cli"]
+    fuente: https://github.com/urlscan/urlscan-cli#macoslinux
+descargas:
+  - plataforma: linux
+    url: https://github.com/urlscan/urlscan-cli/releases
+  - plataforma: macos
+    url: https://github.com/urlscan/urlscan-cli/releases
+  - plataforma: windows
+    url: https://github.com/urlscan/urlscan-cli/releases
+tutoriales:
+  - titulo: "Search API reference and query syntax"
+    url: https://urlscan.io/docs/search/
+    idioma: en
+    tipo: texto
+    autor: urlscan.io
+  - titulo: "Frequently Asked Questions"
+    url: https://urlscan.io/docs/faq/
+    idioma: en
+    tipo: texto
+    autor: urlscan.io
+  - titulo: "Threat hunting with urlscan.io"
+    url: https://phish.report/blog/urlscanio-threat-hunting
+    idioma: en
+    tipo: texto
+    autor: Phish Report
+relacionadas: [virustotal, wayback-machine]
+alternativas: []

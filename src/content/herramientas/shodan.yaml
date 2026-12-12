@@ -1,0 +1,51 @@
+nombre: Shodan
+web: https://www.shodan.io
+repo: https://github.com/achillean/shodan-python
+categorias: [ip-infraestructura, buscadores]
+plataformas: [web, cli, linux, macos, windows, extension]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "1.31.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install -U --user shodan"]
+    fuente: https://help.shodan.io/command-line-interface/0-installation
+  - plataforma: macos
+    comandos: ["pip install -U --user shodan"]
+    fuente: https://help.shodan.io/command-line-interface/0-installation
+  - plataforma: windows
+    comandos: ["pip install -U --user shodan"]
+    fuente: https://help.shodan.io/command-line-interface/0-installation
+descargas:
+  - plataforma: extension
+    url: https://chromewebstore.google.com/detail/shodan/jjalcfnidlmpjhdfepjhjbhnhkbgleap
+tutoriales:
+  - titulo: "Search Query Fundamentals"
+    url: https://help.shodan.io/the-basics/search-query-fundamentals
+    idioma: en
+    tipo: texto
+    autor: Shodan
+  - titulo: "Understanding the Shodan Search Query Syntax"
+    url: https://blog.shodan.io/understanding-the-shodan-search-query-syntax/
+    idioma: en
+    tipo: texto
+    autor: Shodan
+  - titulo: "A Shodan Tutorial and Primer"
+    url: https://danielmiessler.com/p/shodan
+    idioma: en
+    tipo: texto
+    autor: Daniel Miessler
+  - titulo: "Shodan: qué es y para qué se puede usar este buscador de dispositivos conectados a Internet"
+    url: https://www.xataka.com/basics/shodan-que-se-puede-usar-este-buscador-dispositivos-conectados-a-internet
+    idioma: es
+    tipo: texto
+    autor: Xataka
+relacionadas: [crt-sh]
+alternativas: []

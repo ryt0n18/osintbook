@@ -1,0 +1,47 @@
+nombre: VirusTotal
+web: https://www.virustotal.com
+repo: https://github.com/VirusTotal/vt-cli
+categorias: [inteligencia-amenazas, dominios-dns, ip-infraestructura]
+plataformas: [web, cli, linux, macos, windows]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "1.3.1"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: macos
+    comandos: ["brew install virustotal-cli"]
+    fuente: https://github.com/VirusTotal/vt-cli#mac-os
+  - plataforma: windows
+    comandos: ["winget install VirusTotal.vt-cli"]
+    fuente: https://github.com/VirusTotal/vt-cli#windows
+descargas:
+  - plataforma: linux
+    url: https://github.com/VirusTotal/vt-cli/releases
+  - plataforma: macos
+    url: https://github.com/VirusTotal/vt-cli/releases
+  - plataforma: windows
+    url: https://github.com/VirusTotal/vt-cli/releases
+tutoriales:
+  - titulo: "How it works"
+    url: https://docs.virustotal.com/docs/how-it-works
+    idioma: en
+    tipo: texto
+    autor: VirusTotal
+  - titulo: "VirusTotal Graph overview"
+    url: https://docs.virustotal.com/docs/graph-overview
+    idioma: en
+    tipo: texto
+    autor: VirusTotal
+  - titulo: "Connecting the dots with Virus Total"
+    url: https://curatedintel.org/2021/03/connecting-dots-with-virus-total.html
+    idioma: en
+    tipo: texto
+    autor: Curated Intelligence
+relacionadas: [cortex, intelowl]
+alternativas: []
