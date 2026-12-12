@@ -40,3 +40,8 @@
 
 # etherscan.io: protección contra robots, responde 403 a la CI. Funciona en el navegador (2026-12-12).
 ^https://etherscan\.io/.*$
+
+# phishtank.com: responde 403 a los clientes automáticos (curl y lectores de páginas). La API de consulta sí responde (2026-12-12).
+^https://www\.phishtank\.com/?$
+# www.opswat.com/docs: la documentación oficial de MetaDefender responde 403 a los robots; figura en los buscadores (2026-12-12).
+^https://www\.opswat\.com/docs/.*$
