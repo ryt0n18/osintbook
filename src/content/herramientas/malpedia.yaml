@@ -1,0 +1,21 @@
+nombre: Malpedia
+web: https://malpedia.caad.fkie.fraunhofer.de/
+categorias: [inteligencia-amenazas]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Malpedia: guía de uso del sitio"
+    url: https://malpedia.caad.fkie.fraunhofer.de/usage/website
+    idioma: en
+    tipo: texto
+    autor: Fraunhofer FKIE
+relacionadas: [virustotal, jotti]
+alternativas: [virustotal]
