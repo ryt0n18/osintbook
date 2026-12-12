@@ -1,0 +1,29 @@
+nombre: OpenSanctions
+web: https://www.opensanctions.org
+repo: https://github.com/opensanctions/opensanctions
+categorias: [empresas-finanzas, gobierno-registros]
+plataformas: [web]
+precio: freemium
+codigo_abierto: true
+licencia: "MIT (código); datos CC BY-NC 4.0"
+requiere: [api]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Matching API quickstart tutorial"
+    url: https://www.opensanctions.org/docs/api/quickstart/
+    idioma: en
+    tipo: texto
+    autor: OpenSanctions
+  - titulo: "How journalists can use OpenSanctions to find leads and strengthen stories"
+    url: https://www.opensanctions.org/articles/2025-11-13-investigative-journalists-data
+    idioma: en
+    tipo: texto
+    autor: OpenSanctions
+relacionadas: [opencorporates, companies-house, ofac-sanctions-list-search]
+alternativas: [ofac-sanctions-list-search]

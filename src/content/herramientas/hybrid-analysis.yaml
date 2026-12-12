@@ -1,0 +1,26 @@
+nombre: Hybrid Analysis
+web: https://hybrid-analysis.com
+categorias: [inteligencia-amenazas]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "¿Cómo usar Hybrid Analysis?"
+    url: https://keepcoding.io/blog/como-usar-hybrid-analysis/
+    idioma: es
+    tipo: texto
+    autor: KeepCoding
+  - titulo: "Malware analysis automation using public and private sandboxes"
+    url: https://www.tines.com/blog/malware-analysis-automation-using-public-and-private-sandboxes/
+    idioma: en
+    tipo: texto
+    autor: Tines
+relacionadas: [any-run, virustotal]
+alternativas: [any-run]
