@@ -1,0 +1,31 @@
+nombre: MIT PGP Public Key Server
+web: https://pgp.mit.edu/
+categorias: [correos, personas-usuarios]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Email interface help"
+    url: https://pgp.mit.edu/emailhelp.html
+    idioma: en
+    tipo: texto
+    autor: MIT PGP Public Key Server
+  - titulo: "Key extraction help"
+    url: https://pgp.mit.edu/extracthelp.html
+    idioma: en
+    tipo: texto
+    autor: MIT PGP Public Key Server
+  - titulo: "Frequently asked questions"
+    url: https://pgp.mit.edu/faq.html
+    idioma: en
+    tipo: texto
+    autor: MIT PGP Public Key Server
+relacionadas: []
+alternativas: []

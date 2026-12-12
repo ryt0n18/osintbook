@@ -89,3 +89,11 @@
 ^https://blockscan\.com/?$
 ^https://whois\.domaintools\.com/?$
 ^https://www\.stationx\.net/how-to-use-maltego/?$
+
+# namechk.com, tgstat.com y disboard.org: responden 403 con desafío de Cloudflare a clientes automáticos (existen). Pendiente de comprobar en navegador (2026-12-12).
+^https://namechk\.com/?$
+^https://tgstat\.com/?$
+^https://disboard\.org/?$
+
+# familysearch.org: responde 403 a clientes automáticos; existe y redirige a www (2026-12-12).
+^https://(www\.)?familysearch\.org/.*$
