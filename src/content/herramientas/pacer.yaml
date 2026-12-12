@@ -1,0 +1,26 @@
+nombre: PACER
+web: https://pacer.uscourts.gov
+categorias: [gobierno-registros]
+plataformas: [web]
+precio: pago
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: intermedio
+riesgo: medio
+ambito: US
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "PACER User Manual (2024)"
+    url: https://pacer.uscourts.gov/sites/default/files/files/PACER-User-Manual_2024.pdf
+    idioma: en
+    tipo: texto
+    autor: Administrative Office of the U.S. Courts
+  - titulo: "PACER Frequently Asked Questions"
+    url: https://pacer.uscourts.gov/psc/efaq.html
+    idioma: en
+    tipo: texto
+    autor: Administrative Office of the U.S. Courts
+relacionadas: [courtlistener, caselaw-access-project]
+alternativas: [courtlistener]
