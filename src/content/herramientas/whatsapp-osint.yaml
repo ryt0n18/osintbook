@@ -1,0 +1,32 @@
+nombre: WhatsApp-OSINT
+repo: https://github.com/kinghacker0/WhatsApp-OSINT
+categorias: [telefonos, redes-sociales]
+plataformas: [cli, linux, macos, windows]
+precio: pago
+codigo_abierto: true
+licencia: MIT
+requiere: [cuenta, api]
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: sin-mantener
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["git clone https://github.com/kinghacker0/whatsapp-osint", "cd whatsapp-osint", "pip3 install -r requirements.txt", "cp .env.example .env"]
+    fuente: https://github.com/kinghacker0/WhatsApp-OSINT
+  - plataforma: macos
+    comandos: ["git clone https://github.com/kinghacker0/whatsapp-osint", "cd whatsapp-osint", "pip3 install -r requirements.txt", "cp .env.example .env"]
+    fuente: https://github.com/kinghacker0/WhatsApp-OSINT
+  - plataforma: windows
+    comandos: ["git clone https://github.com/kinghacker0/whatsapp-osint", "cd whatsapp-osint", "pip3 install -r requirements.txt", "copy .env.example .env"]
+    fuente: https://github.com/kinghacker0/WhatsApp-OSINT
+descargas: []
+tutoriales:
+  - titulo: "README del proyecto (configuración de la clave y uso)"
+    url: https://github.com/kinghacker0/WhatsApp-OSINT
+    idioma: en
+    tipo: texto
+    autor: kinghacker0
+relacionadas: []
+alternativas: []

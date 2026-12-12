@@ -1,0 +1,40 @@
+nombre: Tinfoleak
+web: https://tinfoleak.com
+repo: https://github.com/vaguileradiaz/tinfoleak
+categorias: [redes-sociales, personas-usuarios]
+plataformas: [web, linux]
+precio: gratis
+codigo_abierto: true
+licencia: CC-BY-SA-4.0
+requiere: [cuenta, api]
+nivel: avanzado
+riesgo: alto
+ambito: global
+estado: sin-mantener
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos:
+      - "sudo apt install python-pip python-dev build-essential python2.7-dev python-pyexiv2 python-openssl"
+      - "sudo pip install --upgrade pip"
+      - "sudo pip install --upgrade virtualenv"
+      - "sudo pip install --upgrade tweepy"
+      - "sudo pip install --upgrade pillow"
+      - "sudo pip install --upgrade exifread"
+      - "sudo pip install --upgrade jinja2"
+      - "sudo pip install --upgrade oauth2"
+    fuente: https://github.com/vaguileradiaz/tinfoleak#installation
+descargas: []
+tutoriales:
+  - titulo: "Tinfoleak: herramienta OSINT/SOCMINT para Twitter (X)"
+    url: https://korben.info/es/tinfoleak-herramienta-osint-socmint-twitter-x.html
+    idioma: es
+    tipo: texto
+    autor: Korben
+  - titulo: "README del proyecto (configuración de las claves OAuth)"
+    url: https://github.com/vaguileradiaz/tinfoleak
+    idioma: en
+    tipo: texto
+    autor: Vicente Aguilera Díaz
+relacionadas: [sherlock]
+alternativas: []

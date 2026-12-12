@@ -1,0 +1,23 @@
+nombre: HLR Lookup
+web: https://www.hlr-lookups.com
+categorias: [telefonos]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "What is an HLR lookup"
+    url: https://www.hlr-lookups.com/en/what-is-an-hlr-lookup
+    idioma: en
+    tipo: texto
+    autor: HLR Lookup (proveedor)
+relacionadas: []
+alternativas: []
