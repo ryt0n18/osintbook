@@ -29,11 +29,6 @@ instalacion:
     fuente: https://github.com/smicallef/spiderfoot#installing--running
 descargas: []
 tutoriales:
-  - titulo: "SpiderFoot asciinema videos"
-    url: https://asciinema.org/~spiderfoot
-    idioma: en
-    tipo: video
-    autor: SpiderFoot
   - titulo: "How to Use SpiderFoot for OSINT Gathering"
     url: https://null-byte.wonderhowto.com/how-to/use-spiderfoot-for-osint-gathering-0180063/
     idioma: en
