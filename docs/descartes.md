@@ -24,17 +24,8 @@ Para añadir o quitar una entrada hace falta un PR revisado por la otra persona.
 | Read Notify | Rastreo oculto de cuándo y dónde abre alguien un correo |
 | AWSBucketDump, CUPP | Sirven para entrar sin permiso: descargar buckets ajenos, diccionarios de contraseñas con datos personales |
 | FindByPlate | Búsqueda de propietarios por matrícula |
-| Webmii, Yasni, IDCrawl, Names Directory, Skymem, Info Sniper, Lynxio, Analyst Research Tools | Buscan personas, sus correos o sus teléfonos por nombre (dudosas revisadas, 2026-12-12) |
-| Truecaller, Hiya, OpenCNAM, Numspy, Numberway, Data24-7, HLR Lookup, Email to Address (Melissa) | Identifican al titular de un teléfono o venden datos personales |
-| Email2WhatsApp, WhatsApp-OSINT | Relacionan correos o números de terceros con cuentas de WhatsApp |
-| Inflact (visor anónimo de Instagram), TTAnon, Osintgram, Tinfoleak, ScrapedIn, InSpy | Ver perfiles ajenos a escondidas o extraer datos de cuentas y empleados de terceros |
-| Black Book Online, The Inmate Locator, National Sex Offender Search, Epstein Exposed, NC Salary DB, CA Salary DB, MyAccident | Registros con nombres de particulares (penales, sueldos, accidentes): riesgo de acoso |
-| IntelligenceX, Public Buckets (GrayhatWarfare), Napalm FTP, BIN Base | Datos filtrados o archivos expuestos de terceros; BIN de tarjetas |
-| Lenso.ai, Current Location | Búsqueda por cara o fotos geolocalizadas de personas |
-| CloudFail, CloudFlare Watch | Desvelan el servidor real de webs ajenas protegidas |
-| Default Passwords DB (CIRT), default-password.info, Default Password Lookup Utility, RouterPasswords, Open Sez Me | Contraseñas de fábrica para entrar en equipos ajenos |
-| Fake Name Generator, Fake Identity Generator | Generan identidades completas con números de documento: se prestan al fraude |
 
 **A revisar una a una** antes de hacer su ficha (54 marcadas `revisar` en
 `docs/investigacion/herramientas.csv`), entre ellas: Epieos, GHunt, h8mail, ENScan_GO, InformNapalm, ffff.
-También las 10 que siguen en duda tras la criba de OSINT Framework, en `docs/osint-framework.md`.
+Las 57 herramientas que la criba de OSINT Framework dejó en duda o descartó por el §2 antiguo ya no están aquí:
+las normas v1.2 (2026-12-12) las admiten con condiciones y pasan a candidatas.

@@ -14,15 +14,14 @@ De las 1171 entradas de la lista (1111 enlaces distintos):
 
 | Estado | Cuántos | Qué significa |
 |---|---|---|
-| candidata | 422 | Puede tener ficha. Prioridad: 37 alta, 81 media, 304 baja |
-| revisar | 10 | Duda real por §2: no se publica hasta que se decida |
-| descartada | 97 | Prohibida por §2; añadida a [`descartes.md`](descartes.md) |
+| candidata | 479 | Puede tener ficha. Prioridad: 37 alta, 81 media, 361 baja (incluye las 57 que admiten las normas v1.2) |
+| descartada | 50 | Prohibida por §2; añadida a [`descartes.md`](descartes.md) |
 | no-herramienta | 345 | Dork, plataforma, lista, curso, genérica o fuera del enfoque |
 | muerta | 191 | No responde, cerró o está obsoleta (alguna puede ser una caída pasajera) |
 | duplicada | 86 | Mismo enlace o misma herramienta que otra fila |
 | publicada | 20 | Ya tiene ficha en OsintBook |
 
-Candidatas por categoría sugerida: `dominios-dns` 57, `inteligencia-amenazas` 50, `redes-sociales` 35, `imagenes-video` 32, `mapas-satelite` 27, `ip-infraestructura` 25, `buscadores` 24, `empresas-finanzas` 22, `archivo-web` 18, `transporte` 17, `criptomonedas` 16, `navegacion-opsec` 15, `correos` 14, `noticias-desinformacion` 14, `gobierno-registros` 14, `codigo-fuente` 11, `personas-usuarios` 9, `geolocalizacion` 5, `telefonos` 5, `frameworks-automatizacion` 4, `utilidades` 3, `wifi-radio` 2, `dark-web` 2, `analisis-visualizacion` 1.
+Candidatas por categoría sugerida (antes de las normas v1.2): `dominios-dns` 57, `inteligencia-amenazas` 50, `redes-sociales` 35, `imagenes-video` 32, `mapas-satelite` 27, `ip-infraestructura` 25, `buscadores` 24, `empresas-finanzas` 22, `archivo-web` 18, `transporte` 17, `criptomonedas` 16, `navegacion-opsec` 15, `correos` 14, `noticias-desinformacion` 14, `gobierno-registros` 14, `codigo-fuente` 11, `personas-usuarios` 9, `geolocalizacion` 5, `telefonos` 5, `frameworks-automatizacion` 4, `utilidades` 3, `wifi-radio` 2, `dark-web` 2, `analisis-visualizacion` 1.
 
 ## Cómo se ha hecho
 
@@ -92,29 +91,13 @@ La categoría es solo una **sugerencia** para empezar; la definitiva se decide a
 
 Las 304 de prioridad baja están en la tabla completa (filtra `estado = candidata` y `prioridad = baja`).
 
-## Dudosas (10 siguen en duda)
+## Dudosas (resueltas el 2026-12-12)
 
-La criba dejó 67 herramientas dudosas por §2. El 2026-12-12 Álvaro pidió revisarlas con las normas en la mano:
-
-- **10 entran** como candidatas, con fichas centradas en el uso defensivo (comprobar lo que hay sobre uno mismo):
-  GHunt, Holehe, Epieos, FootprintIQ, FamilySearch, Find A Grave, BillionGraves, Finnik, Hudson Rock y Ahmia.
-- **47 no entran** y pasan a [`descartes.md`](descartes.md): buscadores de personas, identificación de titulares
-  de teléfonos, ver perfiles a escondidas, datos filtrados, contraseñas por defecto, identidades falsas…
-- **10 siguen en duda** y no se publican mientras tanto (`CLAUDE.md` §2: «si dudas, no la publiques»). Las
-  decisiones están en las tareas «Decidir si entran: …» del tablero.
-
-| Herramienta | Por qué sigue en duda |
-|---|---|
-| WikiLeaks Search | Documentos filtrados. Fuente periodística de interés público, pero publica documentos filtrados con datos personales. |
-| findmypast.com | Genealogía con datos de personas. Genealogía de pago del Reino Unido; mismo caso que Ancestry. |
-| Ancestry.com | Genealogía con datos de personas. Genealogía de pago; mezcla registros históricos con datos de personas vivas. |
-| Regrid (US Only) | Muestra propietarios de parcelas. Mapa de parcelas muy útil, pero muestra propietarios. |
-| judyrecords | Causas judiciales con nombres de particulares. Causas judiciales públicas de EE. UU.; CourtListener (ya candidata) cubre lo mismo con menos datos personales. |
-| GeoSpy | Geolocaliza fotos de personas con IA. Geolocaliza fotos con IA; útil para verificar, pero también para localizar a personas. Su acceso se ha restringido. |
-| Cryptome | Archivo de documentos filtrados. Mismo caso que WikiLeaks. |
-| TorBot | Rastreador de servicios .onion. Rastreador de servicios .onion; la ficha debería quedarse en lo informativo. |
-| Onioff | Rastreador de servicios .onion. Igual que TorBot; sin cambios desde 2022. |
-| This Person Does Not Exist | Genera caras falsas para perfiles. Se usa para cuentas ficticias de investigación, pero también para suplantar. |
+La criba dejó 67 herramientas dudosas por el §2 de entonces. Álvaro y Jose decidieron el 2026-12-12 que entren
+todas: las normas v1.2 admiten herramientas de uso delicado con condiciones (ejemplos con datos ficticios, enfoque
+en uno mismo o en un caso legítimo, nunca datos reales de terceros). Todas pasan a candidatas; las que no se
+admiten siguen siendo stalkerware, spyware, volcados de filtraciones descargables, enlaces `.onion` a mercados y
+herramientas de ataque.
 
 ## Por qué no son herramientas (345)
 
