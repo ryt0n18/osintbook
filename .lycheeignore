@@ -26,5 +26,14 @@
 
 # blockchair.com: responde 401 a clientes automáticos; su API sí responde (2026-12-12).
 ^https://blockchair\.com/?$
+# censys.com y platform.censys.io: responden 403 a cualquier cliente automático. Funcionan en el navegador (2026-12-12).
+^https://censys\.com/?$
+^https://platform\.censys\.io/?$
+
+# flightradar24.com: responde 403 a cualquier cliente automático. Funciona en el navegador (2026-12-12).
+^https://www\.flightradar24\.com/?$
 # whatsmyname.app: su protección contra robots responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://whatsmyname\.app/?$
+
+# base-search.net: protección contra robots (Anubis), responde 403 a la CI. Funciona en el navegador (2026-12-12).
+^https://www\.base-search\.net/.*$

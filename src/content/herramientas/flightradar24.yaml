@@ -1,0 +1,37 @@
+nombre: Flightradar24
+web: https://www.flightradar24.com
+categorias: [transporte, geolocalizacion]
+plataformas: [web, android, ios]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas:
+  - plataforma: android
+    url: https://play.google.com/store/apps/details?id=com.flightradar24free
+  - plataforma: ios
+    url: https://apps.apple.com/app/id382233851
+tutoriales:
+  - titulo: "A Beginner's Guide To Flight Tracking"
+    url: https://bellingcat.com/resources/how-tos/2019/10/15/a-beginners-guide-to-flight-tracking
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Flightradar24 (Bellingcat Online Investigation Toolkit)"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/flightradar24
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Radares virtuales basados en web"
+    url: https://www.incibe.es/index.php/incibe-cert/blog/radares-virtuales-basados-web
+    idioma: es
+    tipo: texto
+    autor: INCIBE
+relacionadas: [suncalc]
+alternativas: []
