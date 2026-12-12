@@ -1,0 +1,21 @@
+nombre: Maltiverse
+web: https://maltiverse.com/
+categorias: [inteligencia-amenazas]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Maltiverse Search Engine"
+    url: https://docs.lumu.io/portal/en/kb/articles/maltiverse-search-engine
+    idioma: en
+    tipo: texto
+    autor: Lumu
+relacionadas: [virustotal, shodan]
+alternativas: [virustotal]
