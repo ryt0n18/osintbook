@@ -102,3 +102,9 @@
 
 # familysearch.org: responde 403 a clientes automáticos; existe y redirige a www (2026-12-12).
 ^https://(www\.)?familysearch\.org/.*$
+
+# Responden 403/405/503 a la CI de GitHub; funcionan en el navegador (2026-12-13).
+^https://www\.courtlistener\.com/help/?$
+^https://bgp\.he\.net/?$
+^https://fotoforensics\.com/.*$
+^https://www\.fakenamegenerator\.com/?$
