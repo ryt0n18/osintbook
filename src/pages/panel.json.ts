@@ -5,7 +5,12 @@
 import { existsSync, readFileSync } from "node:fs";
 import { getCollection } from "astro:content";
 
-const OBJETIVO = 400;
+/**
+ * Objetivo aproximado (2026-12-14): todas las herramientas aptas que conocemos.
+ * 213 fichas + ~255 de la criba de OSINT Framework (284 pendientes, quitando las que se caerán al investigarlas)
+ * + ~1.850 de la reserva de colecciones (2.150 vivas, sin las ~180 que son listas, blogs o guías ni otras ~120 no aptas).
+ */
+const OBJETIVO = 2300;
 const RUTA_CSV = "docs/investigacion/osint-framework.csv";
 const RUTA_COLECCIONES = "docs/investigacion/colecciones.csv";
 
