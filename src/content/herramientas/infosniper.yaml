@@ -1,0 +1,28 @@
+nombre: InfoSniper
+web: https://www.infosniper.net/
+categorias: [ip-infraestructura]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "IP Address Lookup: The Complete Guide"
+    url: https://www.infosniper.net/blog/ip-address-lookup-guide
+    idioma: en
+    tipo: texto
+    autor: InfoSniper
+  - titulo: "What Is IP Lookup? How It Works & When to Use It"
+    url: https://ipinfo.io/glossary/ip-lookup
+    idioma: en
+    tipo: texto
+    autor: IPinfo
+relacionadas: [ip2location, maxmind-geoip]
+alternativas: [ip2location, maxmind-geoip]

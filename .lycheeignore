@@ -92,6 +92,11 @@
 
 # map.baidu.com: responde 403 a consultas automáticas (curl, 2026-12-12); la web oficial existe.
 ^https://map\.baidu\.com/?$
+# infosniper.net: responde 403 a clientes automáticos (curl). Con un user-agent de navegador responde 200 (2026-12-12).
+^https://www\.infosniper\.net/.*$
+
+# cirt.net: responde 403 a algunos clientes automáticos y 200 con un user-agent de navegador (2026-12-12).
+^https://cirt\.net/.*$
 # ancestry.com, help.ancestry.com, support.ancestry.co.uk: responden 403 a la CI de GitHub; existen (2026-12-12).
 ^https://((www|help|support)\.)?ancestry\.(com|co\.uk)/.*$
 

@@ -1,0 +1,40 @@
+nombre: Masscan
+repo: https://github.com/robertdavidgraham/masscan
+categorias: [ip-infraestructura]
+plataformas: [cli, linux, macos]
+precio: gratis
+codigo_abierto: true
+licencia: AGPL-3.0
+requiere: []
+nivel: avanzado
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "1.3.2"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["git clone https://github.com/robertdavidgraham/masscan", "cd masscan", "make", "make install"]
+    fuente: https://github.com/robertdavidgraham/masscan#building
+  - plataforma: macos
+    comandos: ["git clone https://github.com/robertdavidgraham/masscan", "cd masscan", "make"]
+    fuente: https://github.com/robertdavidgraham/masscan#building
+descargas: []
+tutoriales:
+  - titulo: "Masscan Examples: From Installation to Everyday Use"
+    url: https://danielmiessler.com/p/masscan
+    idioma: en
+    tipo: texto
+    autor: Daniel Miessler
+  - titulo: "How to use Masscan for high-speed port scanning"
+    url: https://www.techtarget.com/cybersecurity/tutorial/How-to-use-Masscan-for-high-speed-port-scanning
+    idioma: en
+    tipo: texto
+    autor: TechTarget
+  - titulo: "masscan (herramienta del proyecto Kali Linux)"
+    url: https://www.kali.org/tools/masscan/
+    idioma: en
+    tipo: texto
+    autor: Kali Linux
+relacionadas: [nmap, shodan]
+alternativas: [nmap]
