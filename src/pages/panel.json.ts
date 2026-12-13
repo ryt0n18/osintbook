@@ -7,6 +7,7 @@ import { getCollection } from "astro:content";
 
 const OBJETIVO = 400;
 const RUTA_CSV = "docs/investigacion/osint-framework.csv";
+const RUTA_COLECCIONES = "docs/investigacion/colecciones.csv";
 
 /** CSV sencillo con comillas dobles (el de la criba de OSINT Framework). */
 function leerCsv(texto: string): Record<string, string>[] {
@@ -86,6 +87,13 @@ export async function GET() {
   const candidatas = criba.filter((c) => c.estado === "candidata");
   const pendientes = candidatas.filter((c) => !nombresHechos.has(normaliza(c.nombre)) && !huellasHechas.has(huella(c.url)));
 
+  // Reserva: herramientas de otras colecciones (awesome-osint, cipher387, Bellingcat) que no están ni en la criba ni fichadas.
+  const reserva = existsSync(RUTA_COLECCIONES) ? leerCsv(readFileSync(RUTA_COLECCIONES, "utf8")) : [];
+  const reservaPendiente = reserva.filter(
+    (c) => c.estado === "pendiente" && !nombresHechos.has(normaliza(c.nombre)) && !huellasHechas.has(huella(c.url)),
+  );
+  const fuentesReserva = [...new Set(reserva.flatMap((c) => c.fuentes.split(" ")))].sort();
+
   const hoy = Date.now();
   const dias = (d: Date) => Math.floor((hoy - d.getTime()) / 86_400_000);
   const porFecha = [...herramientas].sort((a, b) => a.data.comprobada.getTime() - b.data.comprobada.getTime());
@@ -111,6 +119,14 @@ export async function GET() {
         pendientes: pendientes.filter((c) => c.prioridad === p).map((c) => c.nombre),
       })),
       enDuda: criba.filter((c) => c.estado === "revisar").map((c) => c.nombre),
+    },
+    reserva: {
+      disponible: reserva.length > 0,
+      total: reserva.length,
+      pendientes: reservaPendiente.length,
+      fuentes: fuentesReserva.map((f) => ({ fuente: f, total: reserva.filter((c) => c.fuentes.split(" ").includes(f)).length })),
+      // Las que salen en varias colecciones a la vez: las más conocidas, por donde conviene empezar.
+      enVarias: reservaPendiente.filter((c) => Number(c.n_fuentes) > 1).map((c) => c.nombre),
     },
     reparto: {
       categoria: contar(herramientas.flatMap((h) => h.data.categorias)),
