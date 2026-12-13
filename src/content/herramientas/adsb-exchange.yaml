@@ -1,0 +1,21 @@
+nombre: ADS-B Exchange
+web: https://www.adsbexchange.com/
+categorias: [transporte]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "ADS-B Exchange"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/ads-b-exchange
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+relacionadas: [flightradar24]
+alternativas: [flightradar24]
