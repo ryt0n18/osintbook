@@ -126,3 +126,6 @@
 
 # imgops.com: a veces da 522 (Cloudflare) a la CI de GitHub; funciona en el navegador (2026-12-13).
 ^https://imgops\.com/?$
+
+# tweeterid.com: a veces rechaza la conexión de la CI de GitHub; funciona en el navegador (2026-12-13).
+^https://tweeterid\.com/?$
