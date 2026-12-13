@@ -129,3 +129,7 @@
 
 # tweeterid.com: a veces rechaza la conexión de la CI de GitHub; funciona en el navegador (2026-12-13).
 ^https://tweeterid\.com/?$
+
+# Muy lentas: a menudo dan timeout en la CI de GitHub; funcionan en el navegador (2026-12-14).
+^https://pgp\.mit\.edu/?$
+^https://osintme\.com/.*$

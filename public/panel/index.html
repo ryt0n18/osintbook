@@ -341,9 +341,9 @@
             <h2>Resumen</h2>
             <div class="graficos">
               <div class="tarjeta">
-                <h3>Objetivo: ${d.objetivo} fichas</h3>
+                <h3>Objetivo: ~${d.objetivo.toLocaleString("es")} fichas</h3>
                 <div class="anillo" style="--p:${pObjetivo}" role="img" aria-label="${pObjetivo} % del objetivo"><strong>${pObjetivo}%</strong></div>
-                <p class="suave">${d.total} hechas · faltan ${Math.max(d.objetivo - d.total, 0)}</p>
+                <p class="suave">${d.total} hechas · faltan unas ${Math.max(d.objetivo - d.total, 0).toLocaleString("es")} · aproximado: todas las aptas de la criba y de la reserva</p>
               </div>
               <div class="tarjeta">
                 <h3>Criba de OSINT Framework</h3>
