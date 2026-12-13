@@ -123,3 +123,6 @@
 ^https://bgp\.he\.net/?$
 ^https://fotoforensics\.com/.*$
 ^https://www\.fakenamegenerator\.com/?$
+
+# imgops.com: a veces da 522 (Cloudflare) a la CI de GitHub; funciona en el navegador (2026-12-13).
+^https://imgops\.com/?$
