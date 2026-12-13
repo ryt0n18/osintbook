@@ -126,7 +126,12 @@ export async function GET() {
       pendientes: reservaPendiente.length,
       fuentes: fuentesReserva.map((f) => ({ fuente: f, total: reserva.filter((c) => c.fuentes.split(" ").includes(f)).length })),
       // Las que salen en varias colecciones a la vez: las más conocidas, por donde conviene empezar.
-      enVarias: reservaPendiente.filter((c) => Number(c.n_fuentes) > 1).map((c) => c.nombre),
+      enVarias: reservaPendiente
+        .filter((c) => Number(c.n_fuentes) > 1 && !["caida", "archivada"].includes(c.revision ?? ""))
+        .map((c) => c.nombre),
+      // Revisión automática: si la web responde, si el repo está archivado o lleva más de 2 años parado.
+      porRevision: contar(reservaPendiente.map((c) => c.revision || "sin revisar")),
+      avisoEtica: reservaPendiente.filter((c) => c.aviso === "revisar-etica").length,
     },
     reparto: {
       categoria: contar(herramientas.flatMap((h) => h.data.categorias)),
