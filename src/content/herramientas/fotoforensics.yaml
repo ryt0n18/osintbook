@@ -1,0 +1,36 @@
+nombre: FotoForensics
+web: https://fotoforensics.com/
+categorias: [noticias-desinformacion, documentos-metadatos]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Tutorial: Error Level Analysis"
+    url: https://fotoforensics.com/tutorial-ela.php
+    idioma: en
+    tipo: texto
+    autor: FotoForensics
+  - titulo: "Tutorial de metadatos"
+    url: https://fotoforensics.com/tutorial-metadata.php
+    idioma: en
+    tipo: texto
+    autor: FotoForensics
+  - titulo: "Image Digging"
+    url: https://exposingtheinvisible.org/en/guides/image-digging
+    idioma: en
+    tipo: texto
+    autor: Tactical Tech (Exposing the Invisible)
+  - titulo: "Image Digging (guía en español)"
+    url: https://exposingtheinvisible.org/es/guides/image-digging
+    idioma: es
+    tipo: texto
+    autor: Tactical Tech (Exposing the Invisible)
+relacionadas: [forensically, exiftool, imgops]
+alternativas: [forensically]

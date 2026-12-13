@@ -92,6 +92,14 @@
 
 # map.baidu.com: responde 403 a consultas automáticas (curl, 2026-12-12); la web oficial existe.
 ^https://map\.baidu\.com/?$
+# ancestry.com, help.ancestry.com, support.ancestry.co.uk: responden 403 a la CI de GitHub; existen (2026-12-12).
+^https://((www|help|support)\.)?ancestry\.(com|co\.uk)/.*$
+
+# findmypast.com: responde 403 a la CI de GitHub; existe (2026-12-12).
+^https://www\.findmypast\.com/.*$
+
+# idcrawl.com: responde con un desafío WAF (202) a la CI de GitHub; existe (2026-12-12).
+^https://www\.idcrawl\.com/.*$
 # namechk.com, tgstat.com y disboard.org: responden 403 con desafío de Cloudflare a clientes automáticos (existen). Pendiente de comprobar en navegador (2026-12-12).
 ^https://namechk\.com/?$
 ^https://tgstat\.com/?$
@@ -102,6 +110,8 @@
 
 # liveuamap.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://liveuamap\.com/?$
+# index.commoncrawl.org: a veces corta la conexión a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://index\.commoncrawl\.org/?$
 
 # Responden 403/405/503 a la CI de GitHub; funcionan en el navegador (2026-12-13).
 ^https://www\.courtlistener\.com/help/?$

@@ -1,0 +1,26 @@
+nombre: ScribbleMaps
+web: https://www.scribblemaps.com/
+categorias: [mapas-satelite, geolocalizacion]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Free map tools (artículo de ayuda oficial)"
+    url: https://www.scribblemaps.com/help/a/free-map-tools
+    idioma: en
+    tipo: texto
+    autor: ScribbleMaps
+  - titulo: "Save a map (artículo de ayuda oficial)"
+    url: https://www.scribblemaps.com/help/a/save-a-map
+    idioma: en
+    tipo: texto
+    autor: ScribbleMaps
+relacionadas: [google-maps, openstreetmap, google-earth]
+alternativas: [openstreetmap]
