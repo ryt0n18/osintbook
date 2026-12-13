@@ -403,7 +403,9 @@
                 ? `<h2>Reserva para las próximas semanas</h2>
             <p class="nota">Herramientas de otras colecciones (${d.reserva.fuentes.map((f) => esc(f.fuente) + " " + f.total).join(" · ")})
             que no están fichadas ni en la criba. Están sin revisar: al ficharlas se comprueba que existen y que son aptas.</p>
-            <div class="tarjeta">${barras([["Pendientes", d.reserva.pendientes], ["En varias colecciones", d.reserva.enVarias.length]])}</div>
+            <div class="tarjeta"><h3>${d.reserva.pendientes} pendientes, según la revisión automática</h3>${barras(d.reserva.porRevision ?? [])}
+              <p class="suave">viva: responde · bloquea-robots: no deja comprobarla, probablemente viva · sin-mantener: repo parado
+              más de 2 años · archivada y caida: no merecen ficha. ${d.reserva.avisoEtica ?? 0} llevan aviso de ética para mirarlas a mano.</p></div>
             <details open><summary>Por dónde empezar: salen en varias colecciones (${d.reserva.enVarias.length})</summary>
               <p class="nombres">${d.reserva.enVarias.map(esc).join(" · ") || "Ninguna."}</p></details>`
                 : ""

@@ -18,7 +18,7 @@ la marca `sin verificar`.
 | [`seo-palabras-clave.md`](seo-palabras-clave.md) | Búsquedas en EN/ES (+ resumen PT/FR/DE/IT/RU), competencia, long tail, SEO técnico |
 | [`verificaciones-tecnicas.md`](verificaciones-tecnicas.md) | AdSense, CMP, anuncios alternativos, legal España/UE, Cloudflare, GitHub, stack |
 | [`herramientas.csv`](herramientas.csv) | **Inventario fusionado y sin duplicados** |
-| [`colecciones.csv`](colecciones.csv) | Reserva para las próximas semanas: 2424 herramientas de [awesome-osint](https://github.com/jivoi/awesome-osint), [cipher387](https://github.com/cipher387/osint_stuff_tool_collection) y el [toolkit de Bellingcat](https://github.com/bellingcat/toolkit) que no están fichadas, ni en la criba ni en el inventario (cruce por dominio o repo y por nombre, 2026-12-13). Sin revisar: al ficharlas se comprueba que existen y que son aptas. Primero las que salen en varias colecciones (`n_fuentes`) |
+| [`colecciones.csv`](colecciones.csv) | Reserva para las próximas semanas: 2424 herramientas de [awesome-osint](https://github.com/jivoi/awesome-osint), [cipher387](https://github.com/cipher387/osint_stuff_tool_collection) y el [toolkit de Bellingcat](https://github.com/bellingcat/toolkit) que no están fichadas, ni en la criba ni en el inventario (cruce por dominio o repo y por nombre, 2026-12-13). Revisión automática del 2026-12-14 (columna `revision`): 1871 vivas, 168 que bloquean robots, 111 con el repo parado más de 2 años, 31 archivadas y 243 caídas; `aviso` marca 36 por nombre para mirar su ética a mano. Aún hay que comprobar que son aptas al ficharlas. Primero las vivas que salen en varias colecciones (`n_fuentes`) |
 
 ## `herramientas.csv` en cifras
 
