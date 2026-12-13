@@ -1,0 +1,21 @@
+nombre: ImgOps
+web: https://imgops.com/
+categorias: [noticias-desinformacion, imagenes-video]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Image Digging"
+    url: https://exposingtheinvisible.org/en/guides/image-digging
+    idioma: en
+    tipo: texto
+    autor: Tactical Tech (Exposing the Invisible)
+relacionadas: [tineye, saucenao, yandex-images, google-images, bing-images]
+alternativas: [tineye]

@@ -1,0 +1,26 @@
+nombre: Google Trends
+web: https://trends.google.com/trends/
+categorias: [noticias-desinformacion, analisis-visualizacion]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "FAQ about Google Trends data"
+    url: https://support.google.com/trends/answer/4365533
+    idioma: en
+    tipo: texto
+    autor: Google
+  - titulo: "Preguntas frecuentes sobre los datos de Google Trends"
+    url: https://support.google.com/trends/answer/4365533?hl=es
+    idioma: es
+    tipo: texto
+    autor: Google
+relacionadas: [google-news, google-alerts]
+alternativas: []

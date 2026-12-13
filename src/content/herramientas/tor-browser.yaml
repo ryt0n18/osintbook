@@ -1,0 +1,35 @@
+nombre: Tor Browser
+web: https://www.torproject.org
+categorias: [navegacion-opsec]
+plataformas: [windows, macos, linux, android]
+precio: gratis
+codigo_abierto: true
+licencia: varias licencias libres
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+descargas:
+  - plataforma: windows
+    url: https://www.torproject.org/download/
+  - plataforma: macos
+    url: https://www.torproject.org/download/
+  - plataforma: linux
+    url: https://www.torproject.org/download/
+  - plataforma: android
+    url: https://play.google.com/store/apps/details?id=org.torproject.torbrowser
+tutoriales:
+  - titulo: "Tor Browser Manual"
+    url: https://tb-manual.torproject.org/
+    idioma: en
+    tipo: texto
+    autor: The Tor Project
+  - titulo: "Centro de ayuda de Tor"
+    url: https://support.torproject.org/es/
+    idioma: es
+    tipo: texto
+    autor: The Tor Project
+relacionadas: [tails, browserleaks, ipleak]
+alternativas: [tails]

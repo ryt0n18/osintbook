@@ -1,0 +1,19 @@
+nombre: InSpy
+repo: https://github.com/jobroche/InSpy
+categorias: [redes-sociales, personas-usuarios]
+plataformas: [cli]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: [api]
+nivel: avanzado
+riesgo: alto
+ambito: global
+estado: sin-mantener
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: cli
+    comandos: ["pip install -r requirements.txt"]
+    fuente: https://github.com/jobroche/InSpy#installation
+relacionadas: []
+alternativas: []
