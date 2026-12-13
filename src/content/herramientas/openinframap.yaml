@@ -1,0 +1,28 @@
+nombre: OpenInfraMap
+web: https://openinframap.org
+repo: https://github.com/openinframap/openinframap
+categorias: [mapas-satelite, ip-infraestructura]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: BSD-3-Clause
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "último commit del 2026-12-04"
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Open Infrastructure Map"
+    url: https://wiki.openstreetmap.org/wiki/OpenInfraMap
+    idioma: en
+    tipo: texto
+    autor: "Comunidad de OpenStreetMap (wiki)"
+  - titulo: "Power networks"
+    url: https://wiki.openstreetmap.org/wiki/Power_networks
+    idioma: en
+    tipo: texto
+    autor: "Comunidad de OpenStreetMap (wiki)"
+relacionadas: [openstreetmap, overpass-turbo]
+alternativas: []

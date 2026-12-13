@@ -90,6 +90,8 @@
 ^https://whois\.domaintools\.com/?$
 ^https://www\.stationx\.net/how-to-use-maltego/?$
 
+# map.baidu.com: responde 403 a consultas automáticas (curl, 2026-12-12); la web oficial existe.
+^https://map\.baidu\.com/?$
 # infosniper.net: responde 403 a clientes automáticos (curl). Con un user-agent de navegador responde 200 (2026-12-12).
 ^https://www\.infosniper\.net/.*$
 
@@ -111,6 +113,8 @@
 # familysearch.org: responde 403 a clientes automáticos; existe y redirige a www (2026-12-12).
 ^https://(www\.)?familysearch\.org/.*$
 
+# liveuamap.com: responde 403 a la CI de GitHub. Funciona en el navegador (2026-12-12).
+^https://liveuamap\.com/?$
 # index.commoncrawl.org: a veces corta la conexión a la CI de GitHub. Funciona en el navegador (2026-12-12).
 ^https://index\.commoncrawl\.org/?$
 
@@ -119,3 +123,9 @@
 ^https://bgp\.he\.net/?$
 ^https://fotoforensics\.com/.*$
 ^https://www\.fakenamegenerator\.com/?$
+
+# imgops.com: a veces da 522 (Cloudflare) a la CI de GitHub; funciona en el navegador (2026-12-13).
+^https://imgops\.com/?$
+
+# tweeterid.com: a veces rechaza la conexión de la CI de GitHub; funciona en el navegador (2026-12-13).
+^https://tweeterid\.com/?$
