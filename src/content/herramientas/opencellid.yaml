@@ -1,0 +1,26 @@
+nombre: OpenCelliD
+web: https://opencellid.org/
+categorias: [wifi-radio, geolocalizacion]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Cell towers sample dataset"
+    url: https://clickhouse.com/docs/get-started/sample-datasets/cell-towers
+    idioma: en
+    tipo: texto
+    autor: ClickHouse
+  - titulo: "OpenCelliD documentation: introduction"
+    url: https://docs.opencellid.org/docs/introduction
+    idioma: en
+    tipo: texto
+    autor: OpenCelliD (Unwired Labs)
+relacionadas: [openstreetmap]
+alternativas: []

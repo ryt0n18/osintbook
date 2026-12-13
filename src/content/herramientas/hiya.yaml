@@ -1,0 +1,20 @@
+nombre: Hiya
+web: https://www.hiya.com
+categorias: [telefonos]
+plataformas: [web, ios]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas:
+  - plataforma: ios
+    url: https://apps.apple.com/app/id986999874
+tutoriales: []
+relacionadas: []
+alternativas: []

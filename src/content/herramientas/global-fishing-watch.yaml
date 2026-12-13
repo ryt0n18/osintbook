@@ -1,0 +1,26 @@
+nombre: Global Fishing Watch
+web: https://globalfishingwatch.org/
+categorias: [transporte]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "User Guide"
+    url: https://globalfishingwatch.org/user-guide/
+    idioma: en
+    tipo: texto
+    autor: Global Fishing Watch
+  - titulo: "Global Fishing Watch Map"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/global-fishing-watch-map
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+relacionadas: [vesselfinder, openrailwaymap]
+alternativas: [vesselfinder]
