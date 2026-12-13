@@ -1,0 +1,41 @@
+nombre: Osintgram
+repo: https://github.com/Datalux/Osintgram
+categorias: [redes-sociales, personas-usuarios]
+plataformas: [linux, macos, windows, docker]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: alto
+ambito: global
+estado: activa
+ultima_version: "2.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install -r requirements.txt", "uvicorn src.web.app:app --host 127.0.0.1 --port 8000 --reload"]
+    fuente: https://github.com/Datalux/Osintgram#quick-start
+  - plataforma: macos
+    comandos: ["pip install -r requirements.txt", "uvicorn src.web.app:app --host 127.0.0.1 --port 8000 --reload"]
+    fuente: https://github.com/Datalux/Osintgram#quick-start
+  - plataforma: windows
+    comandos: ["pip install -r requirements.txt", "uvicorn src.web.app:app --host 127.0.0.1 --port 8000 --reload"]
+    fuente: https://github.com/Datalux/Osintgram#quick-start
+  - plataforma: docker
+    comandos: ["docker compose up --build"]
+    fuente: https://github.com/Datalux/Osintgram#quick-start
+descargas: []
+tutoriales:
+  - titulo: "Instagram OSINT with Osintgram"
+    url: https://tisa-intelligence.github.io/osint/socialmedia/osintgram
+    idioma: en
+    tipo: texto
+    autor: "Njoxpy (OSINT Learning Guide)"
+  - titulo: "Guía de la interfaz web y de los comandos (doc/web-ui.md)"
+    url: https://github.com/Datalux/Osintgram/blob/master/doc/web-ui.md
+    idioma: en
+    tipo: texto
+    autor: Datalux (Giuseppe Criscione)
+relacionadas: [sherlock, maigret]
+alternativas: []

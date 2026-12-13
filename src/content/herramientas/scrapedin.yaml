@@ -1,0 +1,26 @@
+nombre: ScrapedIn
+repo: https://github.com/dchrastil/ScrapedIn
+categorias: [redes-sociales, empresas-finanzas]
+plataformas: [cli, linux]
+precio: gratis
+codigo_abierto: false
+licencia: sin licencia declarada
+requiere: [cuenta]
+nivel: intermedio
+riesgo: alto
+ambito: global
+estado: sin-mantener
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["sudo apt-get install python3-pip -y", "sudo pip install -r requirements.txt"]
+    fuente: https://github.com/dchrastil/ScrapedIn#how-to-install
+descargas: []
+tutoriales:
+  - titulo: "README del proyecto (instalación, uso y formato de salida)"
+    url: https://github.com/dchrastil/ScrapedIn
+    idioma: en
+    tipo: texto
+    autor: dchrastil
+relacionadas: [theharvester, maigret]
+alternativas: []
