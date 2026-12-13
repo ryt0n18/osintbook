@@ -1,0 +1,16 @@
+nombre: Twitonomy
+web: https://www.twitonomy.com/
+categorias: [redes-sociales]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales: []
+relacionadas: [sherlock]
+alternativas: []

@@ -1,0 +1,38 @@
+nombre: Unfurl
+web: https://dfir.blog/unfurl
+repo: https://github.com/RyanDFIR/unfurl
+categorias: [redes-sociales, analisis-visualizacion]
+plataformas: [web, cli, linux, macos, windows]
+precio: gratis
+codigo_abierto: true
+licencia: Apache-2.0
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "v2026.11.24"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install dfir-unfurl[all]"]
+    fuente: https://github.com/RyanDFIR/unfurl#local-python-install
+  - plataforma: macos
+    comandos: ["pip install dfir-unfurl[all]"]
+    fuente: https://github.com/RyanDFIR/unfurl#local-python-install
+  - plataforma: windows
+    comandos: ["pip install dfir-unfurl[all]"]
+    fuente: https://github.com/RyanDFIR/unfurl#local-python-install
+tutoriales:
+  - titulo: "Unfurl v2025.02 released"
+    url: https://isc.sans.edu/diary/31716
+    idioma: en
+    tipo: texto
+    autor: SANS Internet Storm Center
+  - titulo: "Unfurl README: how to use it"
+    url: https://github.com/RyanDFIR/unfurl
+    idioma: en
+    tipo: texto
+    autor: Ryan Benson
+relacionadas: [cyberchef]
+alternativas: [cyberchef]

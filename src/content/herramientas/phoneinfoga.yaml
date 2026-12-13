@@ -1,0 +1,40 @@
+nombre: PhoneInfoga
+web: https://sundowndev.github.io/phoneinfoga/
+repo: https://github.com/sundowndev/PhoneInfoga
+categorias: [telefonos, frameworks-automatizacion]
+plataformas: [cli, docker, linux, macos, windows]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: sin-mantener
+ultima_version: "2.11.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: macos
+    comandos: ["brew install phoneinfoga"]
+    fuente: https://sundowndev.github.io/phoneinfoga/getting-started/install/
+  - plataforma: docker
+    comandos: ["docker pull sundowndev/phoneinfoga:latest"]
+    fuente: https://sundowndev.github.io/phoneinfoga/getting-started/install/
+descargas:
+  - plataforma: linux
+    url: https://github.com/sundowndev/PhoneInfoga/releases
+  - plataforma: windows
+    url: https://github.com/sundowndev/PhoneInfoga/releases
+tutoriales:
+  - titulo: "How to collect phone number details using PhoneInfoga: a step-by-step guide"
+    url: https://dev.to/terminaltools/how-to-collect-phone-number-details-using-phoneinfoga-a-step-by-step-guide-16po
+    idioma: en
+    tipo: texto
+    autor: terminaltools (DEV Community)
+  - titulo: "Usage"
+    url: https://sundowndev.github.io/phoneinfoga/getting-started/usage/
+    idioma: en
+    tipo: texto
+    autor: PhoneInfoga project
+relacionadas: []
+alternativas: []
