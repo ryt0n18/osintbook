@@ -1,0 +1,21 @@
+nombre: Yasni
+web: https://www.yasni.com
+categorias: [personas-usuarios, buscadores]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Yasni Help"
+    url: https://www.yasni.com/help
+    idioma: en
+    tipo: texto
+    autor: Yasni
+relacionadas: [webmii, idcrawl]
+alternativas: [webmii, idcrawl]

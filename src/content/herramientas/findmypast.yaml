@@ -1,0 +1,26 @@
+nombre: Findmypast
+web: https://www.findmypast.com/discover
+categorias: [personas-usuarios, gobierno-registros]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "What can I do for free on Findmypast?"
+    url: https://www.findmypast.com/help/articles/360004160678-what-can-i-do-for-free-on-findmypast
+    idioma: en
+    tipo: texto
+    autor: Findmypast
+  - titulo: "What's included in a Findmypast subscription?"
+    url: https://www.findmypast.com/help/articles/360010043438-what-s-included-in-a-findmypast-subscription-
+    idioma: en
+    tipo: texto
+    autor: Findmypast
+relacionadas: [ancestry]
+alternativas: [ancestry]
