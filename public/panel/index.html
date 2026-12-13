@@ -398,6 +398,17 @@
             }
             ${d.criba.enDuda.length ? `<p class="datos"><strong>En duda</strong> (no se publican hasta decidirlo): ${lista(d.criba.enDuda)}.</p>` : ""}
 
+            ${
+              d.reserva?.disponible
+                ? `<h2>Reserva para las próximas semanas</h2>
+            <p class="nota">Herramientas de otras colecciones (${d.reserva.fuentes.map((f) => esc(f.fuente) + " " + f.total).join(" · ")})
+            que no están fichadas ni en la criba. Están sin revisar: al ficharlas se comprueba que existen y que son aptas.</p>
+            <div class="tarjeta">${barras([["Pendientes", d.reserva.pendientes], ["En varias colecciones", d.reserva.enVarias.length]])}</div>
+            <details open><summary>Por dónde empezar: salen en varias colecciones (${d.reserva.enVarias.length})</summary>
+              <p class="nombres">${d.reserva.enVarias.map(esc).join(" · ") || "Ninguna."}</p></details>`
+                : ""
+            }
+
             <h2>Calidad y mantenimiento</h2>
             <div class="graficos">
               ${tarta("Tutoriales", [
