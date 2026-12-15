@@ -1,0 +1,23 @@
+nombre: uBlock Origin
+repo: https://github.com/gorhill/uBlock
+categorias: [navegacion-opsec]
+plataformas: [extension]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "1.77.4"
+comprobada: 2026-12-15
+instalacion: []
+descargas:
+  - plataforma: extension
+    url: https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm
+  - plataforma: extension
+    url: https://addons.mozilla.org/firefox/addon/ublock-origin/
+tutoriales: []
+relacionadas: []
+alternativas: []

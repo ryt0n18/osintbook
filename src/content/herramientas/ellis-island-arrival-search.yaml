@@ -1,0 +1,19 @@
+nombre: Ellis Island Arrival Search
+web: https://www.statueofliberty.org/arrival-search/
+categorias: [gobierno-registros, personas-usuarios]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: US
+estado: activa
+ultima_version: "—"
+comprobada: 2026-12-15
+instalacion: []
+descargas: []
+tutoriales: []
+relacionadas: [familysearch, findmypast]
+alternativas: [familysearch]

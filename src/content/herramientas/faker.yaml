@@ -1,0 +1,29 @@
+nombre: Faker
+repo: https://github.com/joke2k/faker
+web: https://faker.readthedocs.io/en/master/
+categorias: [utilidades]
+plataformas: [cli, windows, macos, linux]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "40.69.0"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install Faker"]
+    fuente: https://faker.readthedocs.io/en/master/
+  - plataforma: macos
+    comandos: ["pip install Faker"]
+    fuente: https://faker.readthedocs.io/en/master/
+  - plataforma: windows
+    comandos: ["pip install Faker"]
+    fuente: https://faker.readthedocs.io/en/master/
+descargas: []
+tutoriales: []
+relacionadas: [fake-name-generator, fake-identity-generator]
+alternativas: [fake-name-generator]

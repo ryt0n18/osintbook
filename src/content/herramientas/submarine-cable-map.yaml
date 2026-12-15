@@ -1,0 +1,19 @@
+nombre: Submarine Cable Map
+web: https://www.submarinecablemap.com
+categorias: [ip-infraestructura, analisis-visualizacion]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "—"
+comprobada: 2026-12-15
+instalacion: []
+descargas: []
+tutoriales: []
+relacionadas: [openinframap, peeringdb]
+alternativas: [openinframap]
