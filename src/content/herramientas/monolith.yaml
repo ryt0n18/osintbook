@@ -1,0 +1,38 @@
+nombre: Monolith
+repo: https://github.com/Y2Z/monolith
+categorias: [archivo-web]
+plataformas: [linux, macos, windows]
+precio: gratis
+codigo_abierto: true
+licencia: 0BSD
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "2.12.0"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["cargo install monolith"]
+    fuente: https://github.com/Y2Z/monolith#installation
+  - plataforma: macos
+    comandos: ["brew install monolith"]
+    fuente: https://github.com/Y2Z/monolith#installation
+  - plataforma: windows
+    comandos: ["winget install --id=Y2Z.Monolith -e"]
+    fuente: https://github.com/Y2Z/monolith#installation
+descargas: []
+tutoriales:
+  - titulo: "Save Web Pages As Single HTML Files For Offline Use With Monolith (Console)"
+    url: https://www.linuxuprising.com/2019/08/save-web-pages-as-single-html-files-for.html
+    idioma: en
+    tipo: texto
+    autor: Linux Uprising
+  - titulo: "monolith - CLI tool for saving complete web pages as a single HTML file"
+    url: https://www.x-cmd.com/1min/monolith
+    idioma: en
+    tipo: texto
+    autor: x-cmd
+relacionadas: [wayback-machine, archive-is]
+alternativas: [singlefile]

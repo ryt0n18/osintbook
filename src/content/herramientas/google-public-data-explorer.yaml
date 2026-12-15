@@ -1,0 +1,23 @@
+nombre: Google Public Data Explorer
+web: https://www.google.com/publicdata/directory
+categorias: [gobierno-registros, analisis-visualizacion]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-15
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "About the Public Data Explorer"
+    url: https://support.google.com/publicdata/answer/1100640?hl=en
+    idioma: en
+    tipo: texto
+    autor: Google Support
+relacionadas: []
+alternativas: []

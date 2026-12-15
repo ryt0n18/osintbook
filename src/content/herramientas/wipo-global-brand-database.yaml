@@ -1,0 +1,28 @@
+nombre: WIPO Global Brand Database
+web: https://branddb.wipo.int/en/
+categorias: [empresas-finanzas, gobierno-registros]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-15
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Global Brand Database: user's guide"
+    url: https://branddb.wipo.int/assets/gbd_doc.pdf
+    idioma: en
+    tipo: texto
+    autor: WIPO
+  - titulo: "Global Brand Database"
+    url: https://www.wipo.int/reference/en/branddb/
+    idioma: en
+    tipo: texto
+    autor: WIPO
+relacionadas: []
+alternativas: []

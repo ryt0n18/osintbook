@@ -1,0 +1,38 @@
+nombre: Wayback-Archive
+repo: https://github.com/GeiserX/Wayback-Archive
+categorias: [archivo-web]
+plataformas: [linux, macos, windows]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "1.6.0"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["pipx install wayback-archive"]
+    fuente: https://geiserx.github.io/Wayback-Archive/getting-started/
+  - plataforma: macos
+    comandos: ["pipx install wayback-archive"]
+    fuente: https://geiserx.github.io/Wayback-Archive/getting-started/
+  - plataforma: windows
+    comandos: ["pipx install wayback-archive"]
+    fuente: https://geiserx.github.io/Wayback-Archive/getting-started/
+descargas: []
+tutoriales:
+  - titulo: "Wayback-Archive: getting started"
+    url: https://geiserx.github.io/Wayback-Archive/getting-started/
+    idioma: en
+    tipo: texto
+    autor: GeiserX (documentación del proyecto)
+  - titulo: "Using Archive.org for OSINT Investigations"
+    url: https://osintcurio.us/2021/03/03/using-archive-org-for-osint-investigations/
+    idioma: en
+    tipo: texto
+    autor: OSINT Curious
+relacionadas: [wayback-machine, monolith]
+alternativas: [wayback-machine]

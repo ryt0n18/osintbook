@@ -1,0 +1,23 @@
+nombre: Google Fact Check Explorer
+web: https://toolbox.google.com/factcheck/explorer
+categorias: [noticias-desinformacion]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-15
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "How to use Google's Fact Check Explorer to verify claims on the web"
+    url: https://gizmodo.com.au/2024/01/how-to-use-googles-fact-check-explorer-to-verify-claims-on-the-web/
+    idioma: en
+    tipo: texto
+    autor: Gizmodo Australia
+relacionadas: []
+alternativas: []
