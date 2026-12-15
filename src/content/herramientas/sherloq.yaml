@@ -1,0 +1,28 @@
+nombre: Sherloq
+repo: https://github.com/GuidoBartoli/sherloq
+categorias: [imagenes-video]
+plataformas: [windows, macos, linux]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: avanzado
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "—"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["git clone https://github.com/GuidoBartoli/sherloq.git", "cd sherloq", "uv venv --python 3.11", "uv pip install -r gui/requirements.txt"]
+    fuente: https://github.com/GuidoBartoli/sherloq#installation
+  - plataforma: macos
+    comandos: ["git clone https://github.com/GuidoBartoli/sherloq.git", "cd sherloq", "uv venv --python 3.11", "uv pip install -r gui/requirements.txt"]
+    fuente: https://github.com/GuidoBartoli/sherloq#installation
+  - plataforma: windows
+    comandos: ["git clone https://github.com/GuidoBartoli/sherloq.git", "cd sherloq", "uv venv --python 3.11", "uv pip install -r gui/requirements.txt"]
+    fuente: https://github.com/GuidoBartoli/sherloq#installation
+descargas: []
+tutoriales: []
+relacionadas: [fotoforensics, forensically]
+alternativas: [fotoforensics]

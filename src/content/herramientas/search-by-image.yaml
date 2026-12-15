@@ -1,0 +1,25 @@
+nombre: Search by Image
+repo: https://github.com/dessant/search-by-image
+categorias: [imagenes-video]
+plataformas: [extension]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "—"
+comprobada: 2026-12-15
+instalacion: []
+descargas:
+  - plataforma: extension
+    url: https://chromewebstore.google.com/detail/search-by-image/cnojnbdhbhnkbcieeekonklommdnndci
+  - plataforma: extension
+    url: https://addons.mozilla.org/firefox/addon/search_by_image/
+  - plataforma: extension
+    url: https://microsoftedge.microsoft.com/addons/detail/search-by-image/hckehkfhdkpmdlonmjaagiodlpjbonmc
+tutoriales: []
+relacionadas: [tineye, yandex-images]
+alternativas: [tineye]
