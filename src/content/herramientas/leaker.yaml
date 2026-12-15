@@ -1,0 +1,28 @@
+nombre: leaker
+repo: https://github.com/vflame6/leaker
+categorias: [filtraciones-brechas]
+plataformas: [cli, windows, macos, linux, docker]
+precio: freemium
+codigo_abierto: true
+licencia: MIT
+requiere: [api]
+nivel: intermedio
+riesgo: alto
+ambito: global
+estado: activa
+ultima_version: "1.9.3"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["go install -v github.com/vflame6/leaker@latest"]
+    fuente: https://github.com/vflame6/leaker#installation
+  - plataforma: macos
+    comandos: ["brew install leaker"]
+    fuente: https://github.com/vflame6/leaker#installation
+  - plataforma: windows
+    comandos: ["go install -v github.com/vflame6/leaker@latest"]
+    fuente: https://github.com/vflame6/leaker#installation
+descargas: []
+tutoriales: []
+relacionadas: [have-i-been-pwned, hudson-rock]
+alternativas: [have-i-been-pwned]

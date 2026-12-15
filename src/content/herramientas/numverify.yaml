@@ -1,0 +1,19 @@
+nombre: Numverify
+web: https://numverify.com
+categorias: [telefonos]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+ultima_version: "—"
+comprobada: 2026-12-15
+instalacion: []
+descargas: []
+tutoriales: []
+relacionadas: [phoneinfoga, phone-validator]
+alternativas: [phoneinfoga]

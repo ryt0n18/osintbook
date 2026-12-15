@@ -1,0 +1,29 @@
+nombre: pyWhat
+repo: https://github.com/bee-san/pyWhat
+web: https://pypi.org/project/pywhat/
+categorias: [utilidades]
+plataformas: [cli, windows, macos, linux]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "5.1.0"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["pip3 install pywhat"]
+    fuente: https://github.com/bee-san/pyWhat
+  - plataforma: macos
+    comandos: ["pip3 install pywhat"]
+    fuente: https://github.com/bee-san/pyWhat
+  - plataforma: windows
+    comandos: ["pip3 install pywhat"]
+    fuente: https://github.com/bee-san/pyWhat
+descargas: []
+tutoriales: []
+relacionadas: []
+alternativas: []

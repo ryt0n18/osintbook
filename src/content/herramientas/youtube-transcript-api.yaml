@@ -1,0 +1,28 @@
+nombre: YouTube Transcript API
+repo: https://github.com/jdepoix/youtube-transcript-api
+categorias: [imagenes-video, utilidades]
+plataformas: [cli, windows, macos, linux]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "1.2.6"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install youtube-transcript-api"]
+    fuente: https://github.com/jdepoix/youtube-transcript-api
+  - plataforma: macos
+    comandos: ["pip install youtube-transcript-api"]
+    fuente: https://github.com/jdepoix/youtube-transcript-api
+  - plataforma: windows
+    comandos: ["pip install youtube-transcript-api"]
+    fuente: https://github.com/jdepoix/youtube-transcript-api
+descargas: []
+tutoriales: []
+relacionadas: [yt-dlp]
+alternativas: [yt-dlp]

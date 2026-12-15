@@ -1,0 +1,29 @@
+nombre: csvkit
+repo: https://github.com/wireservice/csvkit
+web: https://csvkit.readthedocs.io/en/latest/
+categorias: [analisis-visualizacion, utilidades]
+plataformas: [cli, windows, macos, linux]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "2.2.0"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install csvkit"]
+    fuente: https://csvkit.readthedocs.io/en/latest/
+  - plataforma: macos
+    comandos: ["pip install csvkit"]
+    fuente: https://csvkit.readthedocs.io/en/latest/
+  - plataforma: windows
+    comandos: ["pip install csvkit"]
+    fuente: https://csvkit.readthedocs.io/en/latest/
+descargas: []
+tutoriales: []
+relacionadas: []
+alternativas: []
