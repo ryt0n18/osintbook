@@ -54,8 +54,18 @@ const interlineado = (escala: number) => 3 * escala;
 const altoBloque = (b: Bloque) => b.lineas.length * GLIFO_ALTO * b.escala + (b.lineas.length - 1) * interlineado(b.escala);
 const caben = (ancho: number, escala: number) => Math.floor((ancho / escala + 1) / 6);
 
-/** El texto en la escala más grande (de las dadas) en la que quepa en `maxLineas`; si no, recortado con «…». */
+/**
+ * El texto en la escala más grande (de las dadas) en la que quepa en `maxLineas` sin partir ninguna palabra
+ * («CLOUD_ENUM» no debe salir como «CLOUD_ENU / M»); si no hay, la primera en la que quepa aunque parta
+ * palabras; y si tampoco, recortado con «…».
+ */
 function ajustar(texto: string, ancho: number, escalas: number[], maxLineas: number, color: number): Bloque {
+  const palabraMasLarga = Math.max(...normalizar(texto).split(/\s+/).map((p) => [...p].length));
+  for (const escala of escalas) {
+    const max = caben(ancho, escala);
+    const lineas = partirLineas(texto, max);
+    if (palabraMasLarga <= max && lineas.length <= maxLineas) return { lineas, escala, color };
+  }
   for (const escala of escalas) {
     const lineas = partirLineas(texto, caben(ancho, escala));
     if (lineas.length <= maxLineas) return { lineas, escala, color };
