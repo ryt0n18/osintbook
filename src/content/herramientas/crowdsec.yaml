@@ -1,0 +1,33 @@
+nombre: CrowdSec
+web: https://www.crowdsec.net
+repo: https://github.com/crowdsecurity/crowdsec
+categorias: [inteligencia-amenazas]
+plataformas: [linux, docker]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "1.8.3"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["sudo apt install crowdsec"]
+    fuente: https://docs.crowdsec.net/u/getting_started/installation/linux
+descargas: []
+tutoriales:
+  - titulo: "Install on Linux"
+    url: https://docs.crowdsec.net/u/getting_started/installation/linux
+    idioma: en
+    tipo: texto
+    autor: CrowdSec
+  - titulo: "CrowdSec tutorial v1.1"
+    url: https://crowdsec.net/blog/tutorial-crowdsec-v1-1/
+    idioma: en
+    tipo: texto
+    autor: CrowdSec
+relacionadas: []
+alternativas: []

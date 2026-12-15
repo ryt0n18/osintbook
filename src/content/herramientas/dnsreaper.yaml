@@ -1,0 +1,35 @@
+nombre: dnsReaper
+repo: https://github.com/punk-security/dnsReaper
+categorias: [dominios-dns]
+plataformas: [docker, cli]
+precio: gratis
+codigo_abierto: true
+licencia: AGPL-3.0
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "2.0.3"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: docker
+    comandos: ["docker run punksecurity/dnsreaper --help"]
+    fuente: https://github.com/punk-security/dnsReaper#usage
+  - plataforma: cli
+    comandos: ["pip install -r requirements.txt", "python main.py --help"]
+    fuente: https://github.com/punk-security/dnsReaper#usage
+descargas: []
+tutoriales:
+  - titulo: "Preventing DNS subdomain hijacking"
+    url: https://www.linux-magazine.com/Issues/2024/279/DNS-Subdomain-Hijacking
+    idioma: en
+    tipo: texto
+    autor: Linux Magazine
+  - titulo: "Subdomain Takeover Prevention Cheat Sheet"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Subdomain%5FTakeover%5FPrevention%5FCheat%5FSheet.html
+    idioma: en
+    tipo: texto
+    autor: OWASP
+relacionadas: []
+alternativas: []
