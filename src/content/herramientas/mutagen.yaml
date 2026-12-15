@@ -1,0 +1,28 @@
+nombre: Mutagen
+repo: https://github.com/quodlibet/mutagen
+categorias: [documentos-metadatos]
+plataformas: [cli, windows, macos, linux]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-2.0-or-later
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "1.48.1"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install mutagen"]
+    fuente: https://pypi.org/project/mutagen/
+  - plataforma: macos
+    comandos: ["pip install mutagen"]
+    fuente: https://pypi.org/project/mutagen/
+  - plataforma: windows
+    comandos: ["pip install mutagen"]
+    fuente: https://pypi.org/project/mutagen/
+descargas: []
+tutoriales: []
+relacionadas: [exiftool]
+alternativas: [exiftool]

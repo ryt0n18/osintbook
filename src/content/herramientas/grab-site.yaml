@@ -1,0 +1,25 @@
+nombre: grab-site
+repo: https://github.com/ArchiveTeam/grab-site
+categorias: [archivo-web]
+plataformas: [cli, linux, macos]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: avanzado
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "—"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["uv tool install --python=3.12 --no-binary-package lxml git+https://github.com/ArchiveTeam/grab-site/"]
+    fuente: https://github.com/ArchiveTeam/grab-site
+  - plataforma: macos
+    comandos: ["brew install python@3.12 libxslt re2 pkg-config", "uv tool install --python=3.12 --no-binary-package lxml git+https://github.com/ArchiveTeam/grab-site/"]
+    fuente: https://github.com/ArchiveTeam/grab-site
+descargas: []
+tutoriales: []
+relacionadas: [wayback-machine, monolith]
+alternativas: [wayback-archive]

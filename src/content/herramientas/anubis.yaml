@@ -1,0 +1,28 @@
+nombre: Anubis
+repo: https://github.com/jonluca/Anubis
+categorias: [dominios-dns]
+plataformas: [cli, windows, macos, linux]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: [api]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "1.4.0"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["pip3 install anubis-netsec"]
+    fuente: https://github.com/jonluca/Anubis
+  - plataforma: macos
+    comandos: ["pip3 install anubis-netsec"]
+    fuente: https://github.com/jonluca/Anubis
+  - plataforma: windows
+    comandos: ["pip3 install anubis-netsec"]
+    fuente: https://github.com/jonluca/Anubis
+descargas: []
+tutoriales: []
+relacionadas: [subfinder, sublist3r]
+alternativas: [subfinder]

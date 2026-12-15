@@ -1,0 +1,28 @@
+nombre: ddgr
+repo: https://github.com/jarun/ddgr
+categorias: [buscadores]
+plataformas: [cli, windows, macos, linux]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "2.2"
+comprobada: 2026-12-15
+instalacion:
+  - plataforma: linux
+    comandos: ["pip3 install ddgr"]
+    fuente: https://pypi.org/project/ddgr/
+  - plataforma: macos
+    comandos: ["pip3 install ddgr"]
+    fuente: https://pypi.org/project/ddgr/
+  - plataforma: windows
+    comandos: ["pip3 install ddgr"]
+    fuente: https://pypi.org/project/ddgr/
+descargas: []
+tutoriales: []
+relacionadas: [duckduckgo, startpage]
+alternativas: [duckduckgo]
