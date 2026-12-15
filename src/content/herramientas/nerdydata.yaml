@@ -1,0 +1,16 @@
+nombre: NerdyData
+web: https://www.nerdydata.com/
+categorias: [codigo-fuente, buscadores]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales: []
+relacionadas: [publicwww, urlscan-io]
+alternativas: [publicwww]

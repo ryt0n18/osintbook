@@ -1,10 +1,10 @@
 ---
-// Tarjeta de herramienta (issue #11): icono de su primera categoría, nombre enlazado a la ficha, descripción
+// Tarjeta de herramienta (issue #11): sello pixel de la herramienta, nombre enlazado a la ficha, descripción
 // e insignias básicas. La usan la portada y las alternativas de la ficha, y el listado con filtros (#4).
 //
 // Para filtrar sin recargar, la tarjeta lleva los datos en atributos data-* (valores separados por espacios):
 // data-categorias, data-plataformas, data-precio, data-codigo-abierto, data-requiere, data-nivel, data-estado.
-import IconoPixel from "./IconoPixel.astro";
+import SelloHerramienta from "./SelloHerramienta.astro";
 import Insignia from "./Insignia.astro";
 import { url, type Idioma } from "../i18n";
 import { etiqueta } from "../lib/etiquetas";
@@ -32,7 +32,7 @@ const { slug, datos: h, ficha } = herramienta;
   data-estado={h.estado}
 >
   <div class="cabeza">
-    <IconoPixel nombre={h.categorias[0]} tamano={compacta ? 16 : 24} />
+    <SelloHerramienta slug={slug} tamano={compacta ? 16 : 24} />
     <h3><a href={url(idioma, "herramientas", slug)}>{h.nombre}</a></h3>
   </div>
   {

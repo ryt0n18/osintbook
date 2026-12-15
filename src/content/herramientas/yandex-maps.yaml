@@ -1,0 +1,26 @@
+nombre: Yandex Maps
+web: https://yandex.com/maps/
+categorias: [mapas-satelite, geolocalizacion]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Getting started with the interface"
+    url: https://www.yandex.com/support/m-maps/concept/beginning.html
+    idioma: en
+    tipo: texto
+    autor: "Yandex (centro de ayuda)"
+  - titulo: "About Yandex Maps"
+    url: https://www.yandex.com/support/maps
+    idioma: en
+    tipo: texto
+    autor: "Yandex (centro de ayuda)"
+relacionadas: [yandex, yandex-images, google-maps]
+alternativas: [google-maps, bing-maps]

@@ -1,0 +1,23 @@
+nombre: OFAC Sanctions List Search
+web: https://sanctionssearch.ofac.treas.gov/
+categorias: [empresas-finanzas, gobierno-registros]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: US
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "OFAC Basics: Sanctions List Search (vídeo tutorial anunciado por la OFAC)"
+    url: https://content.govdelivery.com/accounts/USTREAS/bulletins/385e05f
+    idioma: en
+    tipo: video
+    autor: OFAC (Departamento del Tesoro de EE. UU.)
+relacionadas: [opensanctions, opencorporates]
+alternativas: [opensanctions]

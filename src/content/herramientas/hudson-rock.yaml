@@ -1,0 +1,38 @@
+nombre: Hudson Rock
+web: https://www.hudsonrock.com/threat-intelligence-cybercrime-tools
+categorias: [correos, filtraciones-brechas, inteligencia-amenazas]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "How to check if your company's domain has infostealer infections"
+    url: https://www.infostealers.com/article/how-to-check-if-your-companys-domain-has-infostealer-infections/
+    idioma: en
+    tipo: texto
+    autor: Hudson Rock
+  - titulo: "What are info stealers"
+    url: https://infostealers.com/article/what-are-info-stealers
+    idioma: en
+    tipo: texto
+    autor: Hudson Rock
+  - titulo: "How to find out if your identity has been exposed by infostealers"
+    url: https://www.bitdefender.com/en-gb/blog/hotforsecurity/how-to-check-if-an-infostealer-stole-your-data
+    idioma: en
+    tipo: texto
+    autor: Bitdefender
+  - titulo: "Mis datos personales aparecen en una filtración: ¿qué puedo hacer?"
+    url: https://www.incibe.es/ciudadania/blog/mis-datos-personales-aparecen-en-una-filtracion-que-puedo-hacer
+    idioma: es
+    tipo: texto
+    autor: INCIBE
+relacionadas: [have-i-been-pwned, virustotal]
+alternativas: [have-i-been-pwned]

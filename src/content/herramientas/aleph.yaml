@@ -1,0 +1,30 @@
+nombre: Aleph
+web: https://aleph.occrp.org
+repo: https://github.com/alephdata/aleph
+categorias: [documentos-metadatos, empresas-finanzas]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: [cuenta]
+nivel: avanzado
+riesgo: medio
+ambito: global
+estado: sin-mantener
+ultima_version: "4.1.7"
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Search basics"
+    url: https://docs.aleph.occrp.org/users/search/basics
+    idioma: en
+    tipo: texto
+    autor: OCCRP
+  - titulo: "OCCRP Aleph"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/occrp-aleph
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+relacionadas: [opencorporates, maltego]
+alternativas: []

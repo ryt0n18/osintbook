@@ -1,0 +1,28 @@
+nombre: Brave Search
+web: https://search.brave.com
+categorias: [buscadores, navegacion-opsec]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Search operators"
+    url: https://search.brave.com/help/operators
+    idioma: en
+    tipo: texto
+    autor: Brave
+  - titulo: "Goggles: custom re-ranking of results"
+    url: https://search.brave.com/help/goggles
+    idioma: en
+    tipo: texto
+    autor: Brave
+relacionadas: [duckduckgo, mojeek, startpage]
+alternativas: [duckduckgo, mojeek, startpage]

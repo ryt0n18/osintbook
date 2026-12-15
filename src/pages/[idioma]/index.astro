@@ -1,7 +1,7 @@
 ---
 // Portada de cada idioma: /es/, /en/… (issue #11). Titular, fichas recientes y categorías con herramientas.
-// El buscador y el listado con filtros llegan con el #4; las páginas de categoría, en F3. Mientras no
-// existan, las categorías se muestran sin enlace (src/lib/secciones.ts).
+// Las páginas de categoría llegan en F3. Mientras no existan, cada categoría enlaza al listado con su filtro
+// ya marcado (/es/herramientas/?categoria=<slug>); sin listado, se muestra sin enlace (src/lib/secciones.ts).
 import Base from "../../layouts/Base.astro";
 import IconoPixel from "../../components/IconoPixel.astro";
 import LluviaCaracteres from "../../components/LluviaCaracteres.astro";
@@ -31,6 +31,9 @@ const cantidad = (n: number) =>
   plural.select(n) === "one" ? t(idioma, "cantidad.herramientas.uno") : t(idioma, "cantidad.herramientas.varios").replace("{n}", String(n));
 
 const conCategorias = seccionPublicada("categorias");
+const conListado = seccionPublicada("herramientas");
+const enlaceCategoria = (slug: string) =>
+  conCategorias ? url(idioma, "categorias", slug) : conListado ? `${url(idioma, "herramientas")}?categoria=${slug}` : null;
 const categorias = CATEGORIAS.map((slug) => ({
   slug,
   nombre: etiqueta(idioma, "categoria", slug),
@@ -68,7 +71,7 @@ const categorias = CATEGORIAS.map((slug) => ({
             {categorias.map((c) => (
               <li class="marco categoria">
                 <IconoPixel nombre={c.slug} tamano={32} />
-                {conCategorias ? <a href={url(idioma, "categorias", c.slug)}>{c.nombre}</a> : <strong>{c.nombre}</strong>}
+                {enlaceCategoria(c.slug) ? <a href={enlaceCategoria(c.slug)}>{c.nombre}</a> : <strong>{c.nombre}</strong>}
                 <small>{cantidad(c.total)}</small>
               </li>
             ))}
@@ -132,6 +135,7 @@ const categorias = CATEGORIAS.map((slug) => ({
   }
 
   .categoria {
+    position: relative;
     display: flex;
     flex-direction: column;
     gap: var(--e-2);
@@ -140,6 +144,25 @@ const categorias = CATEGORIAS.map((slug) => ({
 
   .categoria a {
     font-weight: 700;
+    text-decoration: none;
+  }
+
+  /* Toda la casilla es clicable (el enlace la cubre entera). */
+  .categoria a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  .categoria:has(a:hover),
+  .categoria:has(a:focus-visible) {
+    outline: var(--grosor-fuerte) solid var(--tinta);
+    outline-offset: 2px;
+  }
+
+  .categoria a:hover,
+  .categoria a:focus-visible {
+    text-decoration: underline;
   }
 
   .categoria small {

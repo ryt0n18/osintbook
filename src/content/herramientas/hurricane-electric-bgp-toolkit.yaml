@@ -1,0 +1,21 @@
+nombre: Hurricane Electric BGP Toolkit
+web: https://bgp.he.net/
+categorias: [ip-infraestructura, dominios-dns]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "bgp.he.net: presentación sobre el toolkit (INEX)"
+    url: https://inex.ie/wp-content/uploads/2025/03/bgp.he_.net-presentation.pdf
+    idioma: en
+    tipo: texto
+    autor: Walt Wollny
+relacionadas: [shodan, crt-sh]
+alternativas: []

@@ -1,0 +1,21 @@
+nombre: Swisscows
+web: https://swisscows.com/en
+categorias: [buscadores, navegacion-opsec]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Política de privacidad de Swisscows"
+    url: https://swisscows.com/en/privacy
+    idioma: en
+    tipo: texto
+    autor: Swisscows
+relacionadas: []
+alternativas: []

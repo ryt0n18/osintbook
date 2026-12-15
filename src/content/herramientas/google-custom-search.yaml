@@ -1,0 +1,33 @@
+nombre: Google Programmable Search Engine
+web: https://programmablesearchengine.google.com
+categorias: [buscadores]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Programmable Search Engine documentation"
+    url: https://developers.google.com/custom-search/docs/overview
+    idioma: en
+    tipo: texto
+    autor: Google
+  - titulo: "Custom Search JSON API"
+    url: https://developers.google.com/custom-search/v1/overview
+    idioma: en
+    tipo: texto
+    autor: Google
+  - titulo: "Programmable Search Engine Help"
+    url: https://support.google.com/programmable-search/answer/70392
+    idioma: en
+    tipo: texto
+    autor: Google
+relacionadas: [google-news, base]
+alternativas: [brave-search]

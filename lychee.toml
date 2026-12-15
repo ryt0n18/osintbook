@@ -4,4 +4,11 @@
 # Errores pasajeros (5xx, tiempos de espera, 429): reintenta antes de dar el enlace por roto.
 max_retries = 4
 retry_wait_time = 5
-timeout = 30
+timeout = 45
+
+# 403 (la web bloquea a los robots) y 429 (demasiadas peticiones) no son enlaces rotos: muchas webs OSINT
+# los devuelven a la CI de GitHub y funcionan en el navegador. Los 404 y las webs que no existen siguen fallando.
+accept = ["200..=299", "403", "429"]
+
+# Menos peticiones a la vez y más espera: con miles de enlaces, las webs lentas daban timeout por saturación.
+max_concurrency = 24

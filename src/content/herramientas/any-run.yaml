@@ -1,0 +1,37 @@
+nombre: ANY.RUN
+web: https://any.run
+repo: https://github.com/anyrun/anyrun-sdk
+categorias: [inteligencia-amenazas]
+plataformas: [web, linux, macos, windows]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install anyrun-sdk"]
+    fuente: https://github.com/anyrun/anyrun-sdk
+  - plataforma: macos
+    comandos: ["pip install anyrun-sdk"]
+    fuente: https://github.com/anyrun/anyrun-sdk
+  - plataforma: windows
+    comandos: ["pip install anyrun-sdk"]
+    fuente: https://github.com/anyrun/anyrun-sdk
+tutoriales:
+  - titulo: "Malware analysis in a sandbox"
+    url: https://any.run/cybersecurity-blog/malware-analysis-in-a-sandbox/
+    idioma: en
+    tipo: texto
+    autor: ANY.RUN
+  - titulo: "How to use ANY.RUN"
+    url: https://any.run/cybersecurity-blog/how-to-use-anyrun/
+    idioma: en
+    tipo: texto
+    autor: ANY.RUN
+relacionadas: [hybrid-analysis, virustotal]
+alternativas: [hybrid-analysis]

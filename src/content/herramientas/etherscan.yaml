@@ -1,0 +1,43 @@
+nombre: Etherscan
+web: https://etherscan.io/
+categorias: [criptomonedas]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Etherscan en el toolkit de Bellingcat"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/etherscan
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Tracking Illicit Transactions With Blockchain: A Guide, Featuring Mueller"
+    url: https://bellingcat.com/resources/how-tos/2019/02/01/tracking-illicit-transactions-with-blockchain-a-guide-featuring-mueller
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Cómo leer un explorador de bloques"
+    url: https://decrypt.co/es/resources/como-leer-un-explorador-de-bloques
+    idioma: es
+    tipo: texto
+    autor: Decrypt
+  - titulo: "Exploradores de bloques"
+    url: https://ethereum.org/es/developers/docs/data-and-analytics/block-explorers/
+    idioma: es
+    tipo: texto
+    autor: ethereum.org
+  - titulo: "Etherscan API: introducción"
+    url: https://docs.etherscan.io/introduction
+    idioma: en
+    tipo: texto
+    autor: Etherscan
+relacionadas: [blockchair, arkham-intelligence]
+alternativas: [blockchair, arkham-intelligence]

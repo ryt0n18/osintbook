@@ -1,0 +1,34 @@
+nombre: MobSF
+web: https://mobsf.github.io/docs/
+repo: https://github.com/MobSF/Mobile-Security-Framework-MobSF
+categorias: [codigo-fuente, inteligencia-amenazas]
+plataformas: [web, linux, macos, windows, docker]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: avanzado
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "4.7.1"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: docker
+    comandos:
+      - "docker pull opensecurity/mobile-security-framework-mobsf:latest"
+      - "docker run -it --rm -p 8000:8000 opensecurity/mobile-security-framework-mobsf:latest"
+    fuente: https://github.com/MobSF/Mobile-Security-Framework-MobSF#documentation
+tutoriales:
+  - titulo: "Documentación oficial de MobSF"
+    url: https://mobsf.github.io/docs/
+    idioma: en
+    tipo: texto
+    autor: MobSF
+  - titulo: "mobsfscan: análisis de código fuente móvil para CI/CD"
+    url: https://github.com/MobSF/mobsfscan
+    idioma: en
+    tipo: texto
+    autor: MobSF
+relacionadas: [jadx]
+alternativas: [jadx]

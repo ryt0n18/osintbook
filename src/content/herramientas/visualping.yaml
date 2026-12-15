@@ -1,0 +1,26 @@
+nombre: Visualping
+web: https://visualping.io
+categorias: [archivo-web, utilidades]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Centro de ayuda de Visualping"
+    url: https://visualping.io/help
+    idioma: en
+    tipo: texto
+    autor: Visualping
+  - titulo: "Blog de Visualping"
+    url: https://visualping.io/blog
+    idioma: en
+    tipo: texto
+    autor: Visualping
+relacionadas: [wayback-machine]
+alternativas: [changedetection-io]

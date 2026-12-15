@@ -1,0 +1,16 @@
+nombre: Instant Google Street View
+web: https://www.instantstreetview.com/
+categorias: [mapas-satelite, geolocalizacion]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales: []
+relacionadas: [google-maps, google-earth, kartaview]
+alternativas: [kartaview]

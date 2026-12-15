@@ -1,0 +1,25 @@
+nombre: SimilarWeb
+web: https://www.similarweb.com/
+categorias: [analisis-visualizacion, dominios-dns]
+plataformas: [web, extension]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas:
+  - plataforma: extension
+    url: https://chromewebstore.google.com/detail/similarweb-website-traffic/hoklmmgfnpapgjgcpechhaamimifchmp
+tutoriales:
+  - titulo: "Similarweb: documentación oficial"
+    url: https://docs.similarweb.com/
+    idioma: en
+    tipo: texto
+    autor: Similarweb
+relacionadas: [semrush, robtex, wappalyzer]
+alternativas: [semrush]

@@ -1,0 +1,28 @@
+nombre: Robtex
+web: https://www.robtex.com/
+categorias: [dominios-dns, ip-infraestructura]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Robtex: acerca del servicio (oficial)"
+    url: https://www.robtex.com/en/about
+    idioma: en
+    tipo: texto
+    autor: Robtex
+  - titulo: "Robtex: qué es, para qué sirve y qué información de un sitio web puedes obtener"
+    url: https://internetpasoapaso.com/robtext/
+    idioma: es
+    tipo: texto
+    autor: Internet paso a paso
+relacionadas: [dnsdumpster, domain-dossier, viewdns-info]
+alternativas: [dnsdumpster]

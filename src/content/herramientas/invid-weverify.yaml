@@ -1,0 +1,39 @@
+nombre: InVID-WeVerify Verification Plugin
+web: https://www.invid-project.eu/tools-and-services/invid-verification-plugin/
+repo: https://github.com/AFP-Medialab/verification-plugin
+categorias: [noticias-desinformacion, imagenes-video]
+plataformas: [extension]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "0.94.1"
+comprobada: 2026-12-12
+instalacion: []
+descargas:
+  - plataforma: extension
+    url: https://chromewebstore.google.com/detail/mhccpoafgdgbhnjfhkcmgknndkeenfhe
+  - plataforma: extension
+    url: https://addons.mozilla.org/en-US/firefox/addon/fake-news-debunker/
+tutoriales:
+  - titulo: "InVID Verification Plugin (página oficial, con vídeo tutorial)"
+    url: https://www.invid-project.eu/tools-and-services/invid-verification-plugin/
+    idioma: en
+    tipo: texto
+    autor: Proyecto InVID
+  - titulo: "InVID (Bellingcat Online Investigation Toolkit)"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/invid
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+  - titulo: "Cómo usar InVID para verificar vídeos y fotografías engañosas"
+    url: https://es.digitaltrends.com/sociales/como-usar-invid-para-verificar-videos-y-fotografias-enganosas/
+    idioma: es
+    tipo: texto
+    autor: Digital Trends
+relacionadas: [tineye, exiftool, yt-dlp]
+alternativas: [tineye]

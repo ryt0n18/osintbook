@@ -1,0 +1,29 @@
+nombre: Orbit
+repo: https://github.com/s0md3v/Orbit
+categorias: [criptomonedas, analisis-visualizacion]
+plataformas: [linux, cli]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: sin-mantener
+ultima_version: "2.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos:
+      - "git clone https://github.com/s0md3v/Orbit.git"
+      - "cd Orbit"
+    fuente: https://github.com/s0md3v/Orbit
+descargas: []
+tutoriales:
+  - titulo: "Tracking Illicit Transactions With Blockchain: A Guide, Featuring Mueller"
+    url: https://bellingcat.com/resources/how-tos/2019/02/01/tracking-illicit-transactions-with-blockchain-a-guide-featuring-mueller/
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+relacionadas: [walletexplorer, blockscan]
+alternativas: []

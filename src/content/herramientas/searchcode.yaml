@@ -1,0 +1,21 @@
+nombre: searchcode
+web: https://searchcode.com/
+categorias: [codigo-fuente, buscadores]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "searchcode: guía de la API y del servidor MCP (llms.txt)"
+    url: https://searchcode.com/llms.txt
+    idioma: en
+    tipo: texto
+    autor: searchcode
+relacionadas: [gitleaks, publicwww]
+alternativas: []

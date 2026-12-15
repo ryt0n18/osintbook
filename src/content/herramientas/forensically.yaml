@@ -1,0 +1,31 @@
+nombre: Forensically
+web: https://29a.ch/photo-forensics/
+categorias: [imagenes-video, documentos-metadatos]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Forensically: photo forensics for the web"
+    url: https://29a.ch/2015/08/16/forensically-photo-forensics-for-the-web
+    idioma: en
+    tipo: texto
+    autor: Jonas Wagner
+  - titulo: "Noise analysis for image forensics"
+    url: https://29a.ch/2015/08/21/noise-analysis-for-image-forensics/
+    idioma: en
+    tipo: texto
+    autor: Jonas Wagner
+  - titulo: "Forensically (Bellingcat Toolkit)"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/forensically
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+relacionadas: [exiftool, invid-weverify]
+alternativas: []

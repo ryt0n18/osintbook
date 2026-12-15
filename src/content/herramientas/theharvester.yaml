@@ -1,0 +1,63 @@
+nombre: theHarvester
+repo: https://github.com/laramies/theHarvester
+categorias: [dominios-dns, correos]
+plataformas: [linux, macos, cli, docker, distro]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-2.0
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "4.11.1"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos:
+      - "git clone https://github.com/laramies/theHarvester.git"
+      - "cd theHarvester"
+      - "uv sync"
+      - "uv run theHarvester -h"
+    fuente: https://github.com/laramies/theHarvester/blob/master/docs/wiki/Installation.md
+  - plataforma: macos
+    comandos:
+      - "git clone https://github.com/laramies/theHarvester.git"
+      - "cd theHarvester"
+      - "uv sync"
+      - "uv run theHarvester -h"
+    fuente: https://github.com/laramies/theHarvester/blob/master/docs/wiki/Installation.md
+  - plataforma: distro
+    comandos:
+      - "sudo apt update"
+      - "sudo apt install theharvester"
+      - "theHarvester -h"
+    fuente: https://github.com/laramies/theHarvester/blob/master/docs/wiki/Installation.md
+  - plataforma: docker
+    comandos:
+      - "git clone https://github.com/laramies/theHarvester.git"
+      - "cd theHarvester"
+      - "install -d -m 0700 .secrets"
+      - "openssl rand -hex 32 > .secrets/operator-api-key"
+      - "chmod 0444 .secrets/operator-api-key"
+      - "docker compose up --build -d"
+    fuente: https://github.com/laramies/theHarvester/blob/master/docs/wiki/Installation.md
+descargas: []
+tutoriales:
+  - titulo: "theHarvester: a Classic Open Source Intelligence Tool"
+    url: https://netlas.io/blog/theharvester/
+    idioma: en
+    tipo: texto
+    autor: Netlas
+  - titulo: "Using theHarvester for OSINT"
+    url: https://linuxhandbook.com/using-theharvester/
+    idioma: en
+    tipo: texto
+    autor: Linux Handbook
+  - titulo: "theHarvester (Kali Tools)"
+    url: https://www.kali.org/tools/theharvester/
+    idioma: en
+    tipo: texto
+    autor: Kali Linux
+relacionadas: [crt-sh, shodan, maltego]
+alternativas: [spiderfoot]

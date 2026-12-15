@@ -1,0 +1,23 @@
+nombre: BuiltWith
+web: https://builtwith.com/
+categorias: [dominios-dns]
+plataformas: [web, extension]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "BuiltWith Knowledge Base: free tools"
+    url: https://kb.builtwith.com/free-tools
+    idioma: en
+    tipo: texto
+    autor: BuiltWith
+relacionadas: [urlscan-io, wayback-machine]
+alternativas: [urlscan-io]

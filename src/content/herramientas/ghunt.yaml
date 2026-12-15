@@ -1,0 +1,42 @@
+nombre: GHunt
+repo: https://github.com/mxrch/GHunt
+categorias: [correos, personas-usuarios]
+plataformas: [cli, linux, macos, windows, extension]
+precio: gratis
+codigo_abierto: true
+licencia: AGPL-3.0
+requiere: [cuenta]
+nivel: avanzado
+riesgo: alto
+ambito: global
+estado: activa
+ultima_version: "2.3.4"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip3 install pipx", "pipx ensurepath", "pipx install ghunt"]
+    fuente: https://github.com/mxrch/GHunt#%EF%B8%8F-installation
+  - plataforma: macos
+    comandos: ["pip3 install pipx", "pipx ensurepath", "pipx install ghunt"]
+    fuente: https://github.com/mxrch/GHunt#%EF%B8%8F-installation
+  - plataforma: windows
+    comandos: ["pip3 install pipx", "pipx ensurepath", "pipx install ghunt"]
+    fuente: https://github.com/mxrch/GHunt#%EF%B8%8F-installation
+descargas:
+  - plataforma: extension
+    url: https://addons.mozilla.org/en-US/firefox/addon/ghunt-companion/
+  - plataforma: extension
+    url: https://chromewebstore.google.com/detail/ghunt-companion/dpdcofblfbmmnikcbmmiakkclocadjab
+tutoriales:
+  - titulo: "Wiki de GHunt"
+    url: https://github.com/mxrch/GHunt/wiki
+    idioma: en
+    tipo: texto
+    autor: mxrch
+  - titulo: "¿De dónde obtienen los ciberdelincuentes nuestros datos?"
+    url: https://www.incibe.es/ciudadania/blog/de-donde-obtienen-los-ciberdelincuentes-nuestros-datos
+    idioma: es
+    tipo: texto
+    autor: INCIBE
+relacionadas: [holehe, epieos, have-i-been-pwned]
+alternativas: [holehe, epieos]

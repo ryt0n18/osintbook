@@ -1,0 +1,23 @@
+nombre: Crunchbase
+web: https://www.crunchbase.com
+categorias: [empresas-finanzas]
+plataformas: [web]
+precio: pago
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "How to Find Private Company Data"
+    url: https://about.crunchbase.com/blog/private-company-data
+    idioma: en
+    tipo: texto
+    autor: Crunchbase
+relacionadas: [opencorporates, companies-house]
+alternativas: [opencorporates]

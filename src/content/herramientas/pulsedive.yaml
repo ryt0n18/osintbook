@@ -1,0 +1,26 @@
+nombre: Pulsedive
+web: https://pulsedive.com
+categorias: [inteligencia-amenazas, ip-infraestructura]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Pulsedive API: indicators"
+    url: https://docs.pulsedive.com/api/indicator/overview
+    idioma: en
+    tipo: texto
+    autor: Pulsedive
+  - titulo: "Pulsedive API overview"
+    url: https://docs.pulsedive.com/api/overview
+    idioma: en
+    tipo: texto
+    autor: Pulsedive
+relacionadas: [virustotal, cortex, intelowl]
+alternativas: [virustotal]

@@ -1,0 +1,27 @@
+nombre: Archive.today (archive.is)
+web: https://archive.is
+categorias: [archivo-web]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+tutoriales:
+  - titulo: "Help:Using archive.today"
+    url: https://en.wikipedia.org/wiki/Help:Using_archive.today
+    idioma: en
+    tipo: texto
+    autor: Wikipedia
+  - titulo: "archive.today (Bellingcat Online Investigation Toolkit)"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/archive.today
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+relacionadas: [wayback-machine]
+alternativas: [wayback-machine]

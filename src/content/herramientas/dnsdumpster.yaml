@@ -1,0 +1,32 @@
+nombre: DNSdumpster
+web: https://dnsdumpster.com
+categorias: [dominios-dns, ip-infraestructura]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [api]
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+tutoriales:
+  - titulo: "DNSdumpster: preguntas frecuentes (oficial)"
+    url: https://dnsdumpster.com/about-faq/
+    idioma: en
+    tipo: texto
+    autor: DNSdumpster
+  - titulo: "DNSdumpster: documentación de la API (oficial)"
+    url: https://dnsdumpster.com/developer/
+    idioma: en
+    tipo: texto
+    autor: DNSdumpster
+  - titulo: "DNSdumpster: identificación de dominios"
+    url: https://keepcoding.io/blog/identificacion-de-dominios-con-dnsdumpster
+    idioma: es
+    tipo: texto
+    autor: KeepCoding
+relacionadas: [crt-sh, shodan, spiderfoot]
+alternativas: [crt-sh]

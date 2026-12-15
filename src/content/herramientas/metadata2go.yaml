@@ -1,0 +1,26 @@
+nombre: Metadata2Go
+web: https://www.metadata2go.com
+categorias: [documentos-metadatos, imagenes-video]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "How to Access and Manage Photo Metadata"
+    url: https://www.metadata2go.com/blog/how-to-access-and-manage-photo-metadata
+    idioma: en
+    tipo: texto
+    autor: Metadata2Go
+  - titulo: "Cómo usar ExifTool: comandos con ejemplos reales (2026)"
+    url: https://hackerdna.com/es/blog/como-usar-exiftool
+    idioma: es
+    tipo: texto
+    autor: HackerDNA
+relacionadas: [exiftool]
+alternativas: [exiftool]

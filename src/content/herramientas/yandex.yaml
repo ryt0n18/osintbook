@@ -1,0 +1,26 @@
+nombre: Yandex
+web: https://yandex.com
+categorias: [buscadores, imagenes-video]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Search by date, language, and file type"
+    url: https://yandex.com/support/search/en/query-language/search-operators
+    idioma: en
+    tipo: texto
+    autor: Yandex
+  - titulo: "Yandex Images: ayuda oficial"
+    url: https://yandex.com/support/images/en/
+    idioma: en
+    tipo: texto
+    autor: Yandex
+relacionadas: [google, bing, tineye]
+alternativas: [google, bing]

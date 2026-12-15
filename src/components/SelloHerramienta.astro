@@ -1,0 +1,33 @@
+---
+// Sello pixel de una herramienta (src/lib/iconos-pixel.ts): su «icono» con la estética de OsintBook, en lugar de
+// su logo. Decorativo: el nombre de la herramienta siempre va al lado.
+import { mapaSello, trazadoMapa } from "../lib/iconos-pixel";
+
+interface Props {
+  slug: string;
+  /** Lado en píxeles CSS; mejor múltiplos de 8. */
+  tamano?: number;
+  class?: string;
+}
+
+const { slug, tamano = 32, class: clase } = Astro.props;
+---
+
+<svg
+  class:list={["sello", clase]}
+  viewBox="0 0 8 8"
+  width={tamano}
+  height={tamano}
+  fill="currentColor"
+  shape-rendering="crispEdges"
+  aria-hidden="true"
+  focusable="false"
+>
+  <path d={trazadoMapa(mapaSello(slug))} />
+</svg>
+
+<style>
+  .sello {
+    flex: none;
+  }
+</style>

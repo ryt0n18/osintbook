@@ -1,0 +1,37 @@
+nombre: Reacher
+web: https://reacher.email
+repo: https://github.com/reacherhq/check-if-email-exists
+categorias: [correos]
+plataformas: [cli, docker, linux, macos]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "0.11.11"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: docker
+    comandos: ["docker run -p 8080:8080 reacherhq/backend:latest"]
+    fuente: https://github.com/reacherhq/check-if-email-exists#get-started
+descargas:
+  - plataforma: linux
+    url: https://github.com/reacherhq/check-if-email-exists/releases
+  - plataforma: macos
+    url: https://github.com/reacherhq/check-if-email-exists/releases
+tutoriales:
+  - titulo: "Documentación de Reacher"
+    url: https://docs.reacher.email/
+    idioma: en
+    tipo: texto
+    autor: Reacher
+  - titulo: "check-if-email-exists CLI: opciones y uso"
+    url: https://github.com/reacherhq/check-if-email-exists/blob/master/cli/README.md
+    idioma: en
+    tipo: texto
+    autor: Reacher
+relacionadas: [email-format, voilanorbert, holehe]
+alternativas: [voilanorbert]

@@ -1,0 +1,26 @@
+nombre: Google Scholar
+web: https://scholar.google.com
+categorias: [buscadores, noticias-desinformacion]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Ayuda de búsqueda de Google Scholar"
+    url: https://scholar.google.com/intl/es/scholar/help.html
+    idioma: es
+    tipo: texto
+    autor: Google
+  - titulo: "Cobertura y criterios de inclusión de Google Scholar"
+    url: https://scholar.google.com/intl/en/scholar/inclusion.html
+    idioma: en
+    tipo: texto
+    autor: Google
+relacionadas: [google, wayback-machine]
+alternativas: [google]

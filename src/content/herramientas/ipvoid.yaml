@@ -1,0 +1,26 @@
+nombre: IPVoid
+web: https://www.ipvoid.com
+categorias: [ip-infraestructura, dominios-dns]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "IP Blacklist Check (página de la herramienta)"
+    url: https://www.ipvoid.com/ip-blacklist-check/
+    idioma: en
+    tipo: texto
+    autor: IPVoid
+  - titulo: "IPVoid: integración en Google Security Operations SOAR"
+    url: https://docs.cloud.google.com/chronicle/docs/soar/marketplace-integrations/ipvoid
+    idioma: en
+    tipo: texto
+    autor: Google
+relacionadas: [virustotal, shodan]
+alternativas: [virustotal]

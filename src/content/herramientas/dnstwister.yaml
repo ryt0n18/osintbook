@@ -1,0 +1,25 @@
+nombre: dnstwister
+web: https://dnstwister.report/
+repo: https://github.com/dnstwister/dnstwister
+categorias: [dominios-dns, inteligencia-amenazas]
+plataformas: [web]
+precio: freemium
+codigo_abierto: true
+licencia: Unlicense
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: sin-mantener
+ultima_version: "commit de 2025-03-06"
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "dnstwister: información del servicio (oficial)"
+    url: https://dnstwister.report/about
+    idioma: en
+    tipo: texto
+    autor: dnstwister
+relacionadas: [dnstwist, urlscan-io, crt-sh]
+alternativas: [dnstwist]

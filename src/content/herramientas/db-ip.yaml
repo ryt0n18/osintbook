@@ -1,0 +1,24 @@
+nombre: DB-IP
+web: https://db-ip.com
+categorias: [ip-infraestructura, geolocalizacion]
+plataformas: [web, cli]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+descargas:
+  - plataforma: web
+    url: https://db-ip.com/db/lite.php
+tutoriales:
+  - titulo: "DB-IP IP Geolocation API v2: documentación"
+    url: https://db-ip.com/api/doc.php
+    idioma: en
+    tipo: texto
+    autor: DB-IP
+relacionadas: [maxmind-geoip, shodan]
+alternativas: [maxmind-geoip]

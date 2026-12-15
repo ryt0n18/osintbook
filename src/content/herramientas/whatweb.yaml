@@ -1,0 +1,42 @@
+nombre: WhatWeb
+repo: https://github.com/urbanadventurer/WhatWeb
+categorias: [ip-infraestructura, dominios-dns]
+plataformas: [linux, macos, cli]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-2.0
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "0.6.4"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos:
+      - "git clone https://github.com/urbanadventurer/WhatWeb.git"
+      - "cd WhatWeb"
+      - "gem install bundler"
+      - "bundle install"
+    fuente: https://github.com/urbanadventurer/WhatWeb/wiki/Installation
+  - plataforma: macos
+    comandos:
+      - "git clone https://github.com/urbanadventurer/WhatWeb.git"
+      - "cd WhatWeb"
+      - "gem install bundler"
+      - "bundle install"
+    fuente: https://github.com/urbanadventurer/WhatWeb/wiki/Installation
+tutoriales:
+  - titulo: "whatweb fingerprint websites"
+    url: https://linuxhandbook.com/whatweb-fingerprint-websites/
+    idioma: en
+    tipo: texto
+    autor: Linux Handbook
+  - titulo: "whatweb(1): manual page"
+    url: https://dyn.manpages.debian.org/buster/whatweb/whatweb.1
+    idioma: en
+    tipo: texto
+    autor: Debian manpages
+relacionadas: [urlscan-io, shodan]
+alternativas: []

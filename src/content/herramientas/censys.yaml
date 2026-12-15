@@ -1,0 +1,50 @@
+nombre: Censys
+web: https://censys.com
+repo: https://github.com/censys/cencli
+categorias: [ip-infraestructura, dominios-dns, buscadores]
+plataformas: [web, cli, extension, linux, macos, windows]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "1.2.2"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["brew install censys/tap/cencli"]
+    fuente: https://docs.censys.com/docs/platform-cli
+  - plataforma: macos
+    comandos: ["brew install censys/tap/cencli"]
+    fuente: https://docs.censys.com/docs/platform-cli
+descargas:
+  - plataforma: windows
+    url: https://github.com/censys/cencli/releases
+  - plataforma: extension
+    url: https://chromewebstore.google.com/detail/censys/cjcbocemonlaehhhpeaadmgakfofjlll
+tutoriales:
+  - titulo: "Quick Start Guide (Censys Platform)"
+    url: https://docs.censys.com/docs/platform-quickstart-guide
+    idioma: en
+    tipo: texto
+    autor: Censys
+  - titulo: "Censys Query Language"
+    url: https://docs.censys.com/docs/censys-query-language
+    idioma: en
+    tipo: texto
+    autor: Censys
+  - titulo: "Platform CLI Tool (cencli)"
+    url: https://docs.censys.com/docs/platform-cli
+    idioma: en
+    tipo: texto
+    autor: Censys
+  - titulo: "Complete guide to finding more vulnerabilities with Shodan and Censys"
+    url: https://www.intigriti.com/researchers/blog/hacking-tools/complete-guide-to-finding-more-vulnerabilities-with-shodan-and-censys
+    idioma: en
+    tipo: texto
+    autor: Intigriti
+relacionadas: [shodan, crt-sh]
+alternativas: [shodan]

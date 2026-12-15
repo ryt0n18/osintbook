@@ -1,0 +1,37 @@
+nombre: GreyNoise
+web: https://www.greynoise.io
+repo: https://github.com/GreyNoise-Intelligence/pygreynoise
+categorias: [inteligencia-amenazas, ip-infraestructura]
+plataformas: [web, cli, linux, macos, windows]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install greynoise"]
+    fuente: https://github.com/GreyNoise-Intelligence/pygreynoise
+  - plataforma: macos
+    comandos: ["pip install greynoise"]
+    fuente: https://github.com/GreyNoise-Intelligence/pygreynoise
+  - plataforma: windows
+    comandos: ["pip install greynoise"]
+    fuente: https://github.com/GreyNoise-Intelligence/pygreynoise
+tutoriales:
+  - titulo: "Using the GreyNoise Community API"
+    url: https://docs.greynoise.io/docs/using-the-greynoise-community-api
+    idioma: en
+    tipo: texto
+    autor: GreyNoise
+  - titulo: "pygreynoise: tutorial de la biblioteca y la línea de comandos"
+    url: https://greynoise.readthedocs.io/en/stable/tutorial.html
+    idioma: en
+    tipo: texto
+    autor: GreyNoise
+relacionadas: [shodan, censys]
+alternativas: [shodan]

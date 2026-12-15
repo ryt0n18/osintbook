@@ -1,0 +1,20 @@
+nombre: Zoom Earth
+web: https://zoom.earth/
+categorias: [mapas-satelite]
+plataformas: [web, ios]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas:
+  - plataforma: ios
+    url: https://apps.apple.com/us/app/zoom-earth/id1531561063
+tutoriales: []
+relacionadas: [google-earth, wayback-imagery, earthexplorer]
+alternativas: [google-earth]

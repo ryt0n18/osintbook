@@ -1,0 +1,41 @@
+nombre: Holehe
+repo: https://github.com/megadose/holehe
+categorias: [correos, redes-sociales]
+plataformas: [cli, linux, macos, windows, docker]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: sin-mantener
+ultima_version: "1.61"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip3 install holehe"]
+    fuente: https://github.com/megadose/holehe#%EF%B8%8F-installation
+  - plataforma: macos
+    comandos: ["pip3 install holehe"]
+    fuente: https://github.com/megadose/holehe#%EF%B8%8F-installation
+  - plataforma: windows
+    comandos: ["pip3 install holehe"]
+    fuente: https://github.com/megadose/holehe#%EF%B8%8F-installation
+  - plataforma: docker
+    comandos: ["git clone https://github.com/megadose/holehe.git", "cd holehe/", "docker build . -t my-holehe-image", "docker run my-holehe-image holehe test@gmail.com"]
+    fuente: https://github.com/megadose/holehe#with-docker
+descargas: []
+tutoriales:
+  - titulo: "Repositorio oficial de Holehe (uso y módulos)"
+    url: https://github.com/megadose/holehe
+    idioma: en
+    tipo: texto
+    autor: megadose
+  - titulo: "Mis datos personales aparecen en una filtración: ¿qué puedo hacer?"
+    url: https://www.incibe.es/ciudadania/blog/mis-datos-personales-aparecen-en-una-filtracion-que-puedo-hacer
+    idioma: es
+    tipo: texto
+    autor: INCIBE
+relacionadas: [ghunt, epieos, have-i-been-pwned]
+alternativas: [epieos, ghunt]

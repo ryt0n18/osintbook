@@ -35,8 +35,9 @@ Hasta la fase F4 la web lleva `noindex` y no aparece en buscadores.
 
 ## Ética
 
-OsintBook no incluye stalkerware, spyware, servicios de doxing, bases de datos filtradas ni herramientas
-cuyo único uso sea acosar o acceder sin permiso. Si crees que algo publicado aquí no debería estarlo, abre
+OsintBook es educativa. Incluye herramientas de uso delicado (buscadores de personas, filtraciones, dark
+web…) explicadas con datos ficticios, pero no stalkerware, spyware, volcados de filtraciones descargables ni
+herramientas de ataque (normas, §2). Si crees que algo publicado aquí no debería estarlo, abre
 una petición de retirada (plantilla «Retirada de contenido»).
 
 ## Licencias

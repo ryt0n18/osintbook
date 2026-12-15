@@ -1,0 +1,25 @@
+nombre: Telegago
+web: https://cse.google.com/cse?cx=006368593537057042503:efxu7xprihg
+categorias: [redes-sociales, buscadores]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Using the Google custom search engine for OSINT"
+    url: https://osintme.com/index.php/2020/09/28/using-the-google-custom-search-engine-for-osint/
+    idioma: en
+    tipo: texto
+    autor: Maciej Makowski (OSINT.ME)
+  - titulo: "Telegago (Telegram), entrada del Bellingcat Online Investigation Toolkit"
+    url: https://bellingcat.gitbook.io/toolkit/more/all-tools/telegago
+    idioma: en
+    tipo: texto
+    autor: Bellingcat
+relacionadas: [google-custom-search]
+alternativas: [google]

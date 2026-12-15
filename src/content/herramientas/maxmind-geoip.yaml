@@ -1,0 +1,38 @@
+nombre: MaxMind GeoIP
+web: https://www.maxmind.com
+repo: https://github.com/maxmind/GeoIP2-python
+categorias: [ip-infraestructura, geolocalizacion]
+plataformas: [web, cli, linux, macos, windows]
+precio: freemium
+codigo_abierto: false
+licencia: propietaria
+requiere: [cuenta]
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "5.4.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install geoip2"]
+    fuente: https://github.com/maxmind/GeoIP2-python
+  - plataforma: macos
+    comandos: ["pip install geoip2"]
+    fuente: https://github.com/maxmind/GeoIP2-python
+  - plataforma: windows
+    comandos: ["pip install geoip2"]
+    fuente: https://github.com/maxmind/GeoIP2-python
+tutoriales:
+  - titulo: "Geolocation with GeoIP2 (Django GIS documentation)"
+    url: https://docs.djangoproject.com/en/stable/ref/contrib/gis/geoip2/
+    idioma: en
+    tipo: texto
+    autor: Django Software Foundation
+  - titulo: "GeoIP2 Python library (README)"
+    url: https://github.com/maxmind/GeoIP2-python
+    idioma: en
+    tipo: texto
+    autor: MaxMind
+relacionadas: [db-ip, shodan]
+alternativas: [db-ip]

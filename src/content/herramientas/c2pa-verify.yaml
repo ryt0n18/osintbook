@@ -1,0 +1,37 @@
+nombre: C2PA Verify
+web: https://www.contentauthenticity.org/verify
+repo: https://github.com/contentauth/c2patool
+categorias: [imagenes-video, documentos-metadatos]
+plataformas: [web, cli, macos, linux, windows]
+precio: gratis
+codigo_abierto: true
+licencia: Apache-2.0
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "0.29.1"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: macos
+    comandos: ["brew install c2patool"]
+    fuente: https://github.com/contentauth/c2patool#installation
+descargas:
+  - plataforma: linux
+    url: https://github.com/contentauth/c2patool/releases
+  - plataforma: windows
+    url: https://github.com/contentauth/c2patool/releases
+tutoriales:
+  - titulo: "Content Credentials Foundations: Signing your first asset"
+    url: https://learn.contentauthenticity.org/signing-your-first-asset
+    idioma: en
+    tipo: curso
+    autor: Content Authenticity Initiative
+  - titulo: "Using C2PA Tool"
+    url: https://github.com/contentauth/c2patool/blob/main/docs/usage.md
+    idioma: en
+    tipo: texto
+    autor: Proyecto c2patool (contentauth)
+relacionadas: [exiftool]
+alternativas: []

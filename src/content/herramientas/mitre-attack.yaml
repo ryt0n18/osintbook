@@ -1,0 +1,32 @@
+nombre: MITRE ATT&CK
+web: https://attack.mitre.org
+repo: https://github.com/mitre-attack/attack-stix-data
+categorias: [inteligencia-amenazas]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "CTI Workshop: diapositivas del taller de inteligencia de amenazas"
+    url: https://attack.mitre.org/docs/training-cti/CTI%20Workshop%20Full%20Slides.pdf
+    idioma: en
+    tipo: curso
+    autor: MITRE
+  - titulo: "Formación de inteligencia de amenazas con ATT&CK"
+    url: https://attack.mitre.org/resources/learn-more-about-attack/training/cti/
+    idioma: en
+    tipo: curso
+    autor: MITRE
+  - titulo: "ATT&CK Navigator: guía de uso"
+    url: https://github.com/mitre-attack/attack-navigator/blob/master/USAGE.md
+    idioma: en
+    tipo: texto
+    autor: MITRE
+relacionadas: [misp, virustotal]
+alternativas: []

@@ -1,0 +1,37 @@
+nombre: AlienVault OTX
+web: https://otx.alienvault.com
+repo: https://github.com/AlienVault-OTX/OTX-Python-SDK
+categorias: [inteligencia-amenazas, ip-infraestructura]
+plataformas: [web, linux, macos, windows]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta, api]
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip install OTXv2"]
+    fuente: https://github.com/AlienVault-OTX/OTX-Python-SDK
+  - plataforma: macos
+    comandos: ["pip install OTXv2"]
+    fuente: https://github.com/AlienVault-OTX/OTX-Python-SDK
+  - plataforma: windows
+    comandos: ["pip install OTXv2"]
+    fuente: https://github.com/AlienVault-OTX/OTX-Python-SDK
+tutoriales:
+  - titulo: "OTX API: documentación oficial de los endpoints"
+    url: https://otx.alienvault.com/api
+    idioma: en
+    tipo: texto
+    autor: AlienVault
+  - titulo: "Threat Intelligence with AlienVault OTX"
+    url: https://kc7cyber.com/post/threat-intelligence-with-alienvault-otx
+    idioma: en
+    tipo: texto
+    autor: KC7 Cyber
+relacionadas: [virustotal, intelowl]
+alternativas: [virustotal]

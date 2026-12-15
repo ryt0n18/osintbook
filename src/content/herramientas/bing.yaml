@@ -1,0 +1,26 @@
+nombre: Bing
+web: https://www.bing.com
+categorias: [buscadores]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Advanced search keywords (palabras clave de búsqueda avanzada)"
+    url: https://support.microsoft.com/en-us/topic/advanced-search-keywords-ea595928-5d63-4a0b-9c6b-0b769865e78a
+    idioma: en
+    tipo: texto
+    autor: Microsoft
+  - titulo: "Opciones de búsqueda avanzada de Bing"
+    url: https://support.microsoft.com/es-es/topic/opciones-de-b%C3%BAsqueda-avanzada-b92e25f1-0085-4271-bdf9-14aaea720930
+    idioma: es
+    tipo: texto
+    autor: Microsoft
+relacionadas: [google, yandex]
+alternativas: [google, yandex]

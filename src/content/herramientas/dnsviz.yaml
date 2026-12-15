@@ -1,0 +1,32 @@
+nombre: DNSViz
+web: https://dnsviz.net
+repo: https://github.com/dnsviz/dnsviz
+categorias: [dominios-dns]
+plataformas: [web, cli, linux]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-2.0
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "0.11.2"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["pip3 install dnsviz"]
+    fuente: https://github.com/dnsviz/dnsviz#installation-in-a-virtual-environment
+tutoriales:
+  - titulo: "DNSSEC: documentación de DNSViz"
+    url: https://dnsviz.net/doc/dnssec
+    idioma: en
+    tipo: texto
+    autor: DNSViz
+  - titulo: "Testing DNSViz, a DNS visualization tool"
+    url: https://www.internetsociety.org/resources/deploy360/2011/testing-dnsviz-a-dns-visualization-tool-3/
+    idioma: en
+    tipo: texto
+    autor: Internet Society (Deploy360)
+relacionadas: [dnsdumpster, crt-sh, dnstwist]
+alternativas: []

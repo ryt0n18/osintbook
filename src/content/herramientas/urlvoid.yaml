@@ -1,0 +1,21 @@
+nombre: URLVoid
+web: https://www.urlvoid.com
+categorias: [inteligencia-amenazas, dominios-dns]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "How to Check if a Link Is Safe"
+    url: https://www.hostinger.com/tutorials/how-to-check-if-a-link-is-safe
+    idioma: en
+    tipo: texto
+    autor: Hostinger
+relacionadas: [virustotal, urlscan-io, sucuri-sitecheck]
+alternativas: [sucuri-sitecheck]

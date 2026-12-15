@@ -1,0 +1,16 @@
+nombre: Bing Maps
+web: https://www.bing.com/maps
+categorias: [mapas-satelite, geolocalizacion]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales: []
+relacionadas: [bing, bing-images, google-maps]
+alternativas: [google-maps, yandex-maps]

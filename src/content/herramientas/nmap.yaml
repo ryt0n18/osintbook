@@ -1,0 +1,35 @@
+nombre: Nmap
+web: https://nmap.org
+repo: https://github.com/nmap/nmap
+categorias: [ip-infraestructura]
+plataformas: [cli, linux, macos, windows]
+precio: gratis
+codigo_abierto: true
+licencia: NPSL 0.95
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "7.993"
+comprobada: 2026-12-12
+descargas:
+  - plataforma: linux
+    url: https://nmap.org/download.html
+  - plataforma: macos
+    url: https://nmap.org/download.html
+  - plataforma: windows
+    url: https://nmap.org/download.html
+tutoriales:
+  - titulo: "Nmap Network Scanning (libro oficial)"
+    url: https://nmap.org/book/
+    idioma: en
+    tipo: texto
+    autor: Gordon Lyon (Fyodor)
+  - titulo: "Qué es Nmap y cómo usarlo"
+    url: https://www.freecodecamp.org/espanol/news/que-es-nmap-y-como-usarlo-un-tutorial-para-la-mejor-herramienta-de-escaneo-de-todos-los-tiempos/
+    idioma: es
+    tipo: texto
+    autor: freeCodeCamp en español
+relacionadas: [shodan, censys]
+alternativas: []

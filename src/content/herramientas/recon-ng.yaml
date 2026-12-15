@@ -1,0 +1,41 @@
+nombre: Recon-ng
+repo: https://github.com/lanmaster53/recon-ng
+categorias: [frameworks-automatizacion, dominios-dns]
+plataformas: [linux, cli]
+precio: gratis
+codigo_abierto: true
+licencia: GPL-3.0
+requiere: []
+nivel: intermedio
+riesgo: medio
+ambito: global
+estado: activa
+ultima_version: "5.1.2"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos:
+      - "git clone https://github.com/lanmaster53/recon-ng.git"
+      - "cd recon-ng"
+      - "pip install -r REQUIREMENTS"
+      - "./recon-ng"
+    fuente: https://github.com/lanmaster53/recon-ng/wiki/Getting-Started
+descargas: []
+tutoriales:
+  - titulo: "Recon-ng wiki: Getting Started"
+    url: https://github.com/lanmaster53/recon-ng/wiki/Getting-Started
+    idioma: en
+    tipo: texto
+    autor: Tim Tomes (lanmaster53)
+  - titulo: "Recon-ng wiki: Features"
+    url: https://github.com/lanmaster53/recon-ng/wiki/Features
+    idioma: en
+    tipo: texto
+    autor: Tim Tomes (lanmaster53)
+  - titulo: "Recon-ng wiki: Usage Guide"
+    url: https://github.com/lanmaster53/recon-ng/wiki/Usage-Guide
+    idioma: en
+    tipo: texto
+    autor: Tim Tomes (lanmaster53)
+relacionadas: [crt-sh, shodan]
+alternativas: [spiderfoot, maltego]

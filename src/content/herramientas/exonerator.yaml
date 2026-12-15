@@ -1,0 +1,26 @@
+nombre: ExoneraTor
+web: https://metrics.torproject.org/exonerator.html
+categorias: [ip-infraestructura, dark-web]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "ExoneraTor"
+    url: https://www.whonix.org/wiki/ExoneraTor
+    idioma: en
+    tipo: texto
+    autor: Whonix
+  - titulo: "ExoneraTor (glosario del Tor Project)"
+    url: https://archive.torproject.org/websites/support.torproject.org/glossary/exonerator/
+    idioma: en
+    tipo: texto
+    autor: The Tor Project
+relacionadas: [shodan]
+alternativas: []

@@ -17,18 +17,24 @@ Objetivo: ser la web de consulta sobre OSINT más útil y visitada, empezando en
 - Plan completo y fases: `docs/PLAN.md`. Investigación de partida: `docs/investigacion/`.
 - Idioma de trabajo (issues, PR, commits, comentarios, conversación): **español**. Respuestas al grano.
 
-## 2. Límites éticos y legales (no negociables)
+## 2. Límites éticos y legales
 
-OsintBook es **educativa y defensiva**. **No** se publica ficha, guía ni enlace de:
+OsintBook es **educativa**. Se admiten herramientas OSINT públicas y legales aunque tengan un uso delicado:
+buscadores de personas y *data brokers*, identificación de titulares de teléfonos, visores y extractores de
+perfiles, buscadores de filtraciones, registros públicos con nombres, genealogía, rastreadores de la dark web,
+geolocalización de fotos, contraseñas por defecto o generadores de identidades. Su ficha cumple estas condiciones:
+
+- explica qué hace, para qué sirve en una investigación legítima y qué riesgos tiene para las personas;
+- el ejemplo práctico usa **solo datos ficticios o reservados** (§7) y, si la herramienta trata datos de personas,
+  se centra en comprobar lo que hay sobre **uno mismo** o en un caso claramente legítimo;
+- nunca muestra datos reales de terceros (ni capturas, ni salidas, ni enlaces a resultados concretos).
+
+**No** se publica ficha, guía ni enlace de:
 
 - stalkerware, spyware, "control parental" encubierto o apps para leer mensajes ajenos;
-- servicios de doxing, buscadores de personas que venden datos personales (*people search*/*data brokers*),
-  bots de Telegram de "пробив"/búsqueda de personas, o servicios que revelan datos de terceros a cambio de pago;
-- bases de datos filtradas descargables o buscadores que muestren contraseñas o datos filtrados de otros
-  (sí se admiten servicios para **comprobar si uno mismo** está expuesto, como Have I Been Pwned);
-- herramientas cuyo único uso realista sea acosar, suplantar o acceder sin permiso;
-- contenido de la dark web más allá de lo informativo (ni enlaces `.onion` a mercados ni a filtraciones).
-
+- bases de datos filtradas **descargables** (los volcados en sí) ni enlaces directos a filtraciones concretas;
+- enlaces `.onion` a mercados ni a filtraciones;
+- herramientas para atacar o tomar el control de sistemas ajenos (malware, RAT, explotación).
 Y siempre:
 
 - La web lleva **un único aviso de responsabilidad**, en el pie de todas las páginas y en el aviso legal: la

@@ -1,0 +1,32 @@
+nombre: Common Crawl
+web: https://commoncrawl.org
+categorias: [archivo-web, dominios-dns]
+plataformas: [web, cli]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: avanzado
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "CC-MAIN-2026-47"
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "Get started with Common Crawl"
+    url: https://commoncrawl.org/get-started
+    idioma: en
+    tipo: texto
+    autor: Common Crawl
+  - titulo: "Índice de URL (CDX) de Common Crawl"
+    url: https://index.commoncrawl.org/
+    idioma: en
+    tipo: texto
+    autor: Common Crawl
+  - titulo: "Blog de Common Crawl"
+    url: https://commoncrawl.org/blog
+    idioma: en
+    tipo: texto
+    autor: Common Crawl
+relacionadas: [wayback-machine, crt-sh]
+alternativas: [wayback-machine]

@@ -1,0 +1,19 @@
+nombre: Baidu Maps
+web: https://map.baidu.com/
+categorias: [mapas-satelite, geolocalizacion]
+plataformas: [web, ios]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+descargas:
+  - plataforma: ios
+    url: https://apps.apple.com/us/app/id452186370
+tutoriales: []
+relacionadas: [baidu, baidu-images, yandex-maps]
+alternativas: [yandex-maps, bing-maps]

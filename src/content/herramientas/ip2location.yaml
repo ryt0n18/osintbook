@@ -1,0 +1,21 @@
+nombre: IP2Location
+web: https://www.ip2location.com/demo
+categorias: [ip-infraestructura, geolocalizacion]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "IP2Location.io: guía rápida para Node.js"
+    url: https://ip2location-io-nodejs.readthedocs.io/en/latest/quickstart.html
+    idioma: en
+    tipo: texto
+    autor: IP2Location
+relacionadas: [hurricane-electric-bgp-toolkit, shodan]
+alternativas: []

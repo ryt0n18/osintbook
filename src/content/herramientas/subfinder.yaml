@@ -1,0 +1,41 @@
+nombre: Subfinder
+web: https://projectdiscovery.io
+repo: https://github.com/projectdiscovery/subfinder
+categorias: [dominios-dns, ip-infraestructura]
+plataformas: [cli, linux, macos, windows]
+precio: gratis
+codigo_abierto: true
+licencia: MIT
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+ultima_version: "2.17.0"
+comprobada: 2026-12-12
+instalacion:
+  - plataforma: linux
+    comandos: ["go install -v github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest"]
+    fuente: https://github.com/projectdiscovery/subfinder#installation
+  - plataforma: macos
+    comandos: ["go install -v github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest"]
+    fuente: https://github.com/projectdiscovery/subfinder#installation
+  - plataforma: windows
+    comandos: ["go install -v github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest"]
+    fuente: https://github.com/projectdiscovery/subfinder#installation
+descargas:
+  - plataforma: windows
+    url: https://github.com/projectdiscovery/subfinder/releases
+tutoriales:
+  - titulo: "An in-depth guide to subfinder: beginner to advanced"
+    url: https://projectdiscovery.io/blog/stories/11
+    idioma: en
+    tipo: texto
+    autor: ProjectDiscovery
+  - titulo: "Finding subdomains with Subfinder"
+    url: https://linuxhandbook.com/finding-subdomains-subfinder/
+    idioma: en
+    tipo: texto
+    autor: Linux Handbook
+relacionadas: [amass, crt-sh, dnsdumpster]
+alternativas: [amass]

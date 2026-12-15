@@ -1,0 +1,26 @@
+nombre: MxToolbox
+web: https://mxtoolbox.com/
+categorias: [correos, dominios-dns]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+tutoriales:
+  - titulo: "MxToolbox: referencia de la API REST"
+    url: https://mxtoolbox.com/restapi.aspx
+    idioma: en
+    tipo: texto
+    autor: MxToolbox
+  - titulo: "Qué es DMARC"
+    url: https://mxtoolbox.com/dmarc/details/what-is-dmarc
+    idioma: en
+    tipo: texto
+    autor: MxToolbox
+relacionadas: [crt-sh, virustotal, urlscan-io]
+alternativas: []

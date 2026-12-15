@@ -1,0 +1,15 @@
+nombre: This Person Does Not Exist
+web: https://thispersondoesnotexist.com
+categorias: [navegacion-opsec]
+plataformas: [web]
+precio: gratis
+codigo_abierto: false
+licencia: servicio
+requiere: []
+nivel: principiante
+riesgo: alto
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+relacionadas: [fake-name-generator]
+alternativas: [fake-name-generator]

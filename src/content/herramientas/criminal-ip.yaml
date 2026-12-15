@@ -1,0 +1,23 @@
+nombre: Criminal IP
+web: https://www.criminalip.io/
+categorias: [dominios-dns, ip-infraestructura]
+plataformas: [web]
+precio: freemium
+codigo_abierto: false
+licencia: servicio
+requiere: [cuenta]
+nivel: intermedio
+riesgo: bajo
+ambito: global
+estado: activa
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "Criminal IP: vídeos oficiales"
+    url: https://www.criminalip.io/knowledge-hub/search?filter=videos
+    idioma: en
+    tipo: video
+    autor: Criminal IP
+relacionadas: [shodan, netlas, spiderfoot]
+alternativas: [shodan]

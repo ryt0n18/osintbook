@@ -1,0 +1,30 @@
+nombre: WhatsMyName
+web: https://whatsmyname.app
+repo: https://github.com/WebBreacher/WhatsMyName
+categorias: [personas-usuarios, redes-sociales]
+plataformas: [web]
+precio: gratis
+codigo_abierto: true
+licencia: CC-BY-SA-4.0
+requiere: []
+nivel: principiante
+riesgo: medio
+ambito: global
+estado: sin-mantener
+ultima_version: "2026-11-09"
+comprobada: 2026-12-12
+instalacion: []
+descargas: []
+tutoriales:
+  - titulo: "OSINT - Simple tips #4 - Usernames"
+    url: https://cylab.be/blog/121/osint-simple-tips-4-usernames
+    idioma: en
+    tipo: texto
+    autor: Cylab (Royal Military Academy, Belgium)
+  - titulo: "How to Find Someone's Online Accounts by Username"
+    url: https://www.forensicosint.com/guides/how-to-find-accounts-by-username
+    idioma: en
+    tipo: texto
+    autor: Forensic OSINT
+relacionadas: [sherlock, maigret]
+alternativas: [sherlock, maigret]
